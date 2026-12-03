@@ -22,7 +22,9 @@
       ? `${money(d.pending_2026_m)} pending`
       : d.new_arena_2026_m
         ? `${money(d.new_arena_2026_m)}${d.new_arena_binding ? '' : ' approved'}${d.new_arena_pending_2026_m ? ` + ${money(d.new_arena_pending_2026_m)} pending` : ''} for a new arena`
-        : '';
+        : d.new_arena_pending_2026_m
+          ? `${money(d.new_arena_pending_2026_m)} pending for a new arena`
+          : '';
   // on phones the longest of these notes that fits beside the year
   const notes = (d) =>
     d.pending_2026_m
@@ -33,7 +35,9 @@
             `${money(d.new_arena_2026_m)}${d.new_arena_binding ? '' : ' approved'}${d.new_arena_pending_2026_m ? ' + more pending' : ''}, new arena`,
             `${money(d.new_arena_2026_m)}${d.new_arena_binding ? ', new arena' : ' approved'}`,
           ]
-        : [];
+        : d.new_arena_pending_2026_m
+          ? [note(d), `${money(d.new_arena_pending_2026_m)} pending, new arena`, `${money(d.new_arena_pending_2026_m)} pending`]
+          : [];
   const tip = (d) => `${d.arena}, ${d.city}: lease ends ${d.term_end_year}` + (note(d) ? `; ${note(d)}` : '');
 </script>
 
