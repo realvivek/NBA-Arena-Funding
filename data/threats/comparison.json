@@ -243,7 +243,7 @@
    "year": 2025
   }
  ],
- "episodes_explicit_or_implied": 21,
+ "episodes_explicit_or_implied": 22,
  "lag_median": 3.9499999999999997,
  "lag_months": [
   {
@@ -326,7 +326,8 @@
  "p_dollars": 0.946758392919716,
  "p_share": 0.4571931233680737,
  "pending_money": [
-  "E22"
+  "E22",
+  "E35"
  ],
  "same_city_money": [
   "E01",

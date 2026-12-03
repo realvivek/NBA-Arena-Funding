@@ -65,6 +65,14 @@ sources:
   origin: independent
   date: 2023
   checked: 2026-10-11
+- id: agha-rascher-2021
+  url: https://doi.org/10.1177/1527002520975847
+  title: 'Economic Development Effects of Major and Minor League Teams and Stadiums (Nola Agha and Daniel Rascher, Journal of Sports Economics 22(3): 274-294)'
+  title_from: curated
+  publisher: Journal of Sports Economics
+  origin: independent
+  date: 2020-11-28
+  checked: 2026-12-03
 - id: gayer-2016
   url: https://www.brookings.edu/wp-content/uploads/2016/09/gayerdrukkergold_stadiumsubsidies_090816.pdf
   title: Tax-Exempt Municipal Bonds and the Financing of Professional Sports Stadiums
@@ -257,3 +265,12 @@ sources:
   origin: independent
   date: 2026-06-17
   checked: 2026-10-22
+- id: dmagazine-the-one-post-you-need-to-read-about-the-mavs-goi
+  url: https://www.dmagazine.com/micropost/the-one-post-you-need-to-read-about-the-mavs-going-to-valley-view/
+  title: The one post you need to read about the Mavs going to Valley View
+  title_from: url
+  publisher: D Magazine
+  origin: independent
+  date: n.d.
+  checked: '2026-10-11'
+  review: not reached (HTTP 403, Cloudflare challenge); title from the URL

@@ -320,6 +320,19 @@ datasets:
   require_row_sources: true
   note: Entered by hand from the documents named in each row (data/authorities/las_vegas_venues.csv). Allegiant Stadium's cost and public money convert to 2026 dollars at its opening year (2020) and T-Mobile Arena's at 2016; the ballpark under construction and the proposed NBA arena stay at face value. The ballpark's public figure is the cap in the 2023 law, not money paid out; the NBA arena's cost is a press report of what the winning group would spend, and no public money has been asked for.
 
+- id: beyond-arenas
+  title: Public money for team practice facilities and G League arenas, outside the arena totals
+  sql: |
+    select b.id, b.kind, b.team, b.facility, b.short, b.place, b.opened, b.status, b.dollars_year, b.cost_m, b.public_m,
+           b.factor_2026, b.public_2026_m, b.payer, b.how, b.label,
+           coalesce((select list(s.source_id order by s.ord) from beyond_sources s where s.id = b.id), []) as sources
+    from beyond_arenas b
+    order by case b.kind when 'practice' then 0 else 1 end, b.public_2026_m desc nulls last, b.id
+  sources: [fred-cpiaucns]
+  row_sources: sources
+  require_row_sources: true
+  note: Entered by hand from the documents named in each row (data/authorities/beyond_arenas.csv). Building money converts to 2026 dollars at the opening year; tax credits, tax abatements and tax-increment repayments paid over many years, and money for buildings still planned, stay at face value. Rows without a public amount (land sold or leased for a nominal price) are listed but not added up. None of this money is in the 30-arena totals.
+
 # ------------------------------------------------------------------ chart 9 and the threats page
 - id: threats
   title: Relocation threats and what followed

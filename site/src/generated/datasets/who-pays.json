@@ -23,8 +23,8 @@
    "name": "Hotel and car-rental taxes",
    "payer": "visitors",
    "ord": 1,
-   "public_2026_m": 2927.969378,
-   "share_pct": 33.140825
+   "public_2026_m": 2958.874418,
+   "share_pct": 33.373887
   },
   {
    "bucket": "meals",
@@ -32,7 +32,7 @@
    "payer": "shared",
    "ord": 2,
    "public_2026_m": 730.196336,
-   "share_pct": 8.264878
+   "share_pct": 8.236068
   },
   {
    "bucket": "general",
@@ -40,7 +40,7 @@
    "payer": "residents",
    "ord": 3,
    "public_2026_m": 1709.599097,
-   "share_pct": 19.35045
+   "share_pct": 19.282997
   },
   {
    "bucket": "sales",
@@ -48,7 +48,7 @@
    "payer": "residents",
    "ord": 4,
    "public_2026_m": 946.673228,
-   "share_pct": 10.715116
+   "share_pct": 10.677765
   },
   {
    "bucket": "tif",
@@ -56,7 +56,7 @@
    "payer": "residents",
    "ord": 5,
    "public_2026_m": 789.751697,
-   "share_pct": 8.938967
+   "share_pct": 8.907807
   },
   {
    "bucket": "leaserev",
@@ -64,7 +64,7 @@
    "payer": "residents",
    "ord": 6,
    "public_2026_m": 304.561092,
-   "share_pct": 3.447238
+   "share_pct": 3.435221
   },
   {
    "bucket": "sin",
@@ -72,7 +72,7 @@
    "payer": "residents",
    "ord": 7,
    "public_2026_m": 52.539226,
-   "share_pct": 0.594676
+   "share_pct": 0.592603
   },
   {
    "bucket": "mixed",
@@ -80,7 +80,7 @@
    "payer": "other",
    "ord": 8,
    "public_2026_m": 1162.455132,
-   "share_pct": 13.157488
+   "share_pct": 13.111623
   },
   {
    "bucket": "land",
@@ -88,7 +88,7 @@
    "payer": "other",
    "ord": 9,
    "public_2026_m": 166.169606,
-   "share_pct": 1.880825
+   "share_pct": 1.874269
   },
   {
    "bucket": "infra",
@@ -96,7 +96,7 @@
    "payer": "other",
    "ord": 10,
    "public_2026_m": 45.017286,
-   "share_pct": 0.509537
+   "share_pct": 0.507761
   }
  ],
  "note": "",

@@ -472,6 +472,98 @@ stats:
   label_sql: select public_label from items where item_id = 'SAS-project-pending'
   sources_sql: select source_id from item_sources where item_id = 'SAS-project-pending' and role = 'public' order by ord
 
+- key: dal_pending
+  title: Dallas city money for a new Mavericks arena, pending under a non-binding term sheet
+  sql: select public_2026_m from items where item_id = 'DAL-project-pending'
+  unit: usd_m
+  basis: face value
+  label_sql: select public_label from items where item_id = 'DAL-project-pending'
+  sources_sql: select source_id from item_sources where item_id = 'DAL-project-pending' and role = 'public' order by ord
+  note: Authorized by the council on Dec. 1, 2026; the agreements and the financing plan are due by July 1, 2027.
+
+- key: dal_infra
+  title: Part of Dallas's money for infrastructure and parking, the rest going to the arena
+  value: 300
+  evidence: {file: data/ledger/ledger_items.csv, where: {item_id: DAL-project-pending}, column: note, contains: 'Approximately $300 million of the Up-Front Funds will be used for Infrastructure'}
+  unit: usd_m
+  digits: 0
+  basis: approximate, nominal
+  label: b
+  sources: [dallascityhall-entertainment-district-termsheet, dallascityhall-entertainment-district-faqs]
+
+- key: dal_arena_cost
+  title: Estimated cost of the Mavericks' new arena alone
+  sql: select construction_cost_nominal_m from ledger where row_type = 'project' and team = 'DAL'
+  unit: usd_m
+  digits: 0
+  basis: nominal estimate, "Preliminary Figures - Subject to Revision"
+  label: b
+  sources: [dallascityhall-entertainment-district-termsheet]
+
+- key: dal_project_cost
+  title: Estimated cost of the whole Dallas project (arena, parking, site work, plaza, shops, team headquarters and practice facility, hotel)
+  value: 3235
+  evidence: {file: data/ledger/arena_ledger.csv, where: {row_type: project, team: DAL}, column: construction_cost_other_reports, contains: 'Whole project $3.235B'}
+  unit: usd_m
+  digits: 1
+  basis: nominal estimate
+  label: b
+  sources: [dallascityhall-entertainment-district-termsheet]
+
+- key: dal_city_share
+  title: The city's share of the whole Dallas project, as the city states it
+  value: 27
+  evidence: {file: data/ledger/ledger_items.csv, where: {item_id: DAL-project-pending}, column: note, contains: 'approximately 27%'}
+  unit: pct
+  digits: 0
+  basis: the city's rounding of $885 million over $3.235 billion
+  label: b
+  sources: [dallascityhall-entertainment-district-faqs]
+
+- key: dal_phase1_share
+  title: The city's money as a share of the first phase of the Dallas project (arena, parking, site work and City Hall plaza, $2.406 billion)
+  value: 36.8
+  evidence: {file: data/ledger/ledger_items.csv, where: {item_id: DAL-project-pending}, column: note, contains: 'it is 36.8% (a)'}
+  unit: pct
+  digits: 0
+  basis: $885 million over $2.406 billion; all of the city's money goes to the first phase
+  label: a
+  sources: [dallascityhall-entertainment-district-termsheet]
+
+- key: dal_rent
+  title: Yearly rent the Mavericks would pay for the new arena
+  value: 100
+  evidence: {file: data/ledger/arena_ledger.csv, where: {row_type: project, team: DAL}, column: lease_terms, contains: 'Arena Lease at $100 a year'}
+  unit: usd
+  label: b
+  sources: [dallascityhall-entertainment-district-termsheet]
+
+- key: dal_lease_seasons
+  title: NBA seasons in the new Dallas arena lease's first term
+  value: 30
+  evidence: {file: data/ledger/arena_ledger.csv, where: {row_type: project, team: DAL}, column: lease_terms, contains: 'the 30th complete NBA season'}
+  unit: count
+  label: b
+  sources: [dallascityhall-entertainment-district-termsheet]
+
+- key: dal_deed_price
+  title: Price at which the Mavericks may deed the new arena to the city, which exempts it from property tax
+  value: 100
+  evidence: {file: data/ledger/ledger_items.csv, where: {item_id: DAL-project-pending}, column: note, contains: 'the arena deeded to the city for $100'}
+  unit: usd
+  label: b
+  sources: [dallascityhall-entertainment-district-termsheet]
+
+- key: dal_hq_practice
+  title: Estimated cost of the Mavericks' planned headquarters and practice facility on city land in Dallas
+  value: 309
+  evidence: {file: data/ledger/arena_ledger.csv, where: {row_type: project, team: DAL}, column: construction_cost_other_reports, contains: 'a $309M team headquarters and practice facility on city land'}
+  unit: usd_m
+  digits: 0
+  basis: nominal estimate
+  label: b
+  sources: [dallascityhall-entertainment-district-termsheet]
+
 - key: uta_district
   title: Salt Lake City sales-tax money for the district around the Delta Center
   sql: select public_2026_m from items where item_id = 'UTA-project'
@@ -1876,7 +1968,7 @@ stats:
   unit: count
   label: a
   sources: [ledger]
-  note: New York, Indianapolis, Washington, Salt Lake City, Miami, Minneapolis, New Orleans, Phoenix, Atlanta, Oklahoma City and Chicago. In Oklahoma City and New Orleans the two amounts are within 3 percent of each other.
+  note: New York, Indianapolis, Washington, Salt Lake City, Miami, Charlotte, Minneapolis, New Orleans, Phoenix, Atlanta, Oklahoma City and Chicago. In Oklahoma City and New Orleans the two amounts are within 3 percent of each other, and in Charlotte within 5 percent.
 
 - key: after_arenas_n
   title: Arenas with public money or tax breaks after opening
@@ -3202,3 +3294,229 @@ stats:
   basis: 2026 dollars per household; present value at issue; an estimate
   label: a
   sources: [ledger, gayer-2016, census-b11001-2024]
+
+# ------------------------------------------------------------------ practice facilities and G League arenas
+- key: beyond_practice_total
+  title: Public money for NBA teams' practice facilities outside the arenas, where an amount is documented
+  sql: select sum(public_2026_m) from beyond_arenas where kind = 'practice'
+  unit: usd_m
+  basis: 2026 dollars; building money at the opening year, money paid over time and planned buildings at face value
+  label: a
+  sources: [fred-cpiaucns]
+  sources_sql: select distinct s.source_id from beyond_sources s join beyond_arenas b on b.id = s.id where b.kind = 'practice' and b.public_m is not null order by s.source_id
+  note: Not in the 30-arena totals.
+
+- key: beyond_practice_n
+  title: NBA practice facilities with a documented public amount
+  sql: select count(*) from beyond_arenas where kind = 'practice' and public_m is not null
+  unit: count
+  label: a
+  sources_sql: select distinct s.source_id from beyond_sources s join beyond_arenas b on b.id = s.id where b.kind = 'practice' and b.public_m is not null order by s.source_id
+
+- key: beyond_gl_total
+  title: Public money for G League arenas built, improved or subsidized for NBA teams' affiliates, where documented
+  sql: select sum(public_2026_m) from beyond_arenas where kind = 'gleague'
+  unit: usd_m
+  basis: 2026 dollars; building money at the opening year, money paid over time at face value
+  label: a
+  sources: [fred-cpiaucns]
+  sources_sql: select distinct s.source_id from beyond_sources s join beyond_arenas b on b.id = s.id where b.kind = 'gleague' order by s.source_id
+
+- key: beyond_gl_n
+  title: G League arenas in that count
+  sql: select count(*) from beyond_arenas where kind = 'gleague' and public_m is not null
+  unit: count
+  label: a
+  sources_sql: select distinct s.source_id from beyond_sources s join beyond_arenas b on b.id = s.id where b.kind = 'gleague' order by s.source_id
+
+- key: beyond_total
+  title: Public money for practice facilities and G League arenas together, outside the arena totals
+  sql: select sum(public_2026_m) from beyond_arenas
+  unit: usd_m
+  basis: 2026 dollars
+  label: a
+  sources: [fred-cpiaucns]
+  sources_sql: select distinct s.source_id from beyond_sources s join beyond_arenas b on b.id = s.id where b.public_m is not null order by s.source_id
+
+- key: pf_phi
+  title: New Jersey tax credits for the 76ers' Camden training complex, as certified (equal to its certified cost)
+  sql: select public_m from beyond_arenas where id = 'phi_camden'
+  unit: usd_m
+  digits: 1
+  basis: nominal; approved at $82.04 million
+  label: b
+  sources_sql: select source_id from beyond_sources where id = 'phi_camden' order by ord
+
+- key: pf_phi_jobs
+  title: Jobs the 76ers were to bring to Camden from Philadelphia
+  value: 250
+  evidence: {file: data/authorities/beyond_arenas.csv, where: {id: phi_camden}, column: how, contains: 'to bring 250 jobs to Camden from Philadelphia'}
+  unit: count
+  label: b
+  sources: [insidernj-new-jersey-task-force-on-edas-tax-incentives-sec]
+
+- key: pf_phi_gap
+  title: Cost gap between Camden and the Philadelphia site that the credits were meant to close, per the state's 2018 review
+  value: 42.5
+  evidence: {file: data/authorities/beyond_arenas.csv, where: {id: phi_camden}, column: how, contains: 'about $42.5M over 15 years'}
+  unit: usd_m
+  digits: 1
+  basis: over the 15-year commitment
+  label: b
+  sources: [njeda-njeda-final-incentives-report-governor]
+
+- key: pf_phi_residents
+  title: Camden residents among the 76ers' employees there, 2023
+  value: 11
+  evidence: {file: data/authorities/beyond_arenas.csv, where: {id: phi_camden}, column: how, contains: 'employed 11 Camden residents of 275'}
+  unit: count
+  label: c
+  sources: [gothamist-companies-that-got-huge-tax-breaks-in-njs-poores]
+
+- key: pf_phi_employees
+  title: 76ers employees in Camden, 2023
+  value: 275
+  evidence: {file: data/authorities/beyond_arenas.csv, where: {id: phi_camden}, column: how, contains: 'of 275 employees'}
+  unit: count
+  label: c
+  sources: [gothamist-companies-that-got-huge-tax-breaks-in-njs-poores]
+
+- key: pf_was
+  title: Public money for Washington's practice arena for the Wizards (final cost less Monumental's $5 million)
+  sql: select public_m from beyond_arenas where id = 'was_esa'
+  unit: usd_m
+  digits: 1
+  basis: nominal
+  label: a
+  sources_sql: select source_id from beyond_sources where id = 'was_esa' order by ord
+
+- key: pf_was_share
+  title: Public share of the cost of Washington's practice arena for the Wizards
+  sql: select 100 * public_m / cost_m from beyond_arenas where id = 'was_esa'
+  unit: pct
+  digits: 0
+  label: a
+  sources_sql: select source_id from beyond_sources where id = 'was_esa' order by ord
+
+- key: pf_cha
+  title: Charlotte money left for the Hornets' practice facility after the 2024 revision
+  sql: select public_m from beyond_arenas where id = 'cha_pec'
+  unit: usd_m
+  basis: nominal
+  label: b
+  sources_sql: select source_id from beyond_sources where id = 'cha_pec' order by ord
+
+- key: pf_cha_moved
+  title: Practice-facility money Charlotte moved to the arena in 2024
+  value: 30
+  evidence: {file: data/ledger/ledger_items.csv, where: {item_id: CHA-renovation-2}, column: note, contains: 'moving $30M of the practice-facility money to new work in the arena'}
+  unit: usd_m
+  basis: nominal
+  label: b
+  sources: [charlottenc-charlottenc, charlottenc-charlottenc-2]
+
+- key: pf_cha_rent
+  title: Yearly rent on the city land for the Hornets' practice facility
+  value: 10
+  evidence: {file: data/authorities/beyond_arenas.csv, where: {id: cha_pec}, column: how, contains: 'leased for $10 a year for 99 years'}
+  unit: usd
+  label: b
+  sources: [charlottenc-charlottenc-4]
+
+- key: pf_det
+  title: Tax-increment repayments Detroit's brownfield authority approved for the Pistons' headquarters and practice facility
+  sql: select public_m from beyond_arenas where id = 'det_pistons'
+  unit: usd_m
+  digits: 1
+  basis: nominal, approved in 2017; amount repaid so far not published
+  label: b
+  sources_sql: select source_id from beyond_sources where id = 'det_pistons' order by ord
+
+- key: pf_mil_price
+  title: Price Milwaukee County took for the land under the Bucks' training center and three other blocks
+  value: 1
+  evidence: {file: data/authorities/beyond_arenas.csv, where: {id: mil_bucks}, column: how, contains: 'County land sold for $1'}
+  unit: usd
+  label: b
+  sources: [legistar-milwaukeecounty]
+
+- key: pf_atl_pct
+  title: Share of the property tax the Hawks pay Brookhaven's development authority as rent; the rest is abated for them
+  value: 50
+  evidence: {file: data/authorities/beyond_arenas.csv, where: {id: atl_brookhaven}, column: how, contains: 'A 15-year abatement of half the property tax'}
+  unit: pct
+  digits: 0
+  label: b
+  sources: [brookhavencityga-fileopen]
+
+- key: pf_atl_years
+  title: Years of the Hawks' practice-facility tax abatement
+  value: 15
+  evidence: {file: data/authorities/beyond_arenas.csv, where: {id: atl_brookhaven}, column: how, contains: 'A 15-year abatement'}
+  unit: count
+  label: b
+  sources: [brookhavencityga-fileopen]
+
+- key: gl_cp
+  title: College Park's money for the arena it built for the Hawks' G League team
+  sql: select public_m from beyond_arenas where id = 'gl_college_park'
+  unit: usd_m
+  digits: 1
+  basis: nominal
+  label: b
+  sources_sql: select source_id from beyond_sources where id = 'gl_college_park' order by ord
+
+- key: gl_cp_gf
+  title: Part of College Park's arena money taken from its general fund
+  value: 9
+  evidence: {file: data/authorities/beyond_arenas.csv, where: {id: gl_college_park}, column: how, contains: 'plus $9M from the general fund'}
+  unit: usd_m
+  digits: 0
+  basis: nominal
+  label: b
+  sources: [fac-2018-06-census-0000201444]
+
+- key: gl_nob
+  title: Noblesville's bonds for the arena that drew the Pacers' G League team
+  sql: select public_m from beyond_arenas where id = 'gl_noblesville'
+  unit: usd_m
+  digits: 1
+  basis: nominal; a garage, roads and site work took another $63.69 million
+  label: b
+  sources_sql: select source_id from beyond_sources where id = 'gl_noblesville' order by ord
+
+- key: gl_nob_plan
+  title: Noblesville's arena cost as planned in 2023
+  value: 36.5
+  evidence: {file: data/authorities/beyond_arenas.csv, where: {id: gl_noblesville}, column: how, contains: 'The 2023 plan put the arena at $36.5M'}
+  unit: usd_m
+  digits: 1
+  basis: nominal
+  label: c
+  sources: [ibj-noblesville-woos-mad-ants-from-fort-wayne-planni]
+
+- key: gl_edi
+  title: Edinburg's bonds for the arena built for the Rockets' G League team
+  sql: select public_m from beyond_arenas where id = 'gl_edinburg'
+  unit: usd_m
+  digits: 1
+  basis: nominal
+  label: b
+  sources_sql: select source_id from beyond_sources where id = 'gl_edinburg' order by ord
+
+- key: gl_kenner
+  title: Improvements Kenner will repay to the Pelicans' G League team by waiving rent and sharing a ticket fee
+  sql: select public_m from beyond_arenas where id = 'gl_kenner'
+  unit: usd_m
+  digits: 0
+  basis: nominal, about; plus 2 percent interest
+  label: b
+  sources_sql: select source_id from beyond_sources where id = 'gl_kenner' order by ord
+
+- key: agha_markets
+  title: Metropolitan and micropolitan areas in Agha and Rascher's study of major- and development-league teams and stadiums
+  value: 871
+  evidence: {file: data/inputs/research_claims.csv, where: {key: agha_markets}, column: quote, contains: 'across 871 Metropolitan and Micropolitan Statistical Areas'}
+  unit: count
+  label: b
+  sources: [agha-rascher-2021]

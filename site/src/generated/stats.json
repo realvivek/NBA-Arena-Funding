@@ -2,7 +2,7 @@
  "core_public": {
   "key": "core_public",
   "title": "Public money in the 30 current arenas",
-  "value": 9587.731121,
+  "value": 9618.636161,
   "unit": "usd_m",
   "basis": "2026 dollars",
   "digits": null,
@@ -12,10 +12,10 @@
    "fred-cpiaucns"
   ],
   "display": {
-   "long": "$9.59 billion",
-   "short": "$9.59B",
-   "title": "$9.59 Billion",
-   "cap": "$9.59 billion"
+   "long": "$9.62 billion",
+   "short": "$9.62B",
+   "title": "$9.62 Billion",
+   "cap": "$9.62 billion"
   },
   "note": "Construction, public purchases, completed or binding renovations, and yearly cash payments documented to date. Pending deals are not counted.",
   "method": "select sum(public_2026_m) from items where core"
@@ -23,7 +23,7 @@
  "total_spending": {
   "key": "total_spending",
   "title": "All money spent on the 30 current arenas",
-  "value": 27458.577692,
+  "value": 27489.482732,
   "unit": "usd_m",
   "basis": "2026 dollars",
   "digits": null,
@@ -33,10 +33,10 @@
    "fred-cpiaucns"
   ],
   "display": {
-   "long": "$27.46 billion",
-   "short": "$27.46B",
-   "title": "$27.46 Billion",
-   "cap": "$27.46 billion"
+   "long": "$27.49 billion",
+   "short": "$27.49B",
+   "title": "$27.49 Billion",
+   "cap": "$27.49 billion"
   },
   "note": "Construction (public and private), renovations (public and private) and public yearly payments. Public purchases count as public money but not as new spending, since they pay back private builders.",
   "method": "select sum(spending_2026_m) from items where core"
@@ -44,7 +44,7 @@
  "public_share": {
   "key": "public_share",
   "title": "Public share of all arena spending",
-  "value": 34.917071,
+  "value": 34.990241,
   "unit": "pct",
   "basis": "share of 2026 dollars",
   "digits": null,
@@ -53,10 +53,10 @@
    "ledger"
   ],
   "display": {
-   "long": "34.9 percent",
-   "short": "34.9%",
-   "title": "34.9%",
-   "cap": "34.9 percent"
+   "long": "35.0 percent",
+   "short": "35.0%",
+   "title": "35.0%",
+   "cap": "35.0 percent"
   },
   "note": "",
   "method": "select 100 * sum(public_2026_m) / sum(spending_2026_m) from items where core"
@@ -106,7 +106,7 @@
  "renovation_public": {
   "key": "renovation_public",
   "title": "Public money for completed or binding renovations",
-  "value": 3226.793357,
+  "value": 3257.698397,
   "unit": "usd_m",
   "basis": "2026 dollars",
   "digits": null,
@@ -116,10 +116,10 @@
    "fred-cpiaucns"
   ],
   "display": {
-   "long": "$3.23 billion",
-   "short": "$3.23B",
-   "title": "$3.23 Billion",
-   "cap": "$3.23 billion"
+   "long": "$3.26 billion",
+   "short": "$3.26B",
+   "title": "$3.26 Billion",
+   "cap": "$3.26 billion"
   },
   "note": "",
   "method": "select sum(public_2026_m) from items where core and kind = 'renovation'"
@@ -168,7 +168,7 @@
  "capital_public": {
   "key": "capital_public",
   "title": "Public capital money (construction, purchases, renovations)",
-  "value": 8834.932075,
+  "value": 8865.837115,
   "unit": "usd_m",
   "basis": "2026 dollars",
   "digits": null,
@@ -178,10 +178,10 @@
    "fred-cpiaucns"
   ],
   "display": {
-   "long": "$8.83 billion",
-   "short": "$8.83B",
-   "title": "$8.83 Billion",
-   "cap": "$8.83 billion"
+   "long": "$8.87 billion",
+   "short": "$8.87B",
+   "title": "$8.87 Billion",
+   "cap": "$8.87 billion"
   },
   "note": "",
   "method": "select sum(public_2026_m) from capital"
@@ -189,7 +189,7 @@
  "expanded_public": {
   "key": "expanded_public",
   "title": "Public money including property-tax breaks and taxes diverted to arena debt",
-  "value": 11561.431121,
+  "value": 11592.336161,
   "unit": "usd_m",
   "basis": "2026 dollars",
   "digits": null,
@@ -198,10 +198,10 @@
    "ledger"
   ],
   "display": {
-   "long": "$11.56 billion",
-   "short": "$11.56B",
-   "title": "$11.56 Billion",
-   "cap": "$11.56 billion"
+   "long": "$11.59 billion",
+   "short": "$11.59B",
+   "title": "$11.59 Billion",
+   "cap": "$11.59 billion"
   },
   "note": "Adds Barclays Center's PILOT bonds, Madison Square Garden's property-tax exemption (the Independent Budget Office's estimate for fiscal 1984-2023, converted from 2023 dollars, plus the Department of Finance's values for fiscal 2024-2026) and the United Center's valuation formula, 2002-2016. The breaks are low estimates, because the Garden's first two years and the United Center's 1994-2001 years could not be computed.",
   "method": "select (select sum(public_2026_m) from items where core) + sum(coalesce(pilot_2026_m, 0)) + sum(case when tax_break_in_expanded_total = 'Y' then tax_break_cumulative_2026_m else 0 end) from arenas"
@@ -209,7 +209,7 @@
  "expanded_share": {
   "key": "expanded_share",
   "title": "Public share with tax breaks added to both sides",
-  "value": 40.292046,
+  "value": 40.356286,
   "unit": "pct",
   "basis": "share of 2026 dollars",
   "digits": null,
@@ -218,10 +218,10 @@
    "ledger"
   ],
   "display": {
-   "long": "40.3 percent",
-   "short": "40.3%",
-   "title": "40.3%",
-   "cap": "40.3 percent"
+   "long": "40.4 percent",
+   "short": "40.4%",
+   "title": "40.4%",
+   "cap": "40.4 percent"
   },
   "note": "The PILOT bonds already sit inside Barclays Center's construction cost, so only the other breaks are added to the spending base.",
   "method": "select 100 * ((select sum(public_2026_m) from items where core) + sum(coalesce(pilot_2026_m, 0)) + sum(case when tax_break_in_expanded_total = 'Y' then tax_break_cumulative_2026_m else 0 end)) / ((select sum(spending_2026_m) from items where core) + sum(case when tax_break_in_expanded_total = 'Y' then tax_break_cumulative_2026_m else 0 end)) from arenas"
@@ -249,7 +249,7 @@
  "top10_share": {
   "key": "top10_share",
   "title": "Share of public money in the 10 arenas with the most",
-  "value": 62.237693,
+  "value": 62.359024,
   "unit": "pct",
   "basis": "share of 2026 dollars",
   "digits": null,
@@ -258,10 +258,10 @@
    "ledger"
   ],
   "display": {
-   "long": "62.2 percent",
-   "short": "62.2%",
-   "title": "62.2%",
-   "cap": "62.2 percent"
+   "long": "62.4 percent",
+   "short": "62.4%",
+   "title": "62.4%",
+   "cap": "62.4 percent"
   },
   "note": "",
   "method": "with t as (select team, sum(public_2026_m) p from items where core group by team order by p desc limit 10) select 100 * sum(p) / (select sum(public_2026_m) from items where core) from t"
@@ -505,7 +505,7 @@
  "rebuild_since_2014": {
   "key": "rebuild_since_2014",
   "title": "Public money to renovate or buy existing arenas since 2014",
-  "value": 3015.629037,
+  "value": 3046.534077,
   "unit": "usd_m",
   "basis": "2026 dollars",
   "digits": null,
@@ -515,10 +515,10 @@
    "fred-cpiaucns"
   ],
   "display": {
-   "long": "$3.02 billion",
-   "short": "$3.02B",
-   "title": "$3.02 Billion",
-   "cap": "$3.02 billion"
+   "long": "$3.05 billion",
+   "short": "$3.05B",
+   "title": "$3.05 Billion",
+   "cap": "$3.05 billion"
   },
   "note": "Completed or binding. Renovations at their mid-construction year, work still under way at face value, purchases at the purchase year.",
   "method": "select sum(public_2026_m) from items where core and kind in ('renovation', 'purchase') and year >= 2014"
@@ -568,7 +568,7 @@
  "rebuild_ratio": {
   "key": "rebuild_ratio",
   "title": "Rebuilding money as a multiple of building money, since 2014",
-  "value": 1.514984,
+  "value": 1.53051,
   "unit": "number",
   "basis": "",
   "digits": 1,
@@ -628,7 +628,7 @@
  "rebuild_ratio_with_sas": {
   "key": "rebuild_ratio_with_sas",
   "title": "The same multiple, counting Bexar County's voter-approved money for a new San Antonio arena with the new arenas",
-  "value": 1.310268,
+  "value": 1.323696,
   "unit": "number",
   "basis": "",
   "digits": 1,
@@ -881,7 +881,9 @@
    "sacurrent-council-weighs-property-tax-bond-2026",
    "expressnews-bond-appointments-2026-10-19",
    "expressnews-442m-bond-2026-09-30",
-   "news4sa-spurs-garages-state-road-money"
+   "news4sa-spurs-garages-state-road-money",
+   "tpr-city-council-came-together-to-shape-2027-bond-va",
+   "sports-ut-approves-selling-land-spurs-173159369"
   ],
   "display": {
    "long": "$1.22 billion",
@@ -936,7 +938,9 @@
    "sacurrent-council-weighs-property-tax-bond-2026",
    "expressnews-bond-appointments-2026-10-19",
    "expressnews-442m-bond-2026-09-30",
-   "news4sa-spurs-garages-state-road-money"
+   "news4sa-spurs-garages-state-road-money",
+   "tpr-city-council-came-together-to-shape-2027-bond-va",
+   "sports-ut-approves-selling-land-spurs-173159369"
   ],
   "display": {
    "long": "$311 million",
@@ -964,7 +968,9 @@
    "sacurrent-council-weighs-property-tax-bond-2026",
    "expressnews-bond-appointments-2026-10-19",
    "expressnews-442m-bond-2026-09-30",
-   "news4sa-spurs-garages-state-road-money"
+   "news4sa-spurs-garages-state-road-money",
+   "tpr-city-council-came-together-to-shape-2027-bond-va",
+   "sports-ut-approves-selling-land-spurs-173159369"
   ],
   "display": {
    "long": "$60 million",
@@ -992,7 +998,9 @@
    "sacurrent-council-weighs-property-tax-bond-2026",
    "expressnews-bond-appointments-2026-10-19",
    "expressnews-442m-bond-2026-09-30",
-   "news4sa-spurs-garages-state-road-money"
+   "news4sa-spurs-garages-state-road-money",
+   "tpr-city-council-came-together-to-shape-2027-bond-va",
+   "sports-ut-approves-selling-land-spurs-173159369"
   ],
   "display": {
    "long": "25 percent",
@@ -1020,7 +1028,9 @@
    "sacurrent-council-weighs-property-tax-bond-2026",
    "expressnews-bond-appointments-2026-10-19",
    "expressnews-442m-bond-2026-09-30",
-   "news4sa-spurs-garages-state-road-money"
+   "news4sa-spurs-garages-state-road-money",
+   "tpr-city-council-came-together-to-shape-2027-bond-va",
+   "sports-ut-approves-selling-land-spurs-173159369"
   ],
   "display": {
    "long": "$549 million",
@@ -1030,6 +1040,213 @@
   },
   "note": "",
   "method": "select public_2026_m from items where item_id = 'SAS-project-pending'"
+ },
+ "dal_pending": {
+  "key": "dal_pending",
+  "title": "Dallas city money for a new Mavericks arena, pending under a non-binding term sheet",
+  "value": 885.0,
+  "unit": "usd_m",
+  "basis": "face value",
+  "digits": null,
+  "label": "b",
+  "sources": [
+   "dallascityhall-entertainment-district-termsheet",
+   "dallascityhall-entertainment-district-faqs",
+   "cityofdallas-4999-a-city-council-26-12-01-council-agenda",
+   "dallastx-transcript",
+   "dart-dallas-mavericks-to-move-downtown-putting-transi",
+   "wtop-dallas-mavericks-have-deal-for-arena-site-that-w",
+   "fox4-mavericks-begin-zoning-valley-view"
+  ],
+  "display": {
+   "long": "$885 million",
+   "short": "$885M",
+   "title": "$885 Million",
+   "cap": "$885 million"
+  },
+  "note": "Authorized by the council on Dec. 1, 2026; the agreements and the financing plan are due by July 1, 2027.",
+  "method": "select public_2026_m from items where item_id = 'DAL-project-pending'"
+ },
+ "dal_infra": {
+  "key": "dal_infra",
+  "title": "Part of Dallas's money for infrastructure and parking, the rest going to the arena",
+  "value": 300.0,
+  "unit": "usd_m",
+  "basis": "approximate, nominal",
+  "digits": 0,
+  "label": "b",
+  "sources": [
+   "dallascityhall-entertainment-district-termsheet",
+   "dallascityhall-entertainment-district-faqs"
+  ],
+  "display": {
+   "long": "$300 million",
+   "short": "$300M",
+   "title": "$300 Million",
+   "cap": "$300 million"
+  },
+  "note": "",
+  "method": "Entered by hand; confirmed against data/ledger/ledger_items.csv (item_id=DAL-project-pending, column note: \"Approximately $300 million of the Up-Front Funds will be used for Infrastructure\")"
+ },
+ "dal_arena_cost": {
+  "key": "dal_arena_cost",
+  "title": "Estimated cost of the Mavericks' new arena alone",
+  "value": 2048.0,
+  "unit": "usd_m",
+  "basis": "nominal estimate, \"Preliminary Figures - Subject to Revision\"",
+  "digits": 0,
+  "label": "b",
+  "sources": [
+   "dallascityhall-entertainment-district-termsheet"
+  ],
+  "display": {
+   "long": "$2 billion",
+   "short": "$2B",
+   "title": "$2 Billion",
+   "cap": "$2 billion"
+  },
+  "note": "",
+  "method": "select construction_cost_nominal_m from ledger where row_type = 'project' and team = 'DAL'"
+ },
+ "dal_project_cost": {
+  "key": "dal_project_cost",
+  "title": "Estimated cost of the whole Dallas project (arena, parking, site work, plaza, shops, team headquarters and practice facility, hotel)",
+  "value": 3235.0,
+  "unit": "usd_m",
+  "basis": "nominal estimate",
+  "digits": 1,
+  "label": "b",
+  "sources": [
+   "dallascityhall-entertainment-district-termsheet"
+  ],
+  "display": {
+   "long": "$3.2 billion",
+   "short": "$3.2B",
+   "title": "$3.2 Billion",
+   "cap": "$3.2 billion"
+  },
+  "note": "",
+  "method": "Entered by hand; confirmed against data/ledger/arena_ledger.csv (row_type=project, team=DAL, column construction_cost_other_reports: \"Whole project $3.235B\")"
+ },
+ "dal_city_share": {
+  "key": "dal_city_share",
+  "title": "The city's share of the whole Dallas project, as the city states it",
+  "value": 27.0,
+  "unit": "pct",
+  "basis": "the city's rounding of $885 million over $3.235 billion",
+  "digits": 0,
+  "label": "b",
+  "sources": [
+   "dallascityhall-entertainment-district-faqs"
+  ],
+  "display": {
+   "long": "27 percent",
+   "short": "27%",
+   "title": "27%",
+   "cap": "27 percent"
+  },
+  "note": "",
+  "method": "Entered by hand; confirmed against data/ledger/ledger_items.csv (item_id=DAL-project-pending, column note: \"approximately 27%\")"
+ },
+ "dal_phase1_share": {
+  "key": "dal_phase1_share",
+  "title": "The city's money as a share of the first phase of the Dallas project (arena, parking, site work and City Hall plaza, $2.406 billion)",
+  "value": 36.8,
+  "unit": "pct",
+  "basis": "$885 million over $2.406 billion; all of the city's money goes to the first phase",
+  "digits": 0,
+  "label": "a",
+  "sources": [
+   "dallascityhall-entertainment-district-termsheet"
+  ],
+  "display": {
+   "long": "37 percent",
+   "short": "37%",
+   "title": "37%",
+   "cap": "37 percent"
+  },
+  "note": "",
+  "method": "Entered by hand; confirmed against data/ledger/ledger_items.csv (item_id=DAL-project-pending, column note: \"it is 36.8% (a)\")"
+ },
+ "dal_rent": {
+  "key": "dal_rent",
+  "title": "Yearly rent the Mavericks would pay for the new arena",
+  "value": 100.0,
+  "unit": "usd",
+  "basis": "",
+  "digits": null,
+  "label": "b",
+  "sources": [
+   "dallascityhall-entertainment-district-termsheet"
+  ],
+  "display": {
+   "long": "$100",
+   "short": "$100",
+   "title": "$100",
+   "cap": "$100"
+  },
+  "note": "",
+  "method": "Entered by hand; confirmed against data/ledger/arena_ledger.csv (row_type=project, team=DAL, column lease_terms: \"Arena Lease at $100 a year\")"
+ },
+ "dal_lease_seasons": {
+  "key": "dal_lease_seasons",
+  "title": "NBA seasons in the new Dallas arena lease's first term",
+  "value": 30.0,
+  "unit": "count",
+  "basis": "",
+  "digits": null,
+  "label": "b",
+  "sources": [
+   "dallascityhall-entertainment-district-termsheet"
+  ],
+  "display": {
+   "long": "30",
+   "short": "30",
+   "title": "30",
+   "cap": "30"
+  },
+  "note": "",
+  "method": "Entered by hand; confirmed against data/ledger/arena_ledger.csv (row_type=project, team=DAL, column lease_terms: \"the 30th complete NBA season\")"
+ },
+ "dal_deed_price": {
+  "key": "dal_deed_price",
+  "title": "Price at which the Mavericks may deed the new arena to the city, which exempts it from property tax",
+  "value": 100.0,
+  "unit": "usd",
+  "basis": "",
+  "digits": null,
+  "label": "b",
+  "sources": [
+   "dallascityhall-entertainment-district-termsheet"
+  ],
+  "display": {
+   "long": "$100",
+   "short": "$100",
+   "title": "$100",
+   "cap": "$100"
+  },
+  "note": "",
+  "method": "Entered by hand; confirmed against data/ledger/ledger_items.csv (item_id=DAL-project-pending, column note: \"the arena deeded to the city for $100\")"
+ },
+ "dal_hq_practice": {
+  "key": "dal_hq_practice",
+  "title": "Estimated cost of the Mavericks' planned headquarters and practice facility on city land in Dallas",
+  "value": 309.0,
+  "unit": "usd_m",
+  "basis": "nominal estimate",
+  "digits": 0,
+  "label": "b",
+  "sources": [
+   "dallascityhall-entertainment-district-termsheet"
+  ],
+  "display": {
+   "long": "$309 million",
+   "short": "$309M",
+   "title": "$309 Million",
+   "cap": "$309 million"
+  },
+  "note": "",
+  "method": "Entered by hand; confirmed against data/ledger/arena_ledger.csv (row_type=project, team=DAL, column construction_cost_other_reports: \"a $309M team headquarters and practice facility on city land\")"
  },
  "uta_district": {
   "key": "uta_district",
@@ -1507,7 +1724,7 @@
  "residents_share": {
   "key": "residents_share",
   "title": "Share of public capital from taxes residents mostly pay",
-  "value": 43.046447,
+  "value": 42.896393,
   "unit": "pct",
   "basis": "share of 2026 dollars",
   "digits": null,
@@ -1516,10 +1733,10 @@
    "ledger"
   ],
   "display": {
-   "long": "43.0 percent",
-   "short": "43.0%",
-   "title": "43.0%",
-   "cap": "43.0 percent"
+   "long": "42.9 percent",
+   "short": "42.9%",
+   "title": "42.9%",
+   "cap": "42.9 percent"
   },
   "note": "General funds and general-obligation bonds, dedicated sales taxes, tax increment and other tax capture, lease-revenue bonds, and alcohol and tobacco taxes.",
   "method": "select 100 * sum(b.public_2026_m) / (select sum(public_2026_m) from capital) from buckets b join capital c using (item_id) join bucket_groups g using (bucket) where g.payer = 'residents'"
@@ -1527,7 +1744,7 @@
  "visitors_share": {
   "key": "visitors_share",
   "title": "Share of public capital from hotel and car-rental taxes, which fall mostly on visitors",
-  "value": 33.140825,
+  "value": 33.373887,
   "unit": "pct",
   "basis": "share of 2026 dollars",
   "digits": null,
@@ -1536,10 +1753,10 @@
    "ledger"
   ],
   "display": {
-   "long": "33.1 percent",
-   "short": "33.1%",
-   "title": "33.1%",
-   "cap": "33.1 percent"
+   "long": "33.4 percent",
+   "short": "33.4%",
+   "title": "33.4%",
+   "cap": "33.4 percent"
   },
   "note": "Taxes on hotel rooms and car rentals. Restaurant-meal and ticket taxes, alone or pooled with hotel taxes, are counted apart (shared_share), because residents pay much of them. Part of a hotel tax may also fall on local hotel owners and workers; no incidence study for these arenas was found.",
   "method": "select 100 * sum(b.public_2026_m) / (select sum(public_2026_m) from capital) from buckets b join capital c using (item_id) join bucket_groups g using (bucket) where g.payer = 'visitors'"
@@ -1547,7 +1764,7 @@
  "shared_share": {
   "key": "shared_share",
   "title": "Share of public capital from restaurant-meal and ticket taxes, alone or pooled with hotel taxes, which visitors and residents share",
-  "value": 8.264878,
+  "value": 8.236068,
   "unit": "pct",
   "basis": "share of 2026 dollars",
   "digits": null,
@@ -1556,10 +1773,10 @@
    "ledger"
   ],
   "display": {
-   "long": "8.3 percent",
-   "short": "8.3%",
-   "title": "8.3%",
-   "cap": "8.3 percent"
+   "long": "8.2 percent",
+   "short": "8.2%",
+   "title": "8.2%",
+   "cap": "8.2 percent"
   },
   "note": "Indianapolis's Capital Improvement Board taxes (hotel, food and beverage, and admissions taxes pooled), the Wisconsin Center District's room, food-and-beverage and car-rental taxes for Milwaukee's arena, and Washington's tax on arena tickets and merchandise. The records do not split these pooled streams by tax.",
   "method": "select 100 * sum(b.public_2026_m) / (select sum(public_2026_m) from capital) from buckets b join capital c using (item_id) join bucket_groups g using (bucket) where g.payer = 'shared'"
@@ -1567,7 +1784,7 @@
  "visitors_shared_share": {
   "key": "visitors_shared_share",
   "title": "Share of public capital from hotel, car-rental, restaurant-meal and ticket taxes together",
-  "value": 41.405703,
+  "value": 41.609954,
   "unit": "pct",
   "basis": "share of 2026 dollars",
   "digits": null,
@@ -1576,10 +1793,10 @@
    "ledger"
   ],
   "display": {
-   "long": "41.4 percent",
-   "short": "41.4%",
-   "title": "41.4%",
-   "cap": "41.4 percent"
+   "long": "41.6 percent",
+   "short": "41.6%",
+   "title": "41.6%",
+   "cap": "41.6 percent"
   },
   "note": "The upper bound for the money visitors paid; the lower bound is visitors_share.",
   "method": "select 100 * sum(b.public_2026_m) / (select sum(public_2026_m) from capital) from buckets b join capital c using (item_id) join bucket_groups g using (bucket) where g.payer in ('visitors', 'shared')"
@@ -1587,7 +1804,7 @@
  "other_share": {
   "key": "other_share",
   "title": "Share of public capital given as land, or with no documented funding stream",
-  "value": 15.54785,
+  "value": 15.493653,
   "unit": "pct",
   "basis": "share of 2026 dollars",
   "digits": null,
@@ -1607,7 +1824,7 @@
  "visitors_public": {
   "key": "visitors_public",
   "title": "Public capital from hotel and car-rental taxes",
-  "value": 2927.969378,
+  "value": 2958.874418,
   "unit": "usd_m",
   "basis": "2026 dollars",
   "digits": null,
@@ -1617,10 +1834,10 @@
    "fred-cpiaucns"
   ],
   "display": {
-   "long": "$2.93 billion",
-   "short": "$2.93B",
-   "title": "$2.93 Billion",
-   "cap": "$2.93 billion"
+   "long": "$2.96 billion",
+   "short": "$2.96B",
+   "title": "$2.96 Billion",
+   "cap": "$2.96 billion"
   },
   "note": "",
   "method": "select sum(b.public_2026_m) from buckets b join capital c using (item_id) join bucket_groups g using (bucket) where g.payer = 'visitors'"
@@ -1688,7 +1905,7 @@
  "residents_share_since_2014": {
   "key": "residents_share_since_2014",
   "title": "Share of public capital dated 2014 or later that came from taxes residents mostly pay",
-  "value": 61.419228,
+  "value": 60.959298,
   "unit": "pct",
   "basis": "share of 2026 dollars",
   "digits": null,
@@ -1697,10 +1914,10 @@
    "ledger"
   ],
   "display": {
-   "long": "61.4 percent",
-   "short": "61.4%",
-   "title": "61.4%",
-   "cap": "61.4 percent"
+   "long": "61.0 percent",
+   "short": "61.0%",
+   "title": "61.0%",
+   "cap": "61.0 percent"
   },
   "note": "Led by Salt Lake City's arena sales tax and Washington's general fund. Work still under way is dated 2026. The check confirms that taxes residents mostly pay supplied more than half.",
   "method": "select 100 * sum(b.public_2026_m) filter (where g.payer = 'residents') / sum(b.public_2026_m) from buckets b join capital c using (item_id) join bucket_groups g using (bucket) where c.year >= 2014"
@@ -1708,7 +1925,7 @@
  "visitors_share_since_2014": {
   "key": "visitors_share_since_2014",
   "title": "Share of public capital dated 2014 or later that came from hotel and car-rental taxes",
-  "value": 22.67803,
+  "value": 23.257045,
   "unit": "pct",
   "basis": "share of 2026 dollars",
   "digits": null,
@@ -1717,10 +1934,10 @@
    "ledger"
   ],
   "display": {
-   "long": "22.7 percent",
-   "short": "22.7%",
-   "title": "22.7%",
-   "cap": "22.7 percent"
+   "long": "23.3 percent",
+   "short": "23.3%",
+   "title": "23.3%",
+   "cap": "23.3 percent"
   },
   "note": "",
   "method": "select 100 * sum(b.public_2026_m) filter (where g.payer = 'visitors') / sum(b.public_2026_m) from buckets b join capital c using (item_id) join bucket_groups g using (bucket) where c.year >= 2014"
@@ -1748,7 +1965,7 @@
  "shared_share_since_2014": {
   "key": "shared_share_since_2014",
   "title": "Share of public capital dated 2014 or later that came from restaurant-meal and ticket taxes, alone or pooled with hotel taxes",
-  "value": 12.033879,
+  "value": 11.943765,
   "unit": "pct",
   "basis": "share of 2026 dollars",
   "digits": null,
@@ -1757,10 +1974,10 @@
    "ledger"
   ],
   "display": {
-   "long": "12.0 percent",
-   "short": "12.0%",
-   "title": "12.0%",
-   "cap": "12.0 percent"
+   "long": "11.9 percent",
+   "short": "11.9%",
+   "title": "11.9%",
+   "cap": "11.9 percent"
   },
   "note": "",
   "method": "select 100 * coalesce(sum(b.public_2026_m) filter (where g.payer = 'shared'), 0) / sum(b.public_2026_m) from buckets b join capital c using (item_id) join bucket_groups g using (bucket) where c.year >= 2014"
@@ -1768,7 +1985,7 @@
  "residents_share_since_2014_ex": {
   "key": "residents_share_since_2014_ex",
   "title": "Share from taxes residents mostly pay since 2014, leaving out the Salt Lake City and Washington deals",
-  "value": 47.817189,
+  "value": 47.334149,
   "unit": "pct",
   "basis": "share of 2026 dollars",
   "digits": null,
@@ -1777,10 +1994,10 @@
    "ledger"
   ],
   "display": {
-   "long": "47.8 percent",
-   "short": "47.8%",
-   "title": "47.8%",
-   "cap": "47.8 percent"
+   "long": "47.3 percent",
+   "short": "47.3%",
+   "title": "47.3%",
+   "cap": "47.3 percent"
   },
   "note": "A test of how much the shift depends on the two largest deals since 2014. The check confirms the share is still higher than before 2014.",
   "method": "select 100 * sum(b.public_2026_m) filter (where g.payer = 'residents') / sum(b.public_2026_m) from buckets b join capital c using (item_id) join bucket_groups g using (bucket) where c.year >= 2014 and c.team not in ('UTA', 'WAS')"
@@ -1809,7 +2026,7 @@
  "capital_since_2014": {
   "key": "capital_since_2014",
   "title": "Public capital in the 30 arenas dated 2014 or later",
-  "value": 4096.164512,
+  "value": 4127.069552,
   "unit": "usd_m",
   "basis": "2026 dollars",
   "digits": null,
@@ -1819,10 +2036,10 @@
    "fred-cpiaucns"
   ],
   "display": {
-   "long": "$4.10 billion",
-   "short": "$4.10B",
-   "title": "$4.10 Billion",
-   "cap": "$4.10 billion"
+   "long": "$4.13 billion",
+   "short": "$4.13B",
+   "title": "$4.13 Billion",
+   "cap": "$4.13 billion"
   },
   "note": "",
   "method": "select sum(public_2026_m) from capital where year >= 2014"
@@ -1854,7 +2071,7 @@
  "unvoted_since_2014_share": {
   "key": "unvoted_since_2014_share",
   "title": "Share of public capital dated 2014 or later approved with no public vote",
-  "value": 96.378856,
+  "value": 96.405973,
   "unit": "pct",
   "basis": "share of 2026 dollars",
   "digits": 0,
@@ -2644,7 +2861,7 @@
  "threats_counted": {
   "key": "threats_counted",
   "title": "Explicit or implied relocation threats by owners or the league",
-  "value": 21.0,
+  "value": 22.0,
   "unit": "count",
   "basis": "",
   "digits": null,
@@ -2653,10 +2870,10 @@
    "threat-ledger"
   ],
   "display": {
-   "long": "21",
-   "short": "21",
-   "title": "21",
-   "cap": "21"
+   "long": "22",
+   "short": "22",
+   "title": "22",
+   "cap": "22"
   },
   "note": "",
   "method": "select v from comparison where k = 'episodes_explicit_or_implied'"
@@ -2996,6 +3213,7 @@
    "dailymemphian-2",
    "memphistn-0-sports-auth-board-agenda-10-8-2026-mtg",
    "audacy-fedexforum",
+   "sports-memphis-basketball-lease-grizzlies-fedexforum-23",
    "lla-0000454ba",
    "senate-01-124-lsed-fy-26-final",
    "portland-2024-annual-comprehensive-financial-report",
@@ -3003,7 +3221,11 @@
    "portland-adopted",
    "oregonian-moda-center-talks-dundon-2026-10-21",
    "sports-city-says-moda-center-deal-005331872",
+   "katu-oregon-portland-and-multnomah-county-establish-m",
+   "opb-portland-moda-center-negotiations-update",
    "wtop-dallas-mavericks-have-deal-for-arena-site-that-w",
+   "dallascityhall-entertainment-district-termsheet",
+   "dallascityhall-entertainment-district-faqs",
    "frontofficesports-comcasts-400-million-wells-fargo-center-up",
    "whyy-south-philadelphia-new-arena-design-76ers-comcas",
    "ksat-spurs-consider-a-downtown-move",
@@ -3265,7 +3487,7 @@
  "non_construction_public": {
   "key": "non_construction_public",
   "title": "Public money in the 30 arenas other than construction (purchases, renovations and yearly payments)",
-  "value": 4198.47675,
+  "value": 4229.38179,
   "unit": "usd_m",
   "basis": "2026 dollars",
   "digits": null,
@@ -3275,10 +3497,10 @@
    "fred-cpiaucns"
   ],
   "display": {
-   "long": "$4.20 billion",
-   "short": "$4.20B",
-   "title": "$4.20 Billion",
-   "cap": "$4.20 billion"
+   "long": "$4.23 billion",
+   "short": "$4.23B",
+   "title": "$4.23 Billion",
+   "cap": "$4.23 billion"
   },
   "note": "",
   "method": "select sum(public_2026_m) from items where core and kind <> 'construction'"
@@ -3567,7 +3789,7 @@
  "items_n": {
   "key": "items_n",
   "title": "Money rows in the ledger",
-  "value": 196.0,
+  "value": 197.0,
   "unit": "count",
   "basis": "",
   "digits": null,
@@ -3576,10 +3798,10 @@
    "ledger"
   ],
   "display": {
-   "long": "196",
-   "short": "196",
-   "title": "196",
-   "cap": "196"
+   "long": "197",
+   "short": "197",
+   "title": "197",
+   "cap": "197"
   },
   "note": "",
   "method": "select count(*) from items"
@@ -3587,7 +3809,7 @@
  "sources_n": {
   "key": "sources_n",
   "title": "Documents in the bibliography (not counting this site's own ledgers)",
-  "value": 589.0,
+  "value": 631.0,
   "unit": "count",
   "basis": "",
   "digits": null,
@@ -3596,10 +3818,10 @@
    "ledger"
   ],
   "display": {
-   "long": "589",
-   "short": "589",
-   "title": "589",
-   "cap": "589"
+   "long": "631",
+   "short": "631",
+   "title": "631",
+   "cap": "631"
   },
   "note": "",
   "method": "select count(*) from sources where publisher <> 'This site'"
@@ -3607,7 +3829,7 @@
  "sources_government": {
   "key": "sources_government",
   "title": "Government sources",
-  "value": 166.0,
+  "value": 192.0,
   "unit": "count",
   "basis": "",
   "digits": null,
@@ -3616,10 +3838,10 @@
    "ledger"
   ],
   "display": {
-   "long": "166",
-   "short": "166",
-   "title": "166",
-   "cap": "166"
+   "long": "192",
+   "short": "192",
+   "title": "192",
+   "cap": "192"
   },
   "note": "",
   "method": "select count(*) from sources where origin = 'government' and publisher <> 'This site'"
@@ -3647,7 +3869,7 @@
  "sources_team": {
   "key": "sources_team",
   "title": "Team or league sources",
-  "value": 32.0,
+  "value": 34.0,
   "unit": "count",
   "basis": "",
   "digits": null,
@@ -3656,10 +3878,10 @@
    "ledger"
   ],
   "display": {
-   "long": "32",
-   "short": "32",
-   "title": "32",
-   "cap": "32"
+   "long": "34",
+   "short": "34",
+   "title": "34",
+   "cap": "34"
   },
   "note": "",
   "method": "select count(*) from sources where origin = 'team_or_league' and publisher <> 'This site'"
@@ -3667,7 +3889,7 @@
  "sources_independent": {
   "key": "sources_independent",
   "title": "Independent sources",
-  "value": 389.0,
+  "value": 403.0,
   "unit": "count",
   "basis": "",
   "digits": null,
@@ -3676,10 +3898,10 @@
    "ledger"
   ],
   "display": {
-   "long": "389",
-   "short": "389",
-   "title": "389",
-   "cap": "389"
+   "long": "403",
+   "short": "403",
+   "title": "403",
+   "cap": "403"
   },
   "note": "",
   "method": "select count(*) from sources where origin = 'independent' and publisher <> 'This site'"
@@ -3687,7 +3909,7 @@
  "construction_share": {
   "key": "construction_share",
   "title": "Building's share of public money, counting tax breaks and Barclays Center's PILOT bonds as building money",
-  "value": 52.999099,
+  "value": 52.857804,
   "unit": "pct",
   "basis": "share of 2026 dollars",
   "digits": 0,
@@ -3707,7 +3929,7 @@
  "after_opening_share": {
   "key": "after_opening_share",
   "title": "Share of public money that came after the arenas opened, counting tax breaks",
-  "value": 47.000901,
+  "value": 47.142196,
   "unit": "pct",
   "basis": "share of 2026 dollars",
   "digits": 0,
@@ -4011,7 +4233,7 @@
  "after_public": {
   "key": "after_public",
   "title": "Public money that came after the arenas opened, counting property-tax breaks",
-  "value": 5433.939426,
+  "value": 5464.844466,
   "unit": "usd_m",
   "basis": "2026 dollars",
   "digits": null,
@@ -4023,10 +4245,10 @@
    "fred-cpiaucns"
   ],
   "display": {
-   "long": "$5.43 billion",
-   "short": "$5.43B",
-   "title": "$5.43 Billion",
-   "cap": "$5.43 billion"
+   "long": "$5.46 billion",
+   "short": "$5.46B",
+   "title": "$5.46 Billion",
+   "cap": "$5.46 billion"
   },
   "note": "Renovations, purchases, yearly payments and property-tax breaks; the expanded total less the money to build. The check confirms that the tax breaks counted year by year add up to the ledger's totals.",
   "method": "select sum(public_2026_m) from after_items"
@@ -4057,7 +4279,7 @@
  "after_owed_share": {
   "key": "after_owed_share",
   "title": "Share of the public money after opening that is owed under agreements and laws already in place",
-  "value": 41.880868,
+  "value": 41.644021,
   "unit": "pct",
   "basis": "share of 2026 dollars",
   "digits": 0,
@@ -4077,7 +4299,7 @@
  "after_deals": {
   "key": "after_deals",
   "title": "Public money after opening that came in new renovation and purchase deals",
-  "value": 3158.158447,
+  "value": 3189.063487,
   "unit": "usd_m",
   "basis": "2026 dollars",
   "digits": null,
@@ -4086,10 +4308,10 @@
    "ledger"
   ],
   "display": {
-   "long": "$3.16 billion",
-   "short": "$3.16B",
-   "title": "$3.16 Billion",
-   "cap": "$3.16 billion"
+   "long": "$3.19 billion",
+   "short": "$3.19B",
+   "title": "$3.19 Billion",
+   "cap": "$3.19 billion"
   },
   "note": "",
   "method": "select sum(public_2026_m) from after_items where timing = 'deal'"
@@ -4097,7 +4319,7 @@
  "after_voters_share": {
   "key": "after_voters_share",
   "title": "Share of the public money after opening that voters approved",
-  "value": 9.406244,
+  "value": 9.35305,
   "unit": "pct",
   "basis": "share of 2026 dollars",
   "digits": 0,
@@ -4121,7 +4343,7 @@
  "after_more_n": {
   "key": "after_more_n",
   "title": "Arenas where the public has paid more after opening than it did to build them",
-  "value": 11.0,
+  "value": 12.0,
   "unit": "count",
   "basis": "",
   "digits": null,
@@ -4130,12 +4352,12 @@
    "ledger"
   ],
   "display": {
-   "long": "11",
-   "short": "11",
-   "title": "11",
-   "cap": "11"
+   "long": "12",
+   "short": "12",
+   "title": "12",
+   "cap": "12"
   },
-  "note": "New York, Indianapolis, Washington, Salt Lake City, Miami, Minneapolis, New Orleans, Phoenix, Atlanta, Oklahoma City and Chicago. In Oklahoma City and New Orleans the two amounts are within 3 percent of each other.",
+  "note": "New York, Indianapolis, Washington, Salt Lake City, Miami, Charlotte, Minneapolis, New Orleans, Phoenix, Atlanta, Oklahoma City and Chicago. In Oklahoma City and New Orleans the two amounts are within 3 percent of each other, and in Charlotte within 5 percent.",
   "method": "select count(*) from after_by_arena where more_after"
  },
  "after_arenas_n": {
@@ -4481,7 +4703,9 @@
    "oregon-moda-center-arena-comparable-structure-overview",
    "portland-adopted",
    "oregonian-moda-center-talks-dundon-2026-10-21",
-   "sports-city-says-moda-center-deal-005331872"
+   "sports-city-says-moda-center-deal-005331872",
+   "katu-oregon-portland-and-multnomah-county-establish-m",
+   "opb-portland-moda-center-negotiations-update"
   ],
   "display": {
    "long": "$1.2 million",
@@ -5286,7 +5510,7 @@
  "value_bottom10_public": {
   "key": "value_bottom10_public",
   "title": "Public money in the arenas of the 10 least valuable teams",
-  "value": 4767.023586,
+  "value": 4797.928626,
   "unit": "usd_m",
   "basis": "2026 dollars",
   "digits": null,
@@ -5297,10 +5521,10 @@
    "fred-cpiaucns"
   ],
   "display": {
-   "long": "$4.77 billion",
-   "short": "$4.77B",
-   "title": "$4.77 Billion",
-   "cap": "$4.77 billion"
+   "long": "$4.80 billion",
+   "short": "$4.80B",
+   "title": "$4.80 Billion",
+   "cap": "$4.80 billion"
   },
   "note": "Values are Forbes's estimates of October 2026. Public money is the ledger's, without tax breaks. The check confirms that no two teams tie at the edges of the groups.",
   "method": "with r as (select team, row_number() over (order by forbes_2026_b, team) as k from team_values) select sum(i.public_2026_m) from items i join r using (team) where i.core and r.k <= 10"
@@ -5329,7 +5553,7 @@
  "value_bottom10_share": {
   "key": "value_bottom10_share",
   "title": "Share of all public money in the arenas of the 10 least valuable teams",
-  "value": 49.720038,
+  "value": 49.88159,
   "unit": "pct",
   "basis": "share of 2026 dollars",
   "digits": null,
@@ -5339,10 +5563,10 @@
    "team-ledger"
   ],
   "display": {
-   "long": "49.7 percent",
-   "short": "49.7%",
-   "title": "49.7%",
-   "cap": "49.7 percent"
+   "long": "49.9 percent",
+   "short": "49.9%",
+   "title": "49.9%",
+   "cap": "49.9 percent"
   },
   "note": "",
   "method": "with r as (select team, row_number() over (order by forbes_2026_b, team) as k from team_values) select 100 * sum(i.public_2026_m) filter (where r.k <= 10) / sum(i.public_2026_m) from items i join r using (team) where i.core"
@@ -5458,7 +5682,7 @@
  "value_bottom10_spend_share": {
   "key": "value_bottom10_spend_share",
   "title": "Public share of everything spent on the arenas of the 10 least valuable teams",
-  "value": 62.573875,
+  "value": 62.725089,
   "unit": "pct",
   "basis": "share of 2026 dollars",
   "digits": 0,
@@ -5742,7 +5966,7 @@
  "finance_teams_public": {
   "key": "finance_teams_public",
   "title": "Public money, with tax breaks, in the arenas of teams with a controlling owner from finance or a current fund stake",
-  "value": 4921.476339,
+  "value": 4952.381379,
   "unit": "usd_m",
   "basis": "2026 dollars",
   "digits": null,
@@ -5752,10 +5976,10 @@
    "ledger"
   ],
   "display": {
-   "long": "$4.92 billion",
-   "short": "$4.92B",
-   "title": "$4.92 Billion",
-   "cap": "$4.92 billion"
+   "long": "$4.95 billion",
+   "short": "$4.95B",
+   "title": "$4.95 Billion",
+   "cap": "$4.95 billion"
   },
   "note": "",
   "method": "with t as (select v.team from team_values v where v.owner_class <> 'other' or exists (select 1 from investors i where i.team = v.team and i.status = 'current')) select (select sum(public_2026_m) from items where core and team in (select team from t)) + (select sum(coalesce(pilot_2026_m, 0) + case when tax_break_in_expanded_total = 'Y' then tax_break_cumulative_2026_m else 0 end) from arenas where team in (select team from t))"
@@ -5763,7 +5987,7 @@
  "finance_teams_share": {
   "key": "finance_teams_share",
   "title": "Share of all core public money held by the arenas of teams with a controlling owner from finance or a current fund stake",
-  "value": 51.33098,
+  "value": 51.487355,
   "unit": "pct",
   "basis": "share of 2026 dollars",
   "digits": 0,
@@ -5784,7 +6008,7 @@
  "finance_teams_after": {
   "key": "finance_teams_after",
   "title": "Of the public money in the arenas of finance-owned or fund-held teams, the part counted after the current finance owner or fund arrived",
-  "value": 2439.278,
+  "value": 2470.18304,
   "unit": "usd_m",
   "basis": "2026 dollars",
   "digits": null,
@@ -5794,10 +6018,10 @@
    "ledger"
   ],
   "display": {
-   "long": "$2.44 billion",
-   "short": "$2.44B",
-   "title": "$2.44 Billion",
-   "cap": "$2.44 billion"
+   "long": "$2.47 billion",
+   "short": "$2.47B",
+   "title": "$2.47 Billion",
+   "cap": "$2.47 billion"
   },
   "note": "Items dated by the ledger's year rule (construction at opening, renovations at the middle year of the work, work under way at 2026). Entry is the year the current controlling owner from finance took control, or the first year a fund now holding a stake bought in, whichever came first; the Timberwolves' fund stake has no date and is left out. Mostly the Salt Lake City, Washington, Detroit and Milwaukee deals. The check confirms that it is about half.",
   "method": "with ent as ( select v.team, least(case when v.owner_class <> 'other' then v.control_year end, (select min(cast(substr(i.entered, 1, 4) as integer)) from investors i where i.team = v.team and i.status = 'current')) as entry from team_values v where v.owner_class <> 'other' or exists (select 1 from investors i where i.team = v.team and i.status = 'current')) select sum(i.public_2026_m) from items i join ent e using (team) where i.core and i.year >= e.entry"
@@ -5805,7 +6029,7 @@
  "finance_teams_after_share": {
   "key": "finance_teams_after_share",
   "title": "The same money as a share of all the public money in those arenas",
-  "value": 49.563949,
+  "value": 49.878692,
   "unit": "pct",
   "basis": "share of 2026 dollars",
   "digits": 0,
@@ -6889,5 +7113,614 @@
   },
   "note": "",
   "method": "select (select sum(fed_tax_expenditure_pv_2026_m) from arenas) * 1e6 / households from us_households"
+ },
+ "beyond_practice_total": {
+  "key": "beyond_practice_total",
+  "title": "Public money for NBA teams' practice facilities outside the arenas, where an amount is documented",
+  "value": 252.671792,
+  "unit": "usd_m",
+  "basis": "2026 dollars; building money at the opening year, money paid over time and planned buildings at face value",
+  "digits": null,
+  "label": "a",
+  "sources": [
+   "fred-cpiaucns",
+   "ajc-kakfzxw33t7rukip1vg1yn",
+   "amp-thunder-will-report-to-new-practice-facility",
+   "brookhavencityga-fileopen",
+   "charlottenc-charlottenc",
+   "charlottenc-charlottenc-3",
+   "charlottenc-charlottenc-4",
+   "degc-ugd-4",
+   "degc-ugd-5",
+   "dmped-new-entertainment-and-sports-arena",
+   "eventsdc-public-esa-budget-report-20180830v1",
+   "gothamist-companies-that-got-huge-tax-breaks-in-njs-poores",
+   "insidernj-new-jersey-task-force-on-edas-tax-incentives-sec",
+   "lla-lsed-audit-fy2014",
+   "nba-pelicans-provide-tour-practice-facility",
+   "news9-voters-approve-sales-tax-extension",
+   "njeda-10142016-agenda",
+   "njeda-njeda-final-incentives-report-governor"
+  ],
+  "display": {
+   "long": "$253 million",
+   "short": "$253M",
+   "title": "$253 Million",
+   "cap": "$253 million"
+  },
+  "note": "Not in the 30-arena totals.",
+  "method": "select sum(public_2026_m) from beyond_arenas where kind = 'practice'"
+ },
+ "beyond_practice_n": {
+  "key": "beyond_practice_n",
+  "title": "NBA practice facilities with a documented public amount",
+  "value": 7.0,
+  "unit": "count",
+  "basis": "",
+  "digits": null,
+  "label": "a",
+  "sources": [
+   "ajc-kakfzxw33t7rukip1vg1yn",
+   "amp-thunder-will-report-to-new-practice-facility",
+   "brookhavencityga-fileopen",
+   "charlottenc-charlottenc",
+   "charlottenc-charlottenc-3",
+   "charlottenc-charlottenc-4",
+   "degc-ugd-4",
+   "degc-ugd-5",
+   "dmped-new-entertainment-and-sports-arena",
+   "eventsdc-public-esa-budget-report-20180830v1",
+   "gothamist-companies-that-got-huge-tax-breaks-in-njs-poores",
+   "insidernj-new-jersey-task-force-on-edas-tax-incentives-sec",
+   "lla-lsed-audit-fy2014",
+   "nba-pelicans-provide-tour-practice-facility",
+   "news9-voters-approve-sales-tax-extension",
+   "njeda-10142016-agenda",
+   "njeda-njeda-final-incentives-report-governor"
+  ],
+  "display": {
+   "long": "seven",
+   "short": "7",
+   "title": "Seven",
+   "cap": "Seven"
+  },
+  "note": "",
+  "method": "select count(*) from beyond_arenas where kind = 'practice' and public_m is not null"
+ },
+ "beyond_gl_total": {
+  "key": "beyond_gl_total",
+  "title": "Public money for G League arenas built, improved or subsidized for NBA teams' affiliates, where documented",
+  "value": 217.773019,
+  "unit": "usd_m",
+  "basis": "2026 dollars; building money at the opening year, money paid over time at face value",
+  "digits": null,
+  "label": "a",
+  "sources": [
+   "fred-cpiaucns",
+   "cms7files-fiscal-year-2024",
+   "fac-2018-06-census-0000201444",
+   "ibj-noblesville-woos-mad-ants-from-fort-wayne-planni",
+   "kenner-02052026-486",
+   "kenner-03052026-495",
+   "nba-new-orleans-pelicans-purchase-nba-g-league-team",
+   "oshkoshwi-electronicfile",
+   "public-100127-edinburg-tirz-4",
+   "sboa-84633a"
+  ],
+  "display": {
+   "long": "$218 million",
+   "short": "$218M",
+   "title": "$218 Million",
+   "cap": "$218 million"
+  },
+  "note": "",
+  "method": "select sum(public_2026_m) from beyond_arenas where kind = 'gleague'"
+ },
+ "beyond_gl_n": {
+  "key": "beyond_gl_n",
+  "title": "G League arenas in that count",
+  "value": 5.0,
+  "unit": "count",
+  "basis": "",
+  "digits": null,
+  "label": "a",
+  "sources": [
+   "cms7files-fiscal-year-2024",
+   "fac-2018-06-census-0000201444",
+   "ibj-noblesville-woos-mad-ants-from-fort-wayne-planni",
+   "kenner-02052026-486",
+   "kenner-03052026-495",
+   "nba-new-orleans-pelicans-purchase-nba-g-league-team",
+   "oshkoshwi-electronicfile",
+   "public-100127-edinburg-tirz-4",
+   "sboa-84633a"
+  ],
+  "display": {
+   "long": "five",
+   "short": "5",
+   "title": "Five",
+   "cap": "Five"
+  },
+  "note": "",
+  "method": "select count(*) from beyond_arenas where kind = 'gleague' and public_m is not null"
+ },
+ "beyond_total": {
+  "key": "beyond_total",
+  "title": "Public money for practice facilities and G League arenas together, outside the arena totals",
+  "value": 470.444811,
+  "unit": "usd_m",
+  "basis": "2026 dollars",
+  "digits": null,
+  "label": "a",
+  "sources": [
+   "fred-cpiaucns",
+   "ajc-kakfzxw33t7rukip1vg1yn",
+   "amp-thunder-will-report-to-new-practice-facility",
+   "brookhavencityga-fileopen",
+   "charlottenc-charlottenc",
+   "charlottenc-charlottenc-3",
+   "charlottenc-charlottenc-4",
+   "cms7files-fiscal-year-2024",
+   "degc-ugd-4",
+   "degc-ugd-5",
+   "dmped-new-entertainment-and-sports-arena",
+   "eventsdc-public-esa-budget-report-20180830v1",
+   "fac-2018-06-census-0000201444",
+   "gothamist-companies-that-got-huge-tax-breaks-in-njs-poores",
+   "ibj-noblesville-woos-mad-ants-from-fort-wayne-planni",
+   "insidernj-new-jersey-task-force-on-edas-tax-incentives-sec",
+   "kenner-02052026-486",
+   "kenner-03052026-495",
+   "lla-lsed-audit-fy2014",
+   "nba-new-orleans-pelicans-purchase-nba-g-league-team",
+   "nba-pelicans-provide-tour-practice-facility",
+   "news9-voters-approve-sales-tax-extension",
+   "njeda-10142016-agenda",
+   "njeda-njeda-final-incentives-report-governor",
+   "oshkoshwi-electronicfile",
+   "public-100127-edinburg-tirz-4",
+   "sboa-84633a"
+  ],
+  "display": {
+   "long": "$470 million",
+   "short": "$470M",
+   "title": "$470 Million",
+   "cap": "$470 million"
+  },
+  "note": "",
+  "method": "select sum(public_2026_m) from beyond_arenas"
+ },
+ "pf_phi": {
+  "key": "pf_phi",
+  "title": "New Jersey tax credits for the 76ers' Camden training complex, as certified (equal to its certified cost)",
+  "value": 79.561774,
+  "unit": "usd_m",
+  "basis": "nominal; approved at $82.04 million",
+  "digits": 1,
+  "label": "b",
+  "sources": [
+   "insidernj-new-jersey-task-force-on-edas-tax-incentives-sec",
+   "njeda-njeda-final-incentives-report-governor",
+   "njeda-10142016-agenda",
+   "gothamist-companies-that-got-huge-tax-breaks-in-njs-poores"
+  ],
+  "display": {
+   "long": "$79.6 million",
+   "short": "$79.6M",
+   "title": "$79.6 Million",
+   "cap": "$79.6 million"
+  },
+  "note": "",
+  "method": "select public_m from beyond_arenas where id = 'phi_camden'"
+ },
+ "pf_phi_jobs": {
+  "key": "pf_phi_jobs",
+  "title": "Jobs the 76ers were to bring to Camden from Philadelphia",
+  "value": 250.0,
+  "unit": "count",
+  "basis": "",
+  "digits": null,
+  "label": "b",
+  "sources": [
+   "insidernj-new-jersey-task-force-on-edas-tax-incentives-sec"
+  ],
+  "display": {
+   "long": "250",
+   "short": "250",
+   "title": "250",
+   "cap": "250"
+  },
+  "note": "",
+  "method": "Entered by hand; confirmed against data/authorities/beyond_arenas.csv (id=phi_camden, column how: \"to bring 250 jobs to Camden from Philadelphia\")"
+ },
+ "pf_phi_gap": {
+  "key": "pf_phi_gap",
+  "title": "Cost gap between Camden and the Philadelphia site that the credits were meant to close, per the state's 2018 review",
+  "value": 42.5,
+  "unit": "usd_m",
+  "basis": "over the 15-year commitment",
+  "digits": 1,
+  "label": "b",
+  "sources": [
+   "njeda-njeda-final-incentives-report-governor"
+  ],
+  "display": {
+   "long": "$42.5 million",
+   "short": "$42.5M",
+   "title": "$42.5 Million",
+   "cap": "$42.5 million"
+  },
+  "note": "",
+  "method": "Entered by hand; confirmed against data/authorities/beyond_arenas.csv (id=phi_camden, column how: \"about $42.5M over 15 years\")"
+ },
+ "pf_phi_residents": {
+  "key": "pf_phi_residents",
+  "title": "Camden residents among the 76ers' employees there, 2023",
+  "value": 11.0,
+  "unit": "count",
+  "basis": "",
+  "digits": null,
+  "label": "c",
+  "sources": [
+   "gothamist-companies-that-got-huge-tax-breaks-in-njs-poores"
+  ],
+  "display": {
+   "long": "11",
+   "short": "11",
+   "title": "11",
+   "cap": "11"
+  },
+  "note": "",
+  "method": "Entered by hand; confirmed against data/authorities/beyond_arenas.csv (id=phi_camden, column how: \"employed 11 Camden residents of 275\")"
+ },
+ "pf_phi_employees": {
+  "key": "pf_phi_employees",
+  "title": "76ers employees in Camden, 2023",
+  "value": 275.0,
+  "unit": "count",
+  "basis": "",
+  "digits": null,
+  "label": "c",
+  "sources": [
+   "gothamist-companies-that-got-huge-tax-breaks-in-njs-poores"
+  ],
+  "display": {
+   "long": "275",
+   "short": "275",
+   "title": "275",
+   "cap": "275"
+  },
+  "note": "",
+  "method": "Entered by hand; confirmed against data/authorities/beyond_arenas.csv (id=phi_camden, column how: \"of 275 employees\")"
+ },
+ "pf_was": {
+  "key": "pf_was",
+  "title": "Public money for Washington's practice arena for the Wizards (final cost less Monumental's $5 million)",
+  "value": 63.887893,
+  "unit": "usd_m",
+  "basis": "nominal",
+  "digits": 1,
+  "label": "a",
+  "sources": [
+   "eventsdc-public-esa-budget-report-20180830v1",
+   "dmped-new-entertainment-and-sports-arena"
+  ],
+  "display": {
+   "long": "$63.9 million",
+   "short": "$63.9M",
+   "title": "$63.9 Million",
+   "cap": "$63.9 million"
+  },
+  "note": "",
+  "method": "select public_m from beyond_arenas where id = 'was_esa'"
+ },
+ "pf_was_share": {
+  "key": "pf_was_share",
+  "title": "Public share of the cost of Washington's practice arena for the Wizards",
+  "value": 92.741831,
+  "unit": "pct",
+  "basis": "",
+  "digits": 0,
+  "label": "a",
+  "sources": [
+   "eventsdc-public-esa-budget-report-20180830v1",
+   "dmped-new-entertainment-and-sports-arena"
+  ],
+  "display": {
+   "long": "93 percent",
+   "short": "93%",
+   "title": "93%",
+   "cap": "93 percent"
+  },
+  "note": "",
+  "method": "select 100 * public_m / cost_m from beyond_arenas where id = 'was_esa'"
+ },
+ "pf_cha": {
+  "key": "pf_cha",
+  "title": "Charlotte money left for the Hornets' practice facility after the 2024 revision",
+  "value": 30.0,
+  "unit": "usd_m",
+  "basis": "nominal",
+  "digits": null,
+  "label": "b",
+  "sources": [
+   "charlottenc-charlottenc-3",
+   "charlottenc-charlottenc",
+   "charlottenc-charlottenc-4"
+  ],
+  "display": {
+   "long": "$30 million",
+   "short": "$30M",
+   "title": "$30 Million",
+   "cap": "$30 million"
+  },
+  "note": "",
+  "method": "select public_m from beyond_arenas where id = 'cha_pec'"
+ },
+ "pf_cha_moved": {
+  "key": "pf_cha_moved",
+  "title": "Practice-facility money Charlotte moved to the arena in 2024",
+  "value": 30.0,
+  "unit": "usd_m",
+  "basis": "nominal",
+  "digits": null,
+  "label": "b",
+  "sources": [
+   "charlottenc-charlottenc",
+   "charlottenc-charlottenc-2"
+  ],
+  "display": {
+   "long": "$30 million",
+   "short": "$30M",
+   "title": "$30 Million",
+   "cap": "$30 million"
+  },
+  "note": "",
+  "method": "Entered by hand; confirmed against data/ledger/ledger_items.csv (item_id=CHA-renovation-2, column note: \"moving $30M of the practice-facility money to new work in the arena\")"
+ },
+ "pf_cha_rent": {
+  "key": "pf_cha_rent",
+  "title": "Yearly rent on the city land for the Hornets' practice facility",
+  "value": 10.0,
+  "unit": "usd",
+  "basis": "",
+  "digits": null,
+  "label": "b",
+  "sources": [
+   "charlottenc-charlottenc-4"
+  ],
+  "display": {
+   "long": "$10",
+   "short": "$10",
+   "title": "$10",
+   "cap": "$10"
+  },
+  "note": "",
+  "method": "Entered by hand; confirmed against data/authorities/beyond_arenas.csv (id=cha_pec, column how: \"leased for $10 a year for 99 years\")"
+ },
+ "pf_det": {
+  "key": "pf_det",
+  "title": "Tax-increment repayments Detroit's brownfield authority approved for the Pistons' headquarters and practice facility",
+  "value": 19.348568,
+  "unit": "usd_m",
+  "basis": "nominal, approved in 2017; amount repaid so far not published",
+  "digits": 1,
+  "label": "b",
+  "sources": [
+   "degc-ugd-4",
+   "degc-ugd-5"
+  ],
+  "display": {
+   "long": "$19.3 million",
+   "short": "$19.3M",
+   "title": "$19.3 Million",
+   "cap": "$19.3 million"
+  },
+  "note": "",
+  "method": "select public_m from beyond_arenas where id = 'det_pistons'"
+ },
+ "pf_mil_price": {
+  "key": "pf_mil_price",
+  "title": "Price Milwaukee County took for the land under the Bucks' training center and three other blocks",
+  "value": 1.0,
+  "unit": "usd",
+  "basis": "",
+  "digits": null,
+  "label": "b",
+  "sources": [
+   "legistar-milwaukeecounty"
+  ],
+  "display": {
+   "long": "$1",
+   "short": "$1",
+   "title": "$1",
+   "cap": "$1"
+  },
+  "note": "",
+  "method": "Entered by hand; confirmed against data/authorities/beyond_arenas.csv (id=mil_bucks, column how: \"County land sold for $1\")"
+ },
+ "pf_atl_pct": {
+  "key": "pf_atl_pct",
+  "title": "Share of the property tax the Hawks pay Brookhaven's development authority as rent; the rest is abated for them",
+  "value": 50.0,
+  "unit": "pct",
+  "basis": "",
+  "digits": 0,
+  "label": "b",
+  "sources": [
+   "brookhavencityga-fileopen"
+  ],
+  "display": {
+   "long": "50 percent",
+   "short": "50%",
+   "title": "50%",
+   "cap": "50 percent"
+  },
+  "note": "",
+  "method": "Entered by hand; confirmed against data/authorities/beyond_arenas.csv (id=atl_brookhaven, column how: \"A 15-year abatement of half the property tax\")"
+ },
+ "pf_atl_years": {
+  "key": "pf_atl_years",
+  "title": "Years of the Hawks' practice-facility tax abatement",
+  "value": 15.0,
+  "unit": "count",
+  "basis": "",
+  "digits": null,
+  "label": "b",
+  "sources": [
+   "brookhavencityga-fileopen"
+  ],
+  "display": {
+   "long": "15",
+   "short": "15",
+   "title": "15",
+   "cap": "15"
+  },
+  "note": "",
+  "method": "Entered by hand; confirmed against data/authorities/beyond_arenas.csv (id=atl_brookhaven, column how: \"A 15-year abatement\")"
+ },
+ "gl_cp": {
+  "key": "gl_cp",
+  "title": "College Park's money for the arena it built for the Hawks' G League team",
+  "value": 44.785,
+  "unit": "usd_m",
+  "basis": "nominal",
+  "digits": 1,
+  "label": "b",
+  "sources": [
+   "fac-2018-06-census-0000201444"
+  ],
+  "display": {
+   "long": "$44.8 million",
+   "short": "$44.8M",
+   "title": "$44.8 Million",
+   "cap": "$44.8 million"
+  },
+  "note": "",
+  "method": "select public_m from beyond_arenas where id = 'gl_college_park'"
+ },
+ "gl_cp_gf": {
+  "key": "gl_cp_gf",
+  "title": "Part of College Park's arena money taken from its general fund",
+  "value": 9.0,
+  "unit": "usd_m",
+  "basis": "nominal",
+  "digits": 0,
+  "label": "b",
+  "sources": [
+   "fac-2018-06-census-0000201444"
+  ],
+  "display": {
+   "long": "$9 million",
+   "short": "$9M",
+   "title": "$9 Million",
+   "cap": "$9 million"
+  },
+  "note": "",
+  "method": "Entered by hand; confirmed against data/authorities/beyond_arenas.csv (id=gl_college_park, column how: \"plus $9M from the general fund\")"
+ },
+ "gl_nob": {
+  "key": "gl_nob",
+  "title": "Noblesville's bonds for the arena that drew the Pacers' G League team",
+  "value": 93.71,
+  "unit": "usd_m",
+  "basis": "nominal; a garage, roads and site work took another $63.69 million",
+  "digits": 1,
+  "label": "b",
+  "sources": [
+   "sboa-84633a",
+   "ibj-noblesville-woos-mad-ants-from-fort-wayne-planni"
+  ],
+  "display": {
+   "long": "$93.7 million",
+   "short": "$93.7M",
+   "title": "$93.7 Million",
+   "cap": "$93.7 million"
+  },
+  "note": "",
+  "method": "select public_m from beyond_arenas where id = 'gl_noblesville'"
+ },
+ "gl_nob_plan": {
+  "key": "gl_nob_plan",
+  "title": "Noblesville's arena cost as planned in 2023",
+  "value": 36.5,
+  "unit": "usd_m",
+  "basis": "nominal",
+  "digits": 1,
+  "label": "c",
+  "sources": [
+   "ibj-noblesville-woos-mad-ants-from-fort-wayne-planni"
+  ],
+  "display": {
+   "long": "$36.5 million",
+   "short": "$36.5M",
+   "title": "$36.5 Million",
+   "cap": "$36.5 million"
+  },
+  "note": "",
+  "method": "Entered by hand; confirmed against data/authorities/beyond_arenas.csv (id=gl_noblesville, column how: \"The 2023 plan put the arena at $36.5M\")"
+ },
+ "gl_edi": {
+  "key": "gl_edi",
+  "title": "Edinburg's bonds for the arena built for the Rockets' G League team",
+  "value": 40.725,
+  "unit": "usd_m",
+  "basis": "nominal",
+  "digits": 1,
+  "label": "b",
+  "sources": [
+   "cms7files-fiscal-year-2024",
+   "public-100127-edinburg-tirz-4"
+  ],
+  "display": {
+   "long": "$40.7 million",
+   "short": "$40.7M",
+   "title": "$40.7 Million",
+   "cap": "$40.7 million"
+  },
+  "note": "",
+  "method": "select public_m from beyond_arenas where id = 'gl_edinburg'"
+ },
+ "gl_kenner": {
+  "key": "gl_kenner",
+  "title": "Improvements Kenner will repay to the Pelicans' G League team by waiving rent and sharing a ticket fee",
+  "value": 5.0,
+  "unit": "usd_m",
+  "basis": "nominal, about; plus 2 percent interest",
+  "digits": 0,
+  "label": "b",
+  "sources": [
+   "kenner-03052026-495",
+   "kenner-02052026-486",
+   "nba-new-orleans-pelicans-purchase-nba-g-league-team"
+  ],
+  "display": {
+   "long": "$5 million",
+   "short": "$5M",
+   "title": "$5 Million",
+   "cap": "$5 million"
+  },
+  "note": "",
+  "method": "select public_m from beyond_arenas where id = 'gl_kenner'"
+ },
+ "agha_markets": {
+  "key": "agha_markets",
+  "title": "Metropolitan and micropolitan areas in Agha and Rascher's study of major- and development-league teams and stadiums",
+  "value": 871.0,
+  "unit": "count",
+  "basis": "",
+  "digits": null,
+  "label": "b",
+  "sources": [
+   "agha-rascher-2021"
+  ],
+  "display": {
+   "long": "871",
+   "short": "871",
+   "title": "871",
+   "cap": "871"
+  },
+  "note": "",
+  "method": "Entered by hand; confirmed against data/inputs/research_claims.csv (key=agha_markets, column quote: \"across 871 Metropolitan and Micropolitan Statistical Areas\")"
  }
 }

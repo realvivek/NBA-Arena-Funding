@@ -4,7 +4,7 @@ Generated from threat_ledger.csv; dollars are nominal public CAPITAL commitments
 CLASSIFICATION RULE
 - Threat group (T): the owner or the league made an explicit threat (named another city, filed/announced a move, sold to a buyer intending to move, or the league stated it would move/buy the team) or an implied threat (talks with another city, "exploring options", invoking or holding a lease out clause, sale to an out-of-town buyer with no commitment to keep the team, sale offered with no relocation restriction) during the same arena campaign that produced the approval.
 - No-threat group (N): no such owner/league statement found. Includes cases where only public officials cited relocation risk (OKC 2023, flagged) and two 1998-99 cases with unclear records (DAL 1998, SAS 1999, flagged).
-- Excluded: operating-only deals (IND 2010 $33.5M; MEM 2022 $44.8M; both threat cases), the 1997 Sacramento loan, unexecuted term sheets (SAC 2012), pending deals (MEM 2024, POR 2026, HOU 2026), and destination-city money (reported separately below).
+- Excluded: operating-only deals (IND 2010 $33.5M; MEM 2022 $44.8M; both threat cases), the 1997 Sacramento loan, unexecuted term sheets (SAC 2012), pending deals (MEM 2024, POR 2026, HOU 2026, DAL 2026), and destination-city money (reported separately below).
 - Public share = public capital / total project cost where both are known (n/a for MIN 1994 purchase, CHA 2022, UTA 2024).
 
 DEALS
@@ -64,11 +64,11 @@ S7: stratified - RENOVATIONS/UPGRADES only
   threat: n=3 | public $ (2025$) median 189, mean 263 | public share n=3 median 64%, mean 76%
   no threat: n=9 | public $ (2025$) median 191, mean 254 | public share n=7 median 78%, mean 73%
 
-THREAT OUTCOMES (explicit/implied episodes in threat_ledger.csv: n=21)
+THREAT OUTCOMES (explicit/implied episodes in threat_ledger.csv: n=22)
 - Same-city public money approved afterward: 12 (E01, E03, E07, E10, E14, E15, E17, E18, E19, E20, E21, E50)
-- Same-city public money approved but not final: 1 (E22: Oregon's SB 1501 bonds, pending agreements)
+- Same-city public money approved but not final: 2 (E22, E35: Oregon's SB 1501 bonds and Dallas's Dec. 2026 term sheet, pending agreements)
 - Team left; destination city paid (Memphis $250M, Oklahoma City $121.6M, New York PV ~$492M non-federal; New Orleans package): 4 (E08, E09, E13, E36)
-- No new money and team stayed: 4 (E11, E12, E16, E51; SAC 2011 was followed by E17 money; PHI 2024 rests on anonymous sources, and without it the counts are 12 of 20)
+- No new money and team stayed: 4 (E11, E12, E16, E51; SAC 2011 was followed by E17 money; PHI 2024 rests on anonymous sources, and without it the counts are 12 of 21)
 - Months from first documented threat to first same-city approval (n=12): median 3.9, min 1.1, max 66.4; 11 of 12 within 24 months
   E03 MIA Heat 1.1; E19 PHX Suns 1.4; E17 SAC Kings 2.1; E14 IND Pacers 3.1; E21 WAS Wizards 3.6; E01 MIN Timberwolves 3.8; E50 GSW Warriors 4.1; E07 HOU Rockets 7.0; E18 MIL Bucks 15.7; E15 NOH Hornets 18.3; E20 MEM Grizzlies 21.5; E10 ORL Magic 66.4
 - League role: backed or enabled the threat in HOU 2000 (Stern ultimatum), MIL 2015 (buy-back clause), SEA->OKC 2008 and CHA->NOH 2002 (relocations approved); opposed in MIN 1994, SAC 2011 and SAC 2013 - yet home-city money still followed in MIN 1994 and SAC 2014.

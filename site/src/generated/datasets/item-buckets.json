@@ -77,8 +77,8 @@
    "team": "CHA",
    "bucket": "tourist",
    "payer": "visitors",
-   "public_nominal_m": 215.0,
-   "public_2026_m": 221.486119
+   "public_nominal_m": 245.0,
+   "public_2026_m": 252.391159
   },
   {
    "item_id": "CLE-construction",
@@ -119,6 +119,22 @@
    "payer": "visitors",
    "public_nominal_m": 125.0,
    "public_2026_m": 234.131712
+  },
+  {
+   "item_id": "DAL-project-pending",
+   "team": "DAL",
+   "bucket": "sales",
+   "payer": "residents",
+   "public_nominal_m": 85.0,
+   "public_2026_m": 85.0
+  },
+  {
+   "item_id": "DAL-project-pending",
+   "team": "DAL",
+   "bucket": "tif",
+   "payer": "residents",
+   "public_nominal_m": 800.0,
+   "public_2026_m": 800.0
   },
   {
    "item_id": "DEN-construction",

@@ -62,7 +62,7 @@ out.append('')
 out.append('CLASSIFICATION RULE')
 out.append('- Threat group (T): the owner or the league made an explicit threat (named another city, filed/announced a move, sold to a buyer intending to move, or the league stated it would move/buy the team) or an implied threat (talks with another city, "exploring options", invoking or holding a lease out clause, sale to an out-of-town buyer with no commitment to keep the team, sale offered with no relocation restriction) during the same arena campaign that produced the approval.')
 out.append('- No-threat group (N): no such owner/league statement found. Includes cases where only public officials cited relocation risk (OKC 2023, flagged) and two 1998-99 cases with unclear records (DAL 1998, SAS 1999, flagged).')
-out.append('- Excluded: operating-only deals (IND 2010 $33.5M; MEM 2022 $44.8M; both threat cases), the 1997 Sacramento loan, unexecuted term sheets (SAC 2012), pending deals (MEM 2024, POR 2026, HOU 2026), and destination-city money (reported separately below).')
+out.append('- Excluded: operating-only deals (IND 2010 $33.5M; MEM 2022 $44.8M; both threat cases), the 1997 Sacramento loan, unexecuted term sheets (SAC 2012), pending deals (MEM 2024, POR 2026, HOU 2026, DAL 2026), and destination-city money (reported separately below).')
 out.append('- Public share = public capital / total project cost where both are known (n/a for MIN 1994 purchase, CHA 2022, UTA 2024).')
 out.append('')
 out.append('DEALS'); out.append('id | year | deal | group | public $M nominal | 2025$ | share | flags')
@@ -91,7 +91,7 @@ out.append('')
 # lag stats from ledger
 L=list(csv.DictReader(open(OUT+'threat_ledger.csv')))
 th=[x for x in L if x['threat_class'] in ('explicit','implied')]
-pending=['E22']  # approved by the legislature, final agreements pending (as in the funding ledger)
+pending=['E22','E35']  # approved (Oregon's legislature; Dallas's council under a non-binding term sheet), final agreements pending (as in the funding ledger)
 lag=[(x['id'],x['team'],float(x['months_threat_to_approval'])) for x in th if x['months_threat_to_approval'] and x['id'] not in ('E08','E09','E13','E16')+tuple(pending)]
 lv=sorted(v for _,_,v in lag)
 out.append('THREAT OUTCOMES (explicit/implied episodes in threat_ledger.csv: n=%d)'%len(th))
@@ -99,9 +99,9 @@ same=['E01','E03','E07','E10','E14','E15','E17','E18','E19','E20','E21','E50']
 left=['E08','E09','E13','E36']; nomoney=['E11','E12','E16','E51']
 assert sorted(same+left+nomoney+pending)==sorted(x['id'] for x in th), 'every counted threat needs one outcome'
 out.append('- Same-city public money approved afterward: %d (%s)'%(len(same),', '.join(same)))
-out.append('- Same-city public money approved but not final: %d (%s: Oregon\'s SB 1501 bonds, pending agreements)'%(len(pending),', '.join(pending)))
+out.append('- Same-city public money approved but not final: %d (%s: Oregon\'s SB 1501 bonds and Dallas\'s Dec. 2026 term sheet, pending agreements)'%(len(pending),', '.join(pending)))
 out.append('- Team left; destination city paid (Memphis $250M, Oklahoma City $121.6M, New York PV ~$492M non-federal; New Orleans package): %d (%s)'%(len(left),', '.join(left)))
-out.append('- No new money and team stayed: %d (%s; SAC 2011 was followed by E17 money; PHI 2024 rests on anonymous sources, and without it the counts are 12 of 20)'%(len(nomoney),', '.join(nomoney)))
+out.append('- No new money and team stayed: %d (%s; SAC 2011 was followed by E17 money; PHI 2024 rests on anonymous sources, and without it the counts are 12 of 21)'%(len(nomoney),', '.join(nomoney)))
 out.append('- Months from first documented threat to first same-city approval (n=%d): median %.1f, min %.1f, max %.1f; %d of %d within 24 months'%(len(lv),st.median(lv),min(lv),max(lv),sum(v<=24 for v in lv),len(lv)))
 out.append('  ' + '; '.join('%s %s %.1f'%(i,t.split(' (')[0],v) for i,t,v in sorted(lag,key=lambda z:z[2])))
 out.append('- League role: backed or enabled the threat in HOU 2000 (Stern ultimatum), MIL 2015 (buy-back clause), SEA->OKC 2008 and CHA->NOH 2002 (relocations approved); opposed in MIN 1994, SAC 2011 and SAC 2013 - yet home-city money still followed in MIN 1994 and SAC 2014.')

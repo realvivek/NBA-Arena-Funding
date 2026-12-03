@@ -23,6 +23,7 @@ CITED = {
     'data/authorities/lease_clock.csv': ['source'],
     'data/authorities/payment_terms.csv': ['source'],
     'data/authorities/las_vegas_venues.csv': ['source'],
+    'data/authorities/beyond_arenas.csv': ['source'],
     'data/property_tax/msg_exemption_by_year.csv': ['source'],
     'data/threats/threat_ledger.csv': ['sources'],
     'data/threats/left_behind.csv': ['sources'],

@@ -251,3 +251,14 @@ select v.id, v.venue, v.team, v.league, v.status, cast(v.year as integer) as yea
        try_cast(v.public_m as double) * c.factor_2026 as public_2026_m
 from read_csv('{root}/data/authorities/las_vegas_venues.csv', header = true, delim = ',', quote = '"', escape = '"', all_varchar = true) v
 join cpi c on c.year = cast(v.year as integer);
+
+-- Public money for team practice facilities and G League arenas, outside the 30-arena totals. Money paid out over
+-- time (tax credits, abatements, tax-increment reimbursements) and money for buildings still planned stay at face
+-- value (dollars_year 2026); building money converts at the opening year.
+create or replace view beyond_arenas as
+select v.id, v.kind, v.team, v.facility, v.short, v.place, v.opened, v.status, cast(v.dollars_year as integer) as dollars_year,
+       try_cast(v.cost_m as double) as cost_m, try_cast(v.public_m as double) as public_m, v.payer, v.how, v.label, v.source,
+       c.factor_2026,
+       try_cast(v.public_m as double) * c.factor_2026 as public_2026_m
+from read_csv('{root}/data/authorities/beyond_arenas.csv', header = true, delim = ',', quote = '"', escape = '"', all_varchar = true) v
+join cpi c on c.year = cast(v.dollars_year as integer);

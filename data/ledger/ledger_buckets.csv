@@ -6,7 +6,7 @@ BKN-construction,BKN,general,305.0,440.581749
 BKN-construction,BKN,land,10.0,14.445303
 CHA-construction,CHA,tourist,170.0,288.703633
 CHA-renovation-1,CHA,mixed,33.5,46.931803
-CHA-renovation-2,CHA,tourist,215.0,221.486119
+CHA-renovation-2,CHA,tourist,245.0,252.391159
 CLE-construction,CLE,mixed,120.0,268.501569
 CLE-renovation-1,CLE,mixed,70.0,92.45418
 CLE-renovation-2,CLE,sin,40.5,52.539226
@@ -81,4 +81,6 @@ OKC-project,OKC,general,60.0,60.0
 SAS-project,SAS,tourist,311.0,311.0
 SAS-project-pending,SAS,mixed,489.0,489.0
 SAS-project-pending,SAS,tif,60.0,60.0
+DAL-project-pending,DAL,tif,800.0,800.0
+DAL-project-pending,DAL,sales,85.0,85.0
 UTA-project,UTA,sales,375.0,375.0

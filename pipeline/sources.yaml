@@ -51,6 +51,14 @@ sources:
   origin: independent
   date: '2022-04-12'
   checked: '2026-10-11'
+- id: ajc-kakfzxw33t7rukip1vg1yn
+  url: https://www.ajc.com/news/local-govt--politics/incentive-deal-for-atlanta-hawks-brookhaven-facility-called-kickback/KakfZxw33T7rUkip1Vg1YN
+  title: Incentive deal for Atlanta Hawks' Brookhaven facility called 'kickback'
+  title_from: curated
+  publisher: The Atlanta Journal-Constitution
+  origin: independent
+  date: '2016-09-22'
+  checked: '2026-12-03'
 - id: ajc-rnrhggeufau2uxmza4cdgi
   url: https://www.ajc.com/news/local-govt--politics/philips-arena-get-192-million-face-lift/rNRHGGEUfAU2UXMza4CDgI
   title: Philips Arena to get $192.5 million face-lift
@@ -75,6 +83,14 @@ sources:
   origin: independent
   date: '2006-10-25'
   checked: '2026-10-18'
+- id: amp-thunder-will-report-to-new-practice-facility
+  url: https://amp.foxsports.com/stories/nba/thunder-will-report-to-new-practice-facility
+  title: Thunder will report to new practice facility (Associated Press)
+  title_from: curated
+  publisher: Fox Sports
+  origin: independent
+  date: '2011-12-01'
+  checked: '2026-12-03'
 - id: ap-shapiro-no-state-money-arenas-2025
   url: https://www.wcexaminer.com/2025/06/22/shapiro-remains-steadfast-on-no-state-money-for-new-arenas
   title: Josh Shapiro remains steadfast on no Pa. state money for new arenas
@@ -425,6 +441,14 @@ sources:
   origin: independent
   date: '2026-10-13'
   checked: '2026-10-22'
+- id: brookhavencityga-fileopen
+  url: http://brookhavencityga.iqm2.com/Citizens/FileOpen.aspx?Type=12&ID=1474
+  title: Brookhaven Development Authority, minutes of June 22, 2016 (Hawks practice facility bond and abatement)
+  title_from: curated
+  publisher: Brookhaven Development Authority
+  origin: government
+  date: '2016-06-22'
+  checked: '2026-12-03'
 - id: businessreport-lease-deal-on-n-o-arena-a-signal-of-hornets-c
   url: https://www.businessreport.com/article/lease-deal-on-n-o-arena-a-signal-of-hornets-commitment-to-stay
   title: 'Lease deal on N.O. Arena: A signal of Hornets’ commitment to stay?'
@@ -595,6 +619,38 @@ sources:
   origin: government
   date: '2026-06-08'
   checked: '2026-10-16'
+- id: charlottenc-charlottenc
+  url: https://charlottenc.legistar1.com/charlottenc/attachments/a8ed1120-689d-4f82-8a50-b597309e2fc3.pdf
+  title: Spectrum Center Agreement Update (staff presentation, Feb. 26, 2024; council item 15-22457, approved March 25, 2024)
+  title_from: curated
+  publisher: City of Charlotte
+  origin: government
+  date: '2024-02-26'
+  checked: '2026-12-03'
+- id: charlottenc-charlottenc-2
+  url: https://charlottenc.legistar1.com/charlottenc/attachments/030c82be-32e1-4560-8e63-9ce1e525780f.pdf
+  title: 'Budget ordinance: $30 million for additional Spectrum Arena improvements and repairs (council item 15-22457, March 25, 2024)'
+  title_from: curated
+  publisher: City of Charlotte
+  origin: government
+  date: '2024-03-25'
+  checked: '2026-12-03'
+- id: charlottenc-charlottenc-3
+  url: https://charlottenc.legistar1.com/charlottenc/attachments/eed0b7cf-15f9-45f9-a7db-947983650ec0.pdf
+  title: 'Budget ordinance: $30 million for the Spectrum Arena practice facility (council item 15-22457, March 25, 2024)'
+  title_from: curated
+  publisher: City of Charlotte
+  origin: government
+  date: '2024-03-25'
+  checked: '2026-12-03'
+- id: charlottenc-charlottenc-4
+  url: https://charlottenc.legistar1.com/charlottenc/attachments/027270ee-2095-4fd8-9860-de8c82bcf4da.pdf
+  title: Resolution authorizing options to lease and purchase city land for the Hornets practice facility (Oct. 28, 2024)
+  title_from: curated
+  publisher: City of Charlotte
+  origin: government
+  date: '2024-10-28'
+  checked: '2026-12-03'
 - id: chicago-reinsdorfs-new-investors-bulls-and-united-center
   url: https://chicago.suntimes.com/bulls/2026/06/26/reinsdorfs-new-investors-bulls-and-united-center
   title: Reinsdorfs welcome new investors into Bulls, United Center
@@ -611,6 +667,14 @@ sources:
   origin: independent
   date: '2026-09-24'
   checked: '2026-10-22'
+- id: cityofdallas-4999-a-city-council-26-12-01-council-agenda
+  url: https://cityofdallas.legistar1.com/cityofdallas/meetings/2026/12/4999_A_City_Council_26-12-01_COUNCIL_AGENDA.pdf
+  title: 'City Council special called meeting agenda, Dec. 1, 2026 (item 26-3648A: Chapter 380 economic development agreement with Dallas Basketball Limited)'
+  title_from: curated
+  publisher: City of Dallas
+  origin: government
+  date: '2026-11-24'
+  checked: '2026-12-03'
 - id: cityofsacramento-2015-lease-revenue-bonds-series-2015-g1c
   url: https://www.cityofsacramento.gov/content/dam/portal/treasurer/DebtManagement/officialstatements/lease-revenue-revenue/2015_Lease_Revenue_Bonds_Series_2015_(G1C)_Taxable.pdf
   title: 'Remarketing Circular: $272,870,000 Sacramento Public Financing Authority Lease Revenue Bonds, Series 2015 (Golden 1 Center) (Federally Taxable)'
@@ -667,6 +731,14 @@ sources:
   origin: independent
   date: '2026-01-05'
   checked: '2026-10-18'
+- id: cms7files-fiscal-year-2024
+  url: https://cms7files.revize.com/edinburgtx/Finance/Annual%20Reports/Fiscal%20Year%202024.pdf
+  title: 'City of Edinburg, Texas: annual comprehensive financial report, fiscal year ended Sept. 30, 2024'
+  title_from: curated
+  publisher: City of Edinburg, Texas
+  origin: government
+  date: '2024-09-30'
+  checked: '2026-12-03'
 - id: cnbc-walmart-heir-lukas-walton-chicago-bulls
   url: https://www.cnbc.com/2026/06/26/walmart-heir-lukas-walton-chicago-bulls.html
   title: Walmart heir Lukas Walton buys minority stake in the Chicago Bulls
@@ -763,6 +835,22 @@ sources:
   origin: independent
   date: '2016-04-13'
   checked: '2026-10-17'
+- id: dallascityhall-entertainment-district-faqs
+  url: https://dallascityhall.com/city-of-dallas-and-dallas-mavs/DCH%20Documents/Entertainment_District_FAQs.pdf
+  title: 'Entertainment District and Dallas Mavericks Arena: Frequently Asked Questions'
+  title_from: curated
+  publisher: City of Dallas
+  origin: government
+  date: '2026-12-01'
+  checked: '2026-12-03'
+- id: dallascityhall-entertainment-district-termsheet
+  url: https://dallascityhall.com/city-of-dallas-and-dallas-mavs/DCH%20Documents/Entertainment_District_Termsheet.pdf
+  title: 'Non-binding term sheet: proposed multi-purpose arena and destination sports and entertainment district in Dallas, Texas'
+  title_from: curated
+  publisher: City of Dallas and Dallas Basketball Limited
+  origin: government
+  date: '2026-12-01'
+  checked: '2026-12-03'
 - id: dallasobserver-mavs-held-hostage
   url: https://www.dallasobserver.com/arts-culture/mavs-held-hostage-6402203/
   title: Mavs held hostage
@@ -771,6 +859,22 @@ sources:
   origin: independent
   date: '1998-01-14'
   checked: '2026-10-18'
+- id: dallastx-transcript
+  url: https://dallastx.new.swagit.com/videos/411234/transcript
+  title: 'City Council special called meeting, Dec. 1, 2026: video transcript (voice-to-text, not the official minutes)'
+  title_from: curated
+  publisher: City of Dallas (Swagit)
+  origin: government
+  date: '2026-12-01'
+  checked: '2026-12-03'
+- id: dart-dallas-mavericks-to-move-downtown-putting-transi
+  url: https://www.dart.org/about/news-and-events/newsreleases/newsrelease-detail/dallas-mavericks-to-move-downtown--putting-transit-at-the-center-of-redevelopment
+  title: Dallas Mavericks to move downtown, putting transit at the center of redevelopment (statement of DART board chair Randall Bryant)
+  title_from: curated
+  publisher: Dallas Area Rapid Transit
+  origin: government
+  date: '2026-12-01'
+  checked: '2026-12-03'
 - id: datacatalog-uzyt-m557
   url: https://datacatalog.cookcountyil.gov/resource/uzyt-m557.json
   title: Assessor - Assessed Values (dataset uzyt-m557)
@@ -843,6 +947,22 @@ sources:
   origin: government
   date: '2021-10-14'
   checked: '2026-10-16'
+- id: degc-ugd-4
+  url: https://www.degc.org/_files/ugd/a7a51b_7bf489a8d1a74818b38086a3ed07f01f.pdf
+  title: Detroit Brownfield Redevelopment Authority, special meeting minutes, March 15, 2017 (Pistons headquarters and practice facility brownfield plan)
+  title_from: curated
+  publisher: Detroit Brownfield Redevelopment Authority (posted by the Detroit Economic Growth Corp.)
+  origin: government
+  date: '2017-03-15'
+  checked: '2026-12-03'
+- id: degc-ugd-5
+  url: https://www.degc.org/_files/ugd/a7a51b_b7745c9ea6cd4730890a4624bbcc0f2e.pdf
+  title: Detroit Brownfield Redevelopment Authority, minutes, March 22, 2017
+  title_from: curated
+  publisher: Detroit Brownfield Redevelopment Authority (posted by the Detroit Economic Growth Corp.)
+  origin: government
+  date: '2017-03-22'
+  checked: '2026-12-03'
 - id: deseret-amway-head-buys-orlando-magic
   url: https://www.deseret.com/1991/9/20/18942116/amway-head-buys-orlando-magic/
   title: Amway head buys Orlando Magic
@@ -859,15 +979,14 @@ sources:
   origin: government
   date: '2024'
   checked: '2026-10-17'
-- id: dmagazine-the-one-post-you-need-to-read-about-the-mavs-goi
-  url: https://www.dmagazine.com/micropost/the-one-post-you-need-to-read-about-the-mavs-going-to-valley-view/
-  title: The one post you need to read about the Mavs going to Valley View
-  title_from: url
-  publisher: D Magazine
-  origin: independent
+- id: dmped-new-entertainment-and-sports-arena
+  url: https://dmped.dc.gov/page/new-entertainment-and-sports-arena
+  title: New Entertainment and Sports Arena
+  title_from: curated
+  publisher: Office of the Deputy Mayor for Planning and Economic Development, District of Columbia
+  origin: government
   date: n.d.
-  checked: '2026-10-11'
-  review: not reached (HTTP 403, Cloudflare challenge); title from the URL
+  checked: '2026-12-03'
 - id: doa-otherrequirements
   url: https://www.doa.la.gov/media/whzpf52u/otherrequirements.pdf
   title: 'Executive Budget, Fiscal Year 2025-2026: Schedule 20, Other Requirements'
@@ -991,6 +1110,14 @@ sources:
   date: '2026-10-02'
   checked: '2026-10-18'
   review: page returns HTTP 202 to scripts; title and date from ESPN's story feed
+- id: eventsdc-public-esa-budget-report-20180830v1
+  url: https://eventsdc.com/sites/default/files/2021-02/Public-ESA-Budget-Report_20180830v1.pdf
+  title: 'Entertainment & Sports Arena, St. Elizabeths East: project budget tracking (updated Aug. 30, 2018)'
+  title_from: curated
+  publisher: Events DC
+  origin: government
+  date: '2018-08-30'
+  checked: '2026-12-03'
 - id: expressnews-442m-bond-2026-09-30
   url: https://www.yahoo.com/news/politics/articles/city-staff-proposes-442-million-172613670.html
   title: City staff proposes $442 million bond to avoid property tax hike, but some council members eye $1 billion
@@ -1007,6 +1134,14 @@ sources:
   origin: independent
   date: '2026-10-19'
   checked: '2026-10-22'
+- id: fac-2018-06-census-0000201444
+  url: https://app.fac.gov/dissemination/report/pdf/2018-06-CENSUS-0000201444
+  title: 'City of College Park, Georgia: comprehensive annual financial report, fiscal year ended June 30, 2018 (Federal Audit Clearinghouse copy)'
+  title_from: curated
+  publisher: City of College Park, Georgia
+  origin: government
+  date: '2018-06-30'
+  checked: '2026-12-03'
 - id: fieldofschemes
   url: https://www.fieldofschemes.com/2016/11/02/11760/
   title: Atlanta mayor proposes giving Hawks $142.5m for arena renovations, because they asked nicely
@@ -1559,6 +1694,14 @@ sources:
   origin: independent
   date: '2026-09-09'
   checked: '2026-10-22'
+- id: fox4news-irving-casino-plans
+  url: https://www.fox4news.com/news/irving-casino-plans
+  title: Irving, Las Vegas Sands drop casino plans following community backlash
+  title_from: curated
+  publisher: FOX 4 Dallas-Fort Worth
+  origin: independent
+  date: '2025-03-21'
+  checked: '2026-12-03'
 - id: fox5ny-dallas-mavericks-sale-miriam-adelson
   url: https://www.fox5ny.com/sports/dallas-mavericks-sale-miriam-adelson
   title: Adelson family confirms efforts to buy Dallas Mavericks from Mark Cuban
@@ -1680,6 +1823,14 @@ sources:
   origin: independent
   date: '2022-01-04'
   checked: '2026-10-18'
+- id: frontofficesports-mavericks-take-key-step-toward-potential-n
+  url: https://frontofficesports.com/article/mavericks-take-key-step-toward-potential-new-casino-arena-in-irving/
+  title: Mavericks take key step toward potential new casino, arena in Irving
+  title_from: curated
+  publisher: Front Office Sports
+  origin: independent
+  date: '2025-03-18'
+  checked: '2026-12-03'
 - id: frontofficesports-most-valuable-nba-franchises-2023-golden-s
   url: https://frontofficesports.com/article/most-valuable-nba-franchises-2023-golden-state-warriors/
   title: The Most Valuable NBA Franchises for 2023
@@ -1704,6 +1855,14 @@ sources:
   origin: government
   date: '2023'
   checked: '2026-10-17'
+- id: gothamist-companies-that-got-huge-tax-breaks-in-njs-poores
+  url: https://gothamist.com/news/companies-that-got-huge-tax-breaks-in-njs-poorest-city-employ-barely-its-residents
+  title: Companies that got huge tax breaks in NJ's poorest city barely employ its residents
+  title_from: curated
+  publisher: Gothamist (WNYC)
+  origin: independent
+  date: '2023-03-07'
+  checked: '2026-12-03'
 - id: govinfo-crpt-119hrpt106-pt2
   url: https://www.govinfo.gov/content/pkg/CRPT-119hrpt106/html/CRPT-119hrpt106-pt2.htm
   title: 'H. Rept. 119-106, One Big Beautiful Bill Act: report of the Committee on the Budget, book 2 (with the Ways and Means provisions)'
@@ -1882,6 +2041,14 @@ sources:
   origin: independent
   date: '2024-07-24'
   checked: '2026-10-18'
+- id: ibj-noblesville-woos-mad-ants-from-fort-wayne-planni
+  url: https://www.ibj.com/articles/noblesville-woos-mad-ants-from-fort-wayne-planning-37m-arena
+  title: Noblesville woos Mad Ants from Fort Wayne, planning $37M arena
+  title_from: curated
+  publisher: Indianapolis Business Journal
+  origin: independent
+  date: '2023-05-08'
+  checked: '2026-12-03'
 - id: ibo-2009-may-atlantic-yards-testimony
   url: https://www.ibo.nyc.gov/assets/ibo/downloads/pdf/infrastructure/2009/2009-may-atlantic-yards-testimony.pdf
   title: Testimony to the New York State Senate Standing Committee Corporations, Authorities and Commissions, on the Atlantic Yards Project
@@ -1994,6 +2161,14 @@ sources:
   origin: independent
   date: '2025-01-16'
   checked: '2026-10-22'
+- id: insidernj-new-jersey-task-force-on-edas-tax-incentives-sec
+  url: https://www.insidernj.com/wp-content/uploads/2020/01/New-Jersey-Task-Force-on-EDAs-Tax-Incentives-Second-Report.pdf
+  title: 'Governor''s Task Force on EDA''s Tax Incentives: second published report (InsiderNJ copy)'
+  title_from: curated
+  publisher: State of New Jersey, Office of the Governor
+  origin: government
+  date: '2020-01-16'
+  checked: '2026-12-03'
 - id: investmentnews-spurs-co-owner-sixth-street-laying-ground-for
   url: https://investmentnews.com/alternatives/spurs-co-owner-sixth-street-laying-ground-for-debut-sports-fund/252984
   title: Spurs co-owner Sixth Street laying ground for debut sports fund
@@ -2019,6 +2194,14 @@ sources:
   date: '2026'
   checked: '2026-10-22'
   review: publisher page refuses scripts; title and abstract from the Crossref record
+- id: katu-oregon-portland-and-multnomah-county-establish-m
+  url: https://katu.com/news/local/oregon-portland-and-multnomah-county-establish-moda-center-authority-tom-dundon-trail-blazers-nba-sports-local-business-community-fans-rip-city
+  title: Oregon, Portland and Multnomah County establish Moda Center Authority
+  title_from: curated
+  publisher: KATU
+  origin: independent
+  date: '2026-11-25'
+  checked: '2026-12-03'
 - id: katu-silver-warns-moda-center-renovation-talks-off-tr
   url: https://katu.com/sports/trail-blazers/story/silver-warns-moda-center-renovation-talks-off-track-fueling-blazers-future-concerns-portland-city-council-adam-national-basketball-association-nba-ripcity-mayor-wilson
   title: NBA's Silver warns Moda Center renovation talks off track, fueling Blazers future concerns
@@ -2052,6 +2235,22 @@ sources:
   date: '2026-11-14'
   checked: '2026-11-18'
   review: reviewjournal.com refuses scripted requests (HTTP 403); read through the syndicated copy
+- id: kenner-02052026-486
+  url: https://www.kenner.la.us/AgendaCenter/ViewFile/Agenda/_02052026-486
+  title: 'City of Kenner council agenda packet, Feb. 5, 2026 (resolution in support of relocating the Birmingham Squadron to the Pontchartrain Center)'
+  title_from: curated
+  publisher: City of Kenner
+  origin: government
+  date: '2026-02-05'
+  checked: '2026-12-03'
+- id: kenner-03052026-495
+  url: https://www.kenner.la.us/AgendaCenter/ViewFile/Agenda/_03052026-495
+  title: City of Kenner council agenda packet, March 5, 2026 (use agreement with GMB Basketball, LLC for the Pontchartrain Center)
+  title_from: curated
+  publisher: City of Kenner
+  origin: government
+  date: '2026-03-05'
+  checked: '2026-12-03'
 - id: kgou-oklahoma-city-inks-deal-to-keep-thunder-through
   url: https://www.kgou.org/sports/2025-06-18/oklahoma-city-inks-deal-to-keep-thunder-through-2053-nails-down-new-arena-policies
   title: Oklahoma City inks deal to keep Thunder through 2053, nails down new arena policies
@@ -2261,6 +2460,22 @@ sources:
   origin: government
   date: '2015'
   checked: '2026-11-18'
+- id: legistar-milwaukeecounty
+  url: https://legistar.granicus.com/MilwaukeeCounty/attachments/63373c93-79bb-4348-873c-355ec2fd35b1.pdf
+  title: 'Milwaukee County: Park East blocks and the Bucks arena project (memo, June 12, 2015)'
+  title_from: curated
+  publisher: Milwaukee County
+  origin: government
+  date: '2015-06-12'
+  checked: '2026-12-03'
+- id: legistar-milwaukeecounty-2
+  url: https://legistar.granicus.com/MilwaukeeCounty/attachments/9ceac85d-cce1-46e4-ba76-e948f49da579.pdf
+  title: 'Milwaukee County: Park East Redevelopment Compact results for the Bucks training facility (report, Aug. 10, 2018)'
+  title_from: curated
+  publisher: Milwaukee County
+  origin: government
+  date: '2018-08-10'
+  checked: '2026-12-03'
 - id: lgreports-charlotte
   url: https://lgreports.nctreasurer.com/Reports/2020/Municipality/Charlotte.pdf
   title: City of Charlotte, North Carolina Comprehensive Annual Financial Report for the Fiscal Year Ended June 30, 2020
@@ -2640,6 +2855,14 @@ sources:
   origin: team_or_league
   date: '2021-04-14'
   checked: '2026-10-18'
+- id: nba-commissioner-adam-silver-updates-all-star-format
+  url: https://www.nba.com/news/commissioner-adam-silver-updates-all-star-format-expansion-europe-plans
+  title: Commissioner Adam Silver updates All-Star format, expansion, Europe plans
+  title_from: curated
+  publisher: NBA.com (Associated Press)
+  origin: independent
+  date: '2026-12-01'
+  checked: '2026-12-03'
 - id: nba-forbes-average-nba-values-2022
   url: https://www.nba.com/news/forbes-average-nba-values-2022
   title: 'Forbes: NBA teams worth $2.86 billion on average'
@@ -2696,6 +2919,22 @@ sources:
   origin: team_or_league
   date: '2019-02-06'
   checked: '2026-10-18'
+- id: nba-new-orleans-pelicans-purchase-nba-g-league-team
+  url: https://www.nba.com/pelicans/news/new-orleans-pelicans-purchase-nba-g-league-team-play-renovated-legacy-arena-birmingham-alabama
+  title: 'New Orleans Pelicans purchase NBA G League team, will play in renovated Legacy Arena in Birmingham, Alabama'
+  title_from: curated
+  publisher: New Orleans Pelicans
+  origin: team_or_league
+  date: '2018-10-24'
+  checked: '2026-12-03'
+- id: nba-pelicans-provide-tour-practice-facility
+  url: https://www.nba.com/pelicans/news/pelicans-provide-tour-practice-facility
+  title: Pelicans provide tour of practice facility
+  title_from: curated
+  publisher: New Orleans Pelicans
+  origin: team_or_league
+  date: '2013-05-15'
+  checked: '2026-12-03'
 - id: nba-pr-expansion-las-vegas-seattle-2026
   url: https://pr.nba.com/nba-board-of-governors-potential-expansion-las-vegas-seattle/
   title: NBA Board of Governors approves exploration of expansion to Las Vegas and Seattle
@@ -2800,6 +3039,30 @@ sources:
   origin: independent
   date: '2000-04-24'
   checked: '2026-10-18'
+- id: newson6-blanco-administration-backing-practice-center-fo
+  url: https://www.newson6.com/story/5e367bce2f69d76f6208e8f9/blanco-administration-backing-practice-center-for-hornets
+  title: Blanco Administration Backing Practice Center For Hornets
+  title_from: curated
+  publisher: News On 6 (Associated Press)
+  origin: independent
+  date: '2007-09-13'
+  checked: '2026-12-03'
+- id: njeda-10142016-agenda
+  url: https://www.njeda.gov/wp-content/uploads/pdfs/agendas/10142016_agenda.pdf
+  title: New Jersey Economic Development Authority board book, Oct. 14, 2016
+  title_from: curated
+  publisher: New Jersey Economic Development Authority
+  origin: government
+  date: '2016-10-14'
+  checked: '2026-12-03'
+- id: njeda-njeda-final-incentives-report-governor
+  url: https://www.njeda.gov/wp-content/uploads/pdfs/NJEDA-Final-Incentives-Report_Governor.pdf
+  title: Review and analysis of the Grow New Jersey and ERG programs (NJEDA with the Rutgers Bloustein School), letter to the Governor
+  title_from: curated
+  publisher: New Jersey Economic Development Authority
+  origin: government
+  date: '2018-07-18'
+  checked: '2026-12-03'
 - id: nolandgrab-mtastaffsummaryvdyard062209
   url: http://www.nolandgrab.org/docs/MTAStaffSummaryVDYard062209.pdf
   title: 'Staff Summary: Atlantic Yards Project'
@@ -3002,6 +3265,14 @@ sources:
   origin: government
   date: 2026-03
   checked: '2026-10-11'
+- id: opb-portland-moda-center-negotiations-update
+  url: https://www.opb.org/article/2026/11/30/portland-moda-center-negotiations-update/
+  title: Portland councilors will hear update on Moda Center negotiations
+  title_from: curated
+  publisher: Oregon Public Broadcasting
+  origin: independent
+  date: '2026-11-30'
+  checked: '2026-12-03'
 - id: opb-portland-unveils-timeline-for-moda-center-deal
   url: https://www.opb.org/article/2026/06/09/portland-unveils-timeline-for-moda-center-deal/
   title: Portland unveils timeline for Moda Center deal
@@ -3058,6 +3329,14 @@ sources:
   origin: independent
   date: '2026-10-21'
   checked: '2026-10-22'
+- id: oshkoshwi-electronicfile
+  url: https://www.oshkoshwi.gov/WebLink/ElectronicFile.aspx?docid=1234805&dbid=0
+  title: Tax Incremental District No. 31 (Buckstaff Redevelopment) project plan
+  title_from: curated
+  publisher: City of Oshkosh
+  origin: government
+  date: '2017-02-28'
+  checked: '2026-12-03'
 - id: otpp-teachers-completes-1-32-billion-sale-of-mlse
   url: https://www.otpp.com/en-ca/about-us/news-and-insights/2012/teachers-completes-1-32-billion-sale-of-mlse/
   title: Teachers' completes $1.32-billion sale of MLSE
@@ -3243,6 +3522,14 @@ sources:
   origin: independent
   date: '2026-09-21'
   checked: '2026-10-18'
+- id: public-100127-edinburg-tirz-4
+  url: https://public.destinyhosted.com/hidaldocs/2025/CC/20250722_5217/100127_Edinburg_TIRZ_%234.pdf
+  title: 'Edinburg Tax Increment Reinvestment Zone No. 4: project plan and interlocal agreement (Hidalgo County Commissioners Court packet, July 22, 2025)'
+  title_from: curated
+  publisher: Hidalgo County
+  origin: government
+  date: '2025-07-22'
+  checked: '2026-12-03'
 - id: reason-building-buzz
   url: https://reason.com/1997/07/01/building-buzz/
   title: Building Buzz
@@ -3359,6 +3646,14 @@ sources:
   origin: government
   date: '2025-06-11'
   checked: '2026-10-16'
+- id: sboa-84633a
+  url: https://audit.sboa.in.gov/WebReports/84633A.pdf
+  title: 'City of Noblesville, Indiana: annual comprehensive financial report 2024 (State Board of Accounts report 84633A)'
+  title_from: curated
+  publisher: City of Noblesville (filed with the Indiana State Board of Accounts)
+  origin: government
+  date: '2025-08-05'
+  checked: '2026-12-03'
 - id: scotiabankarena-history
   url: https://www.scotiabankarena.com/venue-information/history
   title: History
@@ -3721,6 +4016,14 @@ sources:
   origin: independent
   date: '2026-10-13'
   checked: '2026-10-16'
+- id: sports-memphis-basketball-lease-grizzlies-fedexforum-23
+  url: https://sports.yahoo.com/articles/memphis-basketball-lease-grizzlies-fedexforum-231256840.html
+  title: Memphis basketball has new lease with Grizzlies, FedExForum (The Commercial Appeal via Yahoo)
+  title_from: curated
+  publisher: Yahoo Sports
+  origin: independent
+  date: '2026-11-16'
+  checked: '2026-12-03'
 - id: sports-suns-4b-sale-gives-dyal-205243895
   url: https://sports.yahoo.com/suns-4b-sale-gives-dyal-205243895.html
   title: Suns' $4B Sale Gives Dyal HomeCourt Early Win in Private Equity Era
@@ -3729,6 +4032,14 @@ sources:
   origin: independent
   date: '2022-12-20'
   checked: '2026-10-18'
+- id: sports-ut-approves-selling-land-spurs-173159369
+  url: https://sports.yahoo.com/articles/ut-approves-selling-land-spurs-173159369.html
+  title: UT approves selling land to San Antonio for Spurs arena (San Antonio Express-News via Yahoo)
+  title_from: curated
+  publisher: Yahoo Sports
+  origin: independent
+  date: '2026-11-19'
+  checked: '2026-12-03'
 - id: sportsbusinessdaily-are-warriors-heading-to-san-jose-or-hold
   url: https://www.sportsbusinessdaily.com/Daily/Issues/1995/10/19/Franchises/ARE-WARRIORS-HEADING-TO-SAN-JOSE-OR-HOLDING-UP-OAKLAND.aspx
   title: Are Warriors Heading to San Jose, or Holding Up Oakland?
@@ -3898,6 +4209,14 @@ sources:
   origin: independent
   date: '2023'
   checked: '2026-10-22'
+- id: tpr-city-council-came-together-to-shape-2027-bond-va
+  url: https://www.tpr.org/government-politics/2026-10-30/city-council-came-together-to-shape-2027-bond-valued-at-442m-plus-208m-for-flood-control
+  title: City council came together to shape 2027 bond valued at $442M, plus $208M for flood control (San Antonio Report via TPR)
+  title_from: curated
+  publisher: Texas Public Radio
+  origin: independent
+  date: '2026-10-30'
+  checked: '2026-12-03'
 - id: tpr-city-scraps-garage-project-marvel-2027-bond
   url: https://www.tpr.org/economy-and-labor/2026-10-05/city-scraps-plans-for-parking-garage-as-part-of-project-marvel-improvements-in-2027-bond
   title: City scraps plans for parking garage as part of Project Marvel improvements in 2027 bond

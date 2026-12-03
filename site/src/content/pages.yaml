@@ -55,8 +55,8 @@ home:
       sources: [team-ledger, sec-owl-20251231]
     - n: '{{leases_by_2036}}'
       p: >-
-        arena leases end by 2036, and public money is already pending in Memphis, Portland, San Antonio, Houston and
-        New Orleans.
+        arena leases end by 2036, and public money is already pending in Memphis, Portland, San Antonio, Houston,
+        New Orleans and Dallas.
       to: next
       sources: [threat-ledger, ledger]
 
@@ -419,7 +419,7 @@ threats:
         openly or by implication: naming another city or announcing a move, a sale to buyers who planned to move
         the team or who came from another city and made no commitment to keep it there, a sale offered with no
         limit on moving, league terms letting it buy back or move the team, talks with another city, or a lease
-        clause that let the team leave. Money approved but not yet final, as in Portland, is counted as pending. Statements by
+        clause that let the team leave. Money approved but not yet final, as in Portland and Dallas, is counted as pending. Statements by
         local officials alone, and other cities' offers, are recorded but not counted as threats.
       sources: [threat-ledger]
     - p: >-

@@ -30,6 +30,7 @@ export const FIG_DATA: Record<string, string> = {
   recurring: 'recurring-by-year',
   commitments: 'payment-terms',
   lasvegas: 'las-vegas-venues',
+  beyond: 'beyond-arenas',
 };
 
 // Where each row's own sources are listed, for charts whose rows come from many documents.

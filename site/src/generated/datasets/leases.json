@@ -6,6 +6,7 @@
   "dailymemphian-2",
   "memphistn-0-sports-auth-board-agenda-10-8-2026-mtg",
   "audacy-fedexforum",
+  "sports-memphis-basketball-lease-grizzlies-fedexforum-23",
   "lla-0000454ba",
   "senate-01-124-lsed-fy-26-final",
   "portland-2024-annual-comprehensive-financial-report",
@@ -13,7 +14,11 @@
   "portland-adopted",
   "oregonian-moda-center-talks-dundon-2026-10-21",
   "sports-city-says-moda-center-deal-005331872",
+  "katu-oregon-portland-and-multnomah-county-establish-m",
+  "opb-portland-moda-center-negotiations-update",
   "wtop-dallas-mavericks-have-deal-for-arena-site-that-w",
+  "dallascityhall-entertainment-district-termsheet",
+  "dallascityhall-entertainment-district-faqs",
   "frontofficesports-comcasts-400-million-wells-fargo-center-up",
   "whyy-south-philadelphia-new-arena-design-76ers-comcas",
   "ksat-spurs-consider-a-downtown-move",
@@ -91,7 +96,7 @@
    "arena": "FedExForum",
    "owner": "Memphis-Shelby Co. PBA (public)",
    "term_end_year": 2029,
-   "term_and_nonrelocation": "Current lease ends after 2028-29 season; $550M renovation/new lease still unsigned as of Oct 22 2026 (the Oct 8 2026 Sports Authority agenda lists a construction agreement and a funding-agreement amendment; press reports approval)",
+   "term_and_nonrelocation": "Current lease ends after 2028-29 season; $550M renovation/new lease still unsigned as of Nov 16 2026 (Commercial Appeal via Yahoo; the Oct 8 2026 Sports Authority agenda lists a construction agreement and a funding-agreement amendment; press reports approval)",
    "outs_penalties_notes": "Exit terms of a new lease not public; the current lease's attendance-clause dispute was settled in 2022",
    "summary": "Ends after the 2028-29 season; a new lease is under negotiation.",
    "label": "c",
@@ -103,7 +108,8 @@
    "sources": [
     "dailymemphian-2",
     "memphistn-0-sports-auth-board-agenda-10-8-2026-mtg",
-    "audacy-fedexforum"
+    "audacy-fedexforum",
+    "sports-memphis-basketball-lease-grizzlies-fedexforum-23"
    ]
   },
   {
@@ -130,11 +136,11 @@
    "arena": "Moda Center",
    "owner": "City of Portland (public since 2024: building bought for $1, land under it for $7.13M)",
    "term_end_year": 2030,
-   "term_and_nonrelocation": "Operating lease expires Oct 11 2030 unless extended (Resolution 37750 recital); the 2024 bridge agreement has a five-year option to extend through 2035 (City Ordinance 191857, per ACFR FY2024, b); new 20-yr lease + $573M public renovation under negotiation, definitive documents due by Dec 31 2026 (Resolution 37750), which the city said on Nov 13 2026 appeared unlikely",
-   "outs_penalties_notes": "City agreed not to enforce \"first-class\" maintenance duty during bridge (tolled); relocation needs City consent during term; team must repay City Contribution if it leaves; city ownership reduces property taxes collected by an estimated $1.2M a year (ACFR FY2024, b); in October 2026 Dundon asked the city to put a number on the lease's \"first-class\" maintenance clause, and \"The number they landed on was upwards of $1 billion\" (Oregonian via Yahoo, Oct 21 2026, unnamed sources, c); on Nov 13 2026 the city said an agreement \"appears unlikely before the end-of-year deadline to greenlight state funding\", and the council president said he would not schedule a final funding vote in December without the definitive documents the term sheet requires (KGW via Yahoo Sports, Nov 14 2026, c)",
+   "term_and_nonrelocation": "Operating lease expires Oct 11 2030 unless extended (Resolution 37750 recital); the 2024 bridge agreement has a five-year option to extend through 2035 (City Ordinance 191857, per ACFR FY2024, b); new 20-yr lease + $573M public renovation under negotiation, definitive documents due by Dec 31 2026 (Resolution 37750), which the city said on Nov 13 2026 appeared unlikely; the state, the county and the city signed the agreement establishing the Oregon Arena Joint Authority on Nov 25 2026 (KATU, c)",
+   "outs_penalties_notes": "City agreed not to enforce \"first-class\" maintenance duty during bridge (tolled); relocation needs City consent during term; team must repay City Contribution if it leaves; city ownership reduces property taxes collected by an estimated $1.2M a year (ACFR FY2024, b); in October 2026 Dundon asked the city to put a number on the lease's \"first-class\" maintenance clause, and \"The number they landed on was upwards of $1 billion\" (Oregonian via Yahoo, Oct 21 2026, unnamed sources, c); on Nov 13 2026 the city said an agreement \"appears unlikely before the end-of-year deadline to greenlight state funding\", and the council president said he would not schedule a final funding vote in December without the definitive documents the term sheet requires (KGW via Yahoo Sports, Nov 14 2026, c); on Nov 30 2026 OPB reported that the team had not shared its own lease proposal, that the Legislature may need to vote to reauthorize the state bonds if the timeline slips, \"an action that is far from guaranteed\", and that the city was not planning to ask it to (c)",
    "summary": "Expires Oct. 11, 2030, unless extended; a 20-year lease is being negotiated.",
    "label": "b/c",
-   "exit_penalty": "City agreed not to enforce \"first-class\" maintenance duty during bridge (tolled); relocation needs City consent during term; team must repay City Contribution if it leaves; city ownership reduces property taxes collected by an estimated $1.2M a year (ACFR FY2024, b); in October 2026 Dundon asked the city to put a number on the lease's \"first-class\" maintenance clause, and \"The number they landed on was upwards of $1 billion\" (Oregonian via Yahoo, Oct 21 2026, unnamed sources, c); on Nov 13 2026 the city said an agreement \"appears unlikely before the end-of-year deadline to greenlight state funding\", and the council president said he would not schedule a final funding vote in December without the definitive documents the term sheet requires (KGW via Yahoo Sports, Nov 14 2026, c)",
+   "exit_penalty": "City agreed not to enforce \"first-class\" maintenance duty during bridge (tolled); relocation needs City consent during term; team must repay City Contribution if it leaves; city ownership reduces property taxes collected by an estimated $1.2M a year (ACFR FY2024, b); in October 2026 Dundon asked the city to put a number on the lease's \"first-class\" maintenance clause, and \"The number they landed on was upwards of $1 billion\" (Oregonian via Yahoo, Oct 21 2026, unnamed sources, c); on Nov 13 2026 the city said an agreement \"appears unlikely before the end-of-year deadline to greenlight state funding\", and the council president said he would not schedule a final funding vote in December without the definitive documents the term sheet requires (KGW via Yahoo Sports, Nov 14 2026, c); on Nov 30 2026 OPB reported that the team had not shared its own lease proposal, that the Legislature may need to vote to reauthorize the state bonds if the timeline slips, \"an action that is far from guaranteed\", and that the city was not planning to ask it to (c)",
    "pending_2026_m": 573.0,
    "new_arena_2026_m": null,
    "new_arena_pending_2026_m": null,
@@ -144,7 +150,9 @@
     "oregon-moda-center-arena-comparable-structure-overview",
     "portland-adopted",
     "oregonian-moda-center-talks-dundon-2026-10-21",
-    "sports-city-says-moda-center-deal-005331872"
+    "sports-city-says-moda-center-deal-005331872",
+    "katu-oregon-portland-and-multnomah-county-establish-m",
+    "opb-portland-moda-center-negotiations-update"
    ]
   },
   {
@@ -152,17 +160,19 @@
    "arena": "American Airlines Center",
    "owner": "City of Dallas (public)",
    "term_end_year": 2031,
-   "term_and_nonrelocation": "The Mavericks' lease at American Airlines Center expires in 2031",
-   "outs_penalties_notes": "Mavericks pursuing a new arena on the former Valley View Mall site (June 2026)",
-   "summary": "Ends in 2031; the team plans a new arena.",
-   "label": "c",
-   "exit_penalty": "Mavericks pursuing a new arena on the former Valley View Mall site (June 2026)",
+   "term_and_nonrelocation": "The Mavericks' lease at American Airlines Center expires in 2031; the city expects the team to play there through the 2031-32 season (FAQ, Dec 1 2026)",
+   "outs_penalties_notes": "On Dec 1 2026 the City Council voted 15-0 to let the city manager negotiate and execute agreements for a downtown arena under a non-binding term sheet: $885M of city money, a $100-a-year lease for 30 NBA seasons with four five-season extensions, and non-relocation for the lease term; agreements due July 1 2027. Earlier the team held options on the former Valley View Mall site (June 2026)",
+   "summary": "Ends in 2031; a downtown arena deal is pending.",
+   "label": "b/c",
+   "exit_penalty": "On Dec 1 2026 the City Council voted 15-0 to let the city manager negotiate and execute agreements for a downtown arena under a non-binding term sheet: $885M of city money, a $100-a-year lease for 30 NBA seasons with four five-season extensions, and non-relocation for the lease term; agreements due July 1 2027. Earlier the team held options on the former Valley View Mall site (June 2026)",
    "pending_2026_m": null,
    "new_arena_2026_m": null,
-   "new_arena_pending_2026_m": null,
+   "new_arena_pending_2026_m": 885.0,
    "new_arena_binding": false,
    "sources": [
-    "wtop-dallas-mavericks-have-deal-for-arena-site-that-w"
+    "wtop-dallas-mavericks-have-deal-for-arena-site-that-w",
+    "dallascityhall-entertainment-district-termsheet",
+    "dallascityhall-entertainment-district-faqs"
    ]
   },
   {

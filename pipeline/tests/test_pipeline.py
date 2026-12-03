@@ -48,7 +48,8 @@ def test_funding_streams_match_ledger(built):
     for b, v in built['calc']['bucket26'].items():
         assert rows[b] == pytest.approx(v, abs=0.01)
     shares = sum(built['stats'][k].value for k in ('residents_share', 'visitors_share', 'shared_share', 'other_share'))
-    assert shares == pytest.approx(100, abs=1e-6)
+    # the bucket and item rows are each stored rounded to six decimals, so the shares can miss 100 by about 1e-6
+    assert shares == pytest.approx(100, abs=1e-4)
 
 
 def test_expanded_total(built):

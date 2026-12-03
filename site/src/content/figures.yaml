@@ -459,3 +459,36 @@ lasvegas:
     - lvstadiumauthority-stadium-development-agreement-executed
     - skift-new-t-mobile-arena-in-las-vegas-signals-return-o
     - kdhnews-article-3e13af3f-9404-5564-b2c6-2b2fb9a85655
+
+beyond:
+  title: >-
+    Outside the arena totals: {{beyond_total}} of public money for practice facilities and G League arenas
+  sub: >-
+    Public money for each building where the amount is documented, in 2026 dollars, by kind
+  dataset: beyond-arenas
+  legend:
+    - { label: Public money, key: public }
+    - { label: Committed for a building still planned, key: pending }
+  notes:
+    - >-
+      Building money is counted at the year each building opened. Tax credits, tax abatements and tax-increment
+      repayments paid over many years, and money for buildings still planned, are at face value, which understates
+      them in 2026 dollars. Philadelphia's bar is New Jersey's tax credits; Detroit's is tax-increment repayments
+      approved in 2017, of which the amount paid so far is not published; Brookhaven's is the part of the property tax
+      excused for the Hawks over {{pf_atl_years}} years; Oklahoma City's is the cost reported when the building opened. Land
+      sold or leased for a nominal price, as in Milwaukee, Charlotte and Dallas, is listed in the table but not
+      priced. The text gives each amount as the records state it, before converting to 2026 dollars.
+  sources:
+    - insidernj-new-jersey-task-force-on-edas-tax-incentives-sec
+    - eventsdc-public-esa-budget-report-20180830v1
+    - dmped-new-entertainment-and-sports-arena
+    - charlottenc-charlottenc-3
+    - amp-thunder-will-report-to-new-practice-facility
+    - degc-ugd-4
+    - brookhavencityga-fileopen
+    - sboa-84633a
+    - fac-2018-06-census-0000201444
+    - cms7files-fiscal-year-2024
+    - kenner-03052026-495
+    - oshkoshwi-electronicfile
+    - fred-cpiaucns

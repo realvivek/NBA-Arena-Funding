@@ -161,6 +161,51 @@ rebuild:
         City and Washington. Salt Lake City's public money alone is {{uta_renovation_multiple}} times what the Delta
         Center cost to build in 1991.
       sources: [ledger]
+    - h3: "Beyond the arenas: practice courts and minor-league arenas"
+    - p: >-
+        These totals count only the arenas. Governments have also paid for the buildings where teams practice:
+        at least **{{beyond_practice_total}}** for {{beyond_practice_n}} NBA teams, none of it in the totals above.
+        New Jersey gave the 76ers tax credits equal to the whole certified cost of a training complex in Camden,
+        {{pf_phi}}, to move {{pf_phi_jobs}} jobs across the river from Philadelphia. The state's own review later put
+        the cost gap the credits were meant to close at {{pf_phi_gap}}, and in 2023 the team employed
+        {{pf_phi_residents}} Camden residents among its {{pf_phi_employees}} workers there. Washington paid
+        {{pf_was_share}} of the cost of a practice arena for the Wizards, {{pf_was}}, which the Mystics and the
+        Wizards' minor-league team also use.
+      sources: [insidernj-new-jersey-task-force-on-edas-tax-incentives-sec, njeda-njeda-final-incentives-report-governor, gothamist-companies-that-got-huge-tax-breaks-in-njs-poores, eventsdc-public-esa-budget-report-20180830v1, dmped-new-entertainment-and-sports-arena]
+    - p: >-
+        Oklahoma City built and owns the Thunder's practice building, and Louisiana owns the Pelicans'. Charlotte
+        moved {{pf_cha_moved}} of the money it had promised for the Hornets' practice facility into the arena in
+        2024; it is putting the other {{pf_cha}} into a facility the team will build on city land leased for
+        {{pf_cha_rent}} a year.
+      sources: [amp-thunder-will-report-to-new-practice-facility, lla-lsed-audit-fy2014, charlottenc-charlottenc, charlottenc-charlottenc-3, charlottenc-charlottenc-4]
+    - p: >-
+        Other deals use tax breaks and cheap land. Detroit's brownfield authority approved {{pf_det}} of
+        tax-increment repayments for the Pistons' headquarters, and Milwaukee County sold the land under the Bucks'
+        training center, with other blocks near the arena, for {{pf_mil_price}}. In Brookhaven, outside Atlanta,
+        the development authority owns the Hawks' facility for {{pf_atl_years}} years so that it pays no property
+        tax, and the team pays the authority rent equal to {{pf_atl_pct}} of the tax. Another county had offered
+        free land; the authority's minutes record its financial adviser saying the city "had to offer something or
+        the Hawks would have gone somewhere else." Dallas's new deal adds a {{dal_hq_practice}} Mavericks
+        headquarters and practice facility on city land.
+      sources: [degc-ugd-4, legistar-milwaukeecounty, brookhavencityga-fileopen, dallascityhall-entertainment-district-termsheet]
+    - p: >-
+        The league's minor-league teams have found public arenas too, mostly in smaller cities: at least
+        **{{beyond_gl_total}}** for {{beyond_gl_n}} of them. College Park, Ga., paid {{gl_cp}} for an arena for the
+        Hawks' G League team in 2019, {{gl_cp_gf}} of it from its general fund. Noblesville, Ind., borrowed
+        {{gl_nob}} against future tax growth for an arena that drew the Pacers' team from Fort Wayne in 2025, after
+        the plan was pitched at {{gl_nob_plan}}. Edinburg, Texas, issued {{gl_edi}} of bonds for an arena its tax
+        plan calls the home of the Rockets' team. In 2026 the Pelicans moved theirs from Birmingham, where the city's
+        civic-center authority had renovated the arena before the team arrived, to Kenner, La., which will repay the
+        team about {{gl_kenner}} of improvements by waiving its rent.
+      sources: [fac-2018-06-census-0000201444, sboa-84633a, ibj-noblesville-woos-mad-ants-from-fort-wayne-planni, cms7files-fiscal-year-2024, public-100127-edinburg-tirz-4, nba-new-orleans-pelicans-purchase-nba-g-league-team, kenner-02052026-486, kenner-03052026-495]
+    - fig: beyond
+    - p: >-
+        In all, {{beyond_total}} in 2026 dollars, a floor rather than a full count: this site found no national
+        tally of this money, and the amounts here are only those the records state. The return is no better than
+        for the arenas. A study of {{agha_markets}} metropolitan and smaller areas, covering teams and new stadiums
+        in both major and development leagues, found nearly every effect on jobs and businesses indistinguishable
+        from zero.
+      sources: [agha-rascher-2021]
   more:
     - { page: arenas, text: 'The record for each arena' }
     - { page: taxes, text: 'Every yearly payment, year by year' }
@@ -294,9 +339,9 @@ next:
         without a threat were no smaller and no less one-sided: the median public share was
         {{threat_median_share}} after a threat and {{nothreat_median_share}} without one, in small samples. In
         Portland, where the team was sold in 2026 to a buyer from Dallas, the state's money is approved but still
-        pending, and on Nov. 13, 2026, the city said a deal looked unlikely before the year-end deadline for that
-        money.
-      sources: [threat-ledger, ledger, portland-ordinance-192244, sports-city-says-moda-center-deal-005331872]
+        pending. On Nov. 13, 2026, the city said a deal looked unlikely before the year-end deadline for that money;
+        if the deadline passes, the Legislature may have to vote on the bonds again, OPB reported.
+      sources: [threat-ledger, ledger, portland-ordinance-192244, sports-city-says-moda-center-deal-005331872, opb-portland-moda-center-negotiations-update]
     - fig: leases
     - p: >-
         The asking has already begun. **{{pending_existing}}** is pending for the arenas in Memphis, Portland, Houston
@@ -307,6 +352,23 @@ next:
         {{nop_reno_total}} renovation and the governor {{nop_reno_state}} of state money; the state's stadium district
         would have to find the other {{nop_reno_gap}}.
       sources: [tri-statedefender-p-349496, olis-enrolled, ksat-results-props-a-and-b-for-coliseum-complex-downt, click2houston-harris-county-approves-180m-toyota-center, fox8live-proposed-renovations-smoothie-king-center-facing, louisianaradionetwork]
+    - p: >-
+        Dallas is the newest. On Dec. 1, 2026, its council voted unanimously to let the city manager negotiate and
+        sign a deal for a downtown Mavericks arena under a non-binding term sheet: **{{dal_pending}}** of city
+        money, about {{dal_infra}} of it for infrastructure and parking and the rest toward a {{dal_arena_cost}}
+        arena, drawn from the Sports Arena and Downtown Connection tax-increment districts and a transit fund, with
+        no public vote. The final agreements are due by July 1, 2027. The deal came after the owners' casino company
+        won zoning in Irving, a suburb, in March 2025 for a resort with room for an arena, and the team's chief
+        executive said it would exhaust Dallas's options "before considering pivoting to another location in the
+        Metroplex."
+      sources: [dallascityhall-entertainment-district-termsheet, dallascityhall-entertainment-district-faqs, cityofdallas-4999-a-city-council-26-12-01-council-agenda, dallastx-transcript, dart-dallas-mavericks-to-move-downtown-putting-transi, frontofficesports-mavericks-take-key-step-toward-potential-n, fox4news-irving-casino-plans]
+    - p: >-
+        The city would also hand over its land for a nominal price, and the team could deed the arena to the city
+        for {{dal_deed_price}}, which takes it off the property-tax rolls, then lease it back for {{dal_rent}} a year
+        for {{dal_lease_seasons}} seasons. The city puts its share at {{dal_city_share}} of a {{dal_project_cost}}
+        project that includes a hotel, shops and the team's headquarters and practice facility; of the first phase,
+        the arena, parking and site work, it is {{dal_phase1_share}}. The team pays the rest and any overruns.
+      sources: [dallascityhall-entertainment-district-termsheet, dallascityhall-entertainment-district-faqs]
     - p: >-
         Oklahoma City is already building. Its new arena, with **{{okc_new_arena}}** of public money counting a
         garage and team offices, is due to open in 2028, and the Thunder's lease runs through at least 2053, with penalties of up to {{okc_exit_penalty}}
@@ -325,12 +387,13 @@ next:
       sources: [nba-pr-expansion-las-vegas-seattle-2026, asaptext-transcripts, nba-cba-2023, espn-nba-intel-seattle-expansion-2026-10-16, seattle-2026-adopted-budget-finance-general, seattle-2025-26-proposed-budget-finance-general]
     - p: >-
         In Las Vegas, groups bidding for a team have proposed valuations of {{lv_bids_min}} or more, ESPN's Shams
-        Charania said in November 2026, and the owners would vote at a December meeting not yet scheduled, the Las
-        Vegas Review-Journal reported. Where the team would play is still open. The Golden Knights play at T-Mobile
-        Arena, which MGM Resorts and AEG built with {{tmobile_cost}} of private money in 2016. In July 2026 Bill
-        Foley, the hockey team's owner, now part of one of the groups still bidding, put the cost of making it ready
-        for the NBA at about {{foley_tmobile_reno}}.
-      sources: [fox5vegas-las-vegas-nba-expansion-bids-reach-10-billion-re, kdhnews-article-3e13af3f-9404-5564-b2c6-2b2fb9a85655, skift-new-t-mobile-arena-in-las-vegas-signals-return-o, lasvegasweekly-golden-knights-owner-bill-foley-details-his-p]
+        Charania said in November 2026. On Dec. 1, 2026, Silver said he still hoped to "send a clear indication to the
+        market" by the end of the year, and that in Las Vegas "there seems to be widespread acceptance now that a
+        new arena will be part of a plan for NBA expansion," with each bidding group "looking at multiple sites."
+        The Golden Knights play at T-Mobile Arena, which MGM Resorts and AEG built with {{tmobile_cost}} of private
+        money in 2016. In July 2026 Bill Foley, the hockey team's owner, now part of one of the groups still
+        bidding, put the cost of making it ready for the NBA at about {{foley_tmobile_reno}}.
+      sources: [fox5vegas-las-vegas-nba-expansion-bids-reach-10-billion-re, nba-commissioner-adam-silver-updates-all-star-format, skift-new-t-mobile-arena-in-las-vegas-signals-return-o, lasvegasweekly-golden-knights-owner-bill-foley-details-his-p]
     - p: >-
         Silver has said some groups presented plans for "a modern entertainment palace," and the winning group would
         spend **{{lv_arena_min}} to {{lv_arena_max}}** on a new arena, the Review-Journal reported, citing one

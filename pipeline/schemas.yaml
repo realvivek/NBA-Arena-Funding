@@ -95,6 +95,25 @@ authorities/las_vegas_venues.csv:
     label: {type: string, constraints: {required: true, pattern: '^[abc](/[abc])*$'}}
     source: {type: string, constraints: {required: true, pattern: '.*https?://.*'}}
 
+authorities/beyond_arenas.csv:
+  primaryKey: [id]
+  fields:
+    id: {type: string, constraints: {required: true, unique: true, pattern: '^[a-z_]+$'}}
+    kind: {type: string, constraints: {required: true, enum: [practice, gleague]}}
+    team: {type: string, constraints: {required: true, pattern: '^[A-Z]{3}$'}}
+    facility: {type: string, constraints: {required: true}}
+    short: {type: string, constraints: {required: true}}
+    place: {type: string, constraints: {required: true}}
+    opened: {type: string, constraints: {required: true}}
+    status: {type: string, constraints: {required: true, enum: [open, planned]}}
+    dollars_year: {type: integer, constraints: {required: true, minimum: 1990, maximum: 2026}}
+    cost_m: {type: number, constraints: {minimum: 0}}
+    public_m: {type: number, constraints: {minimum: 0}}
+    payer: {type: string, constraints: {required: true}}
+    how: {type: string, constraints: {required: true}}
+    label: {type: string, constraints: {required: true, pattern: '^[abc](/[abc])*$'}}
+    source: {type: string, constraints: {required: true, pattern: '.*https?://.*'}}
+
 property_tax/msg_exemption_by_year.csv:
   primaryKey: [fiscal_year]
   fields:

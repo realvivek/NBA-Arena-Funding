@@ -85,10 +85,10 @@
      "team": "CHA",
      "arena": "Spectrum Center",
      "label": "Spectrum Center",
-     "per_household_2026": 1467.43,
+     "per_household_2026": 1548.48,
      "share": 1.0,
      "pending_2026_m": 0.0,
-     "visitors_share": 0.9157602096368358,
+     "visitors_share": 0.9201876183848452,
      "shared_share": 0.0,
      "sales_share": 0.0
     }
@@ -142,9 +142,9 @@
      "per_household_2026": 435.74,
      "share": 1.0,
      "pending_2026_m": 0.0,
-     "visitors_share": 1.0,
+     "visitors_share": 0.20920836170532894,
      "shared_share": 0.0,
-     "sales_share": 0.0
+     "sales_share": 0.0759517392712396
     }
    ],
    "zips": [

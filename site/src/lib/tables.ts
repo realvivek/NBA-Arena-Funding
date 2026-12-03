@@ -513,6 +513,34 @@ export function lasVegasTable(rows: any[]): Table {
   };
 }
 
+export function beyondTable(rows: any[]): Table {
+  const amt = (v: number | null) => (v == null ? 'Not priced' : money(v));
+  return {
+    columns: [
+      { key: 'kind', label: 'Kind' },
+      { key: 'facility', label: 'Building' },
+      { key: 'opened', label: 'Opened' },
+      { key: 'payer', label: 'Paid by' },
+      { key: 'pub', label: 'Public money', num: true },
+      { key: 'pub26', label: 'Public money (2026 $)', num: true },
+      { key: 'how', label: 'How' },
+      { key: 'label', label: 'Label' },
+      { key: 'sources', label: 'Sources' },
+    ],
+    rows: rows.map((r) => ({
+      kind: r.kind === 'practice' ? 'NBA practice facility' : 'G League arena',
+      facility: `${r.facility}, ${r.place} (${r.team})`,
+      opened: r.status === 'planned' ? 'Planned' : r.opened,
+      payer: r.payer,
+      pub: amt(r.public_m),
+      pub26: amt(r.public_2026_m),
+      how: r.how,
+      label: { label: r.label },
+      sources: { sources: r.sources },
+    })),
+  };
+}
+
 export function commitmentsTable(rows: any[]): Table {
   return {
     columns: [

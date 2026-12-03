@@ -6,14 +6,14 @@ b/a means a primary figure converted or combined by computation. Dollars are 202
 adjusted, 2026 base 331.655) unless the basis says otherwise. The site's fact-check page also lists every number typed
 in the copy (years, names) with the sources of the paragraph it appears in.
 
-326 figures, 38 datasets, 594 sources. Ledger as of 2026-10-22.
+362 figures, 39 datasets, 636 sources. Ledger as of 2026-10-22.
 
 ## Figures
 
 ### `core_public`: Public money in the 30 current arenas
 
-- Shown as: $9.59 billion ($9.59B)
-- Value: 9,587.73 usd_m, 2026 dollars
+- Shown as: $9.62 billion ($9.62B)
+- Value: 9,618.64 usd_m, 2026 dollars
 - Label: (a)
 - Sources: [Arena funding ledger (arena_ledger.csv, ledger_items.csv, totals.txt), compiled for this site from the documents on the Sources page](https://github.com/realvivek/NBA-Arena-Funding/tree/main/data/ledger) (independent); [Consumer Price Index for All Urban Consumers, All Items in U.S. City Average, not seasonally adjusted (CPIAUCNS)](https://fred.stlouisfed.org/series/CPIAUCNS) (government)
 - Note: Construction, public purchases, completed or binding renovations, and yearly cash payments documented to date. Pending deals are not counted.
@@ -21,8 +21,8 @@ in the copy (years, names) with the sources of the paragraph it appears in.
 
 ### `total_spending`: All money spent on the 30 current arenas
 
-- Shown as: $27.46 billion ($27.46B)
-- Value: 27,458.6 usd_m, 2026 dollars
+- Shown as: $27.49 billion ($27.49B)
+- Value: 27,489.5 usd_m, 2026 dollars
 - Label: (a)
 - Sources: [Arena funding ledger (arena_ledger.csv, ledger_items.csv, totals.txt), compiled for this site from the documents on the Sources page](https://github.com/realvivek/NBA-Arena-Funding/tree/main/data/ledger) (independent); [Consumer Price Index for All Urban Consumers, All Items in U.S. City Average, not seasonally adjusted (CPIAUCNS)](https://fred.stlouisfed.org/series/CPIAUCNS) (government)
 - Note: Construction (public and private), renovations (public and private) and public yearly payments. Public purchases count as public money but not as new spending, since they pay back private builders.
@@ -30,8 +30,8 @@ in the copy (years, names) with the sources of the paragraph it appears in.
 
 ### `public_share`: Public share of all arena spending
 
-- Shown as: 34.9 percent (34.9%)
-- Value: 34.9171 pct, share of 2026 dollars
+- Shown as: 35.0 percent (35.0%)
+- Value: 34.9902 pct, share of 2026 dollars
 - Label: (a)
 - Sources: [Arena funding ledger (arena_ledger.csv, ledger_items.csv, totals.txt), compiled for this site from the documents on the Sources page](https://github.com/realvivek/NBA-Arena-Funding/tree/main/data/ledger) (independent)
 - Method: `select 100 * sum(public_2026_m) / sum(spending_2026_m) from items where core`
@@ -55,8 +55,8 @@ in the copy (years, names) with the sources of the paragraph it appears in.
 
 ### `renovation_public`: Public money for completed or binding renovations
 
-- Shown as: $3.23 billion ($3.23B)
-- Value: 3,226.79 usd_m, 2026 dollars
+- Shown as: $3.26 billion ($3.26B)
+- Value: 3,257.7 usd_m, 2026 dollars
 - Label: (a)
 - Sources: [Arena funding ledger (arena_ledger.csv, ledger_items.csv, totals.txt), compiled for this site from the documents on the Sources page](https://github.com/realvivek/NBA-Arena-Funding/tree/main/data/ledger) (independent); [Consumer Price Index for All Urban Consumers, All Items in U.S. City Average, not seasonally adjusted (CPIAUCNS)](https://fred.stlouisfed.org/series/CPIAUCNS) (government)
 - Method: `select sum(public_2026_m) from items where core and kind = 'renovation'`
@@ -79,16 +79,16 @@ in the copy (years, names) with the sources of the paragraph it appears in.
 
 ### `capital_public`: Public capital money (construction, purchases, renovations)
 
-- Shown as: $8.83 billion ($8.83B)
-- Value: 8,834.93 usd_m, 2026 dollars
+- Shown as: $8.87 billion ($8.87B)
+- Value: 8,865.84 usd_m, 2026 dollars
 - Label: (a)
 - Sources: [Arena funding ledger (arena_ledger.csv, ledger_items.csv, totals.txt), compiled for this site from the documents on the Sources page](https://github.com/realvivek/NBA-Arena-Funding/tree/main/data/ledger) (independent); [Consumer Price Index for All Urban Consumers, All Items in U.S. City Average, not seasonally adjusted (CPIAUCNS)](https://fred.stlouisfed.org/series/CPIAUCNS) (government)
 - Method: `select sum(public_2026_m) from capital`
 
 ### `expanded_public`: Public money including property-tax breaks and taxes diverted to arena debt
 
-- Shown as: $11.56 billion ($11.56B)
-- Value: 11,561.4 usd_m, 2026 dollars
+- Shown as: $11.59 billion ($11.59B)
+- Value: 11,592.3 usd_m, 2026 dollars
 - Label: (a)
 - Sources: [Arena funding ledger (arena_ledger.csv, ledger_items.csv, totals.txt), compiled for this site from the documents on the Sources page](https://github.com/realvivek/NBA-Arena-Funding/tree/main/data/ledger) (independent)
 - Note: Adds Barclays Center's PILOT bonds, Madison Square Garden's property-tax exemption (the Independent Budget Office's estimate for fiscal 1984-2023, converted from 2023 dollars, plus the Department of Finance's values for fiscal 2024-2026) and the United Center's valuation formula, 2002-2016. The breaks are low estimates, because the Garden's first two years and the United Center's 1994-2001 years could not be computed.
@@ -96,8 +96,8 @@ in the copy (years, names) with the sources of the paragraph it appears in.
 
 ### `expanded_share`: Public share with tax breaks added to both sides
 
-- Shown as: 40.3 percent (40.3%)
-- Value: 40.292 pct, share of 2026 dollars
+- Shown as: 40.4 percent (40.4%)
+- Value: 40.3563 pct, share of 2026 dollars
 - Label: (a)
 - Sources: [Arena funding ledger (arena_ledger.csv, ledger_items.csv, totals.txt), compiled for this site from the documents on the Sources page](https://github.com/realvivek/NBA-Arena-Funding/tree/main/data/ledger) (independent)
 - Note: The PILOT bonds already sit inside Barclays Center's construction cost, so only the other breaks are added to the spending base.
@@ -113,8 +113,8 @@ in the copy (years, names) with the sources of the paragraph it appears in.
 
 ### `top10_share`: Share of public money in the 10 arenas with the most
 
-- Shown as: 62.2 percent (62.2%)
-- Value: 62.2377 pct, share of 2026 dollars
+- Shown as: 62.4 percent (62.4%)
+- Value: 62.359 pct, share of 2026 dollars
 - Label: (a)
 - Sources: [Arena funding ledger (arena_ledger.csv, ledger_items.csv, totals.txt), compiled for this site from the documents on the Sources page](https://github.com/realvivek/NBA-Arena-Funding/tree/main/data/ledger) (independent)
 - Method: `with t as (select team, sum(public_2026_m) p from items where core group by team order by p desc limit 10) select 100 * sum(p) / (select sum(public_2026_m) from items where core) from t`
@@ -215,8 +215,8 @@ in the copy (years, names) with the sources of the paragraph it appears in.
 
 ### `rebuild_since_2014`: Public money to renovate or buy existing arenas since 2014
 
-- Shown as: $3.02 billion ($3.02B)
-- Value: 3,015.63 usd_m, 2026 dollars
+- Shown as: $3.05 billion ($3.05B)
+- Value: 3,046.53 usd_m, 2026 dollars
 - Label: (a)
 - Sources: [Arena funding ledger (arena_ledger.csv, ledger_items.csv, totals.txt), compiled for this site from the documents on the Sources page](https://github.com/realvivek/NBA-Arena-Funding/tree/main/data/ledger) (independent); [Consumer Price Index for All Urban Consumers, All Items in U.S. City Average, not seasonally adjusted (CPIAUCNS)](https://fred.stlouisfed.org/series/CPIAUCNS) (government)
 - Note: Completed or binding. Renovations at their mid-construction year, work still under way at face value, purchases at the purchase year.
@@ -243,7 +243,7 @@ in the copy (years, names) with the sources of the paragraph it appears in.
 ### `rebuild_ratio`: Rebuilding money as a multiple of building money, since 2014
 
 - Shown as: 1.5 (1.5)
-- Value: 1.51498 number
+- Value: 1.53051 number
 - Label: (a)
 - Sources: [Arena funding ledger (arena_ledger.csv, ledger_items.csv, totals.txt), compiled for this site from the documents on the Sources page](https://github.com/realvivek/NBA-Arena-Funding/tree/main/data/ledger) (independent)
 - Method: `select (select sum(public_2026_m) from items where core and kind in ('renovation', 'purchase') and year >= 2014) / (select sum(public_2026_m) from items where (core and kind = 'construction' and year >= 2014) or (kind = 'project' and status = 'binding' and description not ilike '%district%'))`
@@ -269,7 +269,7 @@ in the copy (years, names) with the sources of the paragraph it appears in.
 ### `rebuild_ratio_with_sas`: The same multiple, counting Bexar County's voter-approved money for a new San Antonio arena with the new arenas
 
 - Shown as: 1.3 (1.3)
-- Value: 1.31027 number
+- Value: 1.3237 number
 - Label: (a)
 - Sources: [Arena funding ledger (arena_ledger.csv, ledger_items.csv, totals.txt), compiled for this site from the documents on the Sources page](https://github.com/realvivek/NBA-Arena-Funding/tree/main/data/ledger) (independent)
 - Note: Bexar County's money is approved by voters but not yet binding, because the city's share and the definitive agreements are pending.
@@ -364,7 +364,7 @@ in the copy (years, names) with the sources of the paragraph it appears in.
 - Shown as: $1.22 billion ($1.22B)
 - Value: 1,221 usd_m, face value
 - Label: (a)
-- Sources: [Arena funding ledger (arena_ledger.csv, ledger_items.csv, totals.txt), compiled for this site from the documents on the Sources page](https://github.com/realvivek/NBA-Arena-Funding/tree/main/data/ledger) (independent); [City Council approves letter of intent with the Oklahoma City Thunder](https://www.okc.gov/News-articles/City-Council-approves-letter-of-intent-with-the-Oklahoma-City-Thunder-and-sets-Dec.-12-election-to-fund-new-arena) (government); [Oklahoma City sets financing team for arena bond sale](https://bondbuyer.com/news/financing-team-in-place-for-oklahoma-city-arena-bonds) (independent); [Kutak Rock Serves as Special Tax Counsel & Disclosure Counsel for OKC Thunder Continental Coliseum Project](https://www.kutakrock.com/newspublications/news/2026/june/kutak-rock-tax-counsel-disclosure-counsel) (independent); [OKC voters approve 2025 bond](https://www.okc.gov/News-articles/OKC-voters-approve-2025-bond) (government); [Transit & Parking System Projects (2025 GO Bond)](https://vision.okc.gov/go-bond-2025/transit) (government); [Economic & Community Development Projects (2025 GO Bond)](https://vision.okc.gov/go-bond-2025/economic-community-development) (government); [Wait: Who’s Paying for the New Arena?](https://www.okgazette.com/news/wait-whos-paying-for-the-new-arena-2/) (independent); [Oklahoma City to sell revenue bonds for NBA Thunder's arena](https://www.bondbuyer.com/news/oklahoma-city-to-sell-revenue-bonds-for-nba-thunders-arena) (independent); [Props A and B approved in Bexar County; Coliseum complex, downtown Spurs arena move forward](https://www.ksat.com/news/local/2025/11/04/results-props-a-and-b-for-coliseum-complex-downtown-spurs-arena-in-the-nov-4-2025-election/) (independent); [San Antonio City Council bats down second arena funding vote](https://www.ksat.com/news/local/2026/08/17/san-antonio-city-council-bats-down-2nd-arena-funding-vote/) (independent); [Council approves $60M in TIRZ debt to buy land for Spurs arena](https://www.ksat.com/news/local/2026/09/11/council-approves-dollar60m-in-tirz-debt-to-buy-land-for-spurs-arena/) (independent); [Midtown TIRZ commits $166M to buy land for Spurs arena and projects at Zoo, Brackenridge Park and Botanical Garden](https://www.tpr.org/economy-and-labor/2026-09-04/midtown-tirz-commits-166m-to-buy-land-for-spurs-arena-and-projects-at-zoo-brackenridge-park-and-botanical-garden) (independent); [City scraps plans for parking garage as part of Project Marvel improvements in 2027 bond](https://www.tpr.org/economy-and-labor/2026-10-05/city-scraps-plans-for-parking-garage-as-part-of-project-marvel-improvements-in-2027-bond) (independent); [Some on City Council weigh another property tax hike, others say residents have had enough](https://www.sacurrent.com/news/some-on-city-council-weigh-another-property-tax-hike-others-say-residents-have-had-enough/) (independent); [Amid strife, City Council members move to limit mayor's power to make bond appointments](https://www.yahoo.com/news/politics/articles/amid-strife-city-council-members-181510641.html) (independent); [City staff proposes $442 million bond to avoid property tax hike, but some council members eye $1 billion](https://www.yahoo.com/news/politics/articles/city-staff-proposes-442-million-172613670.html) (independent); [Spurs building parking garages at arena site, say state will help fund road improvements](https://news4sanantonio.com/news/investigations/spurs-building-parking-garages-at-arena-site-say-state-will-help-fund-road-improvements) (independent)
+- Sources: [Arena funding ledger (arena_ledger.csv, ledger_items.csv, totals.txt), compiled for this site from the documents on the Sources page](https://github.com/realvivek/NBA-Arena-Funding/tree/main/data/ledger) (independent); [City Council approves letter of intent with the Oklahoma City Thunder](https://www.okc.gov/News-articles/City-Council-approves-letter-of-intent-with-the-Oklahoma-City-Thunder-and-sets-Dec.-12-election-to-fund-new-arena) (government); [Oklahoma City sets financing team for arena bond sale](https://bondbuyer.com/news/financing-team-in-place-for-oklahoma-city-arena-bonds) (independent); [Kutak Rock Serves as Special Tax Counsel & Disclosure Counsel for OKC Thunder Continental Coliseum Project](https://www.kutakrock.com/newspublications/news/2026/june/kutak-rock-tax-counsel-disclosure-counsel) (independent); [OKC voters approve 2025 bond](https://www.okc.gov/News-articles/OKC-voters-approve-2025-bond) (government); [Transit & Parking System Projects (2025 GO Bond)](https://vision.okc.gov/go-bond-2025/transit) (government); [Economic & Community Development Projects (2025 GO Bond)](https://vision.okc.gov/go-bond-2025/economic-community-development) (government); [Wait: Who’s Paying for the New Arena?](https://www.okgazette.com/news/wait-whos-paying-for-the-new-arena-2/) (independent); [Oklahoma City to sell revenue bonds for NBA Thunder's arena](https://www.bondbuyer.com/news/oklahoma-city-to-sell-revenue-bonds-for-nba-thunders-arena) (independent); [Props A and B approved in Bexar County; Coliseum complex, downtown Spurs arena move forward](https://www.ksat.com/news/local/2025/11/04/results-props-a-and-b-for-coliseum-complex-downtown-spurs-arena-in-the-nov-4-2025-election/) (independent); [San Antonio City Council bats down second arena funding vote](https://www.ksat.com/news/local/2026/08/17/san-antonio-city-council-bats-down-2nd-arena-funding-vote/) (independent); [Council approves $60M in TIRZ debt to buy land for Spurs arena](https://www.ksat.com/news/local/2026/09/11/council-approves-dollar60m-in-tirz-debt-to-buy-land-for-spurs-arena/) (independent); [Midtown TIRZ commits $166M to buy land for Spurs arena and projects at Zoo, Brackenridge Park and Botanical Garden](https://www.tpr.org/economy-and-labor/2026-09-04/midtown-tirz-commits-166m-to-buy-land-for-spurs-arena-and-projects-at-zoo-brackenridge-park-and-botanical-garden) (independent); [City scraps plans for parking garage as part of Project Marvel improvements in 2027 bond](https://www.tpr.org/economy-and-labor/2026-10-05/city-scraps-plans-for-parking-garage-as-part-of-project-marvel-improvements-in-2027-bond) (independent); [Some on City Council weigh another property tax hike, others say residents have had enough](https://www.sacurrent.com/news/some-on-city-council-weigh-another-property-tax-hike-others-say-residents-have-had-enough/) (independent); [Amid strife, City Council members move to limit mayor's power to make bond appointments](https://www.yahoo.com/news/politics/articles/amid-strife-city-council-members-181510641.html) (independent); [City staff proposes $442 million bond to avoid property tax hike, but some council members eye $1 billion](https://www.yahoo.com/news/politics/articles/city-staff-proposes-442-million-172613670.html) (independent); [Spurs building parking garages at arena site, say state will help fund road improvements](https://news4sanantonio.com/news/investigations/spurs-building-parking-garages-at-arena-site-say-state-will-help-fund-road-improvements) (independent); [City council came together to shape 2027 bond valued at $442M, plus $208M for flood control (San Antonio Report via TPR)](https://www.tpr.org/government-politics/2026-10-30/city-council-came-together-to-shape-2027-bond-valued-at-442m-plus-208m-for-flood-control) (independent); [UT approves selling land to San Antonio for Spurs arena (San Antonio Express-News via Yahoo)](https://sports.yahoo.com/articles/ut-approves-selling-land-spurs-173159369.html) (independent)
 - Note: Oklahoma City's replacement arena (binding) and Bexar County's voter-approved share of a San Antonio arena. Outside the 30-arena totals.
 - Method: `select sum(public_2026_m) from items where kind = 'project' and team in ('OKC', 'SAS') and status <> 'pending'`
 
@@ -381,7 +381,7 @@ in the copy (years, names) with the sources of the paragraph it appears in.
 - Shown as: $311 million ($311M)
 - Value: 311 usd_m, face value
 - Label: (c)
-- Sources: [Props A and B approved in Bexar County; Coliseum complex, downtown Spurs arena move forward](https://www.ksat.com/news/local/2025/11/04/results-props-a-and-b-for-coliseum-complex-downtown-spurs-arena-in-the-nov-4-2025-election/) (independent); [San Antonio City Council bats down second arena funding vote](https://www.ksat.com/news/local/2026/08/17/san-antonio-city-council-bats-down-2nd-arena-funding-vote/) (independent); [Council approves $60M in TIRZ debt to buy land for Spurs arena](https://www.ksat.com/news/local/2026/09/11/council-approves-dollar60m-in-tirz-debt-to-buy-land-for-spurs-arena/) (independent); [Midtown TIRZ commits $166M to buy land for Spurs arena and projects at Zoo, Brackenridge Park and Botanical Garden](https://www.tpr.org/economy-and-labor/2026-09-04/midtown-tirz-commits-166m-to-buy-land-for-spurs-arena-and-projects-at-zoo-brackenridge-park-and-botanical-garden) (independent); [City scraps plans for parking garage as part of Project Marvel improvements in 2027 bond](https://www.tpr.org/economy-and-labor/2026-10-05/city-scraps-plans-for-parking-garage-as-part-of-project-marvel-improvements-in-2027-bond) (independent); [Some on City Council weigh another property tax hike, others say residents have had enough](https://www.sacurrent.com/news/some-on-city-council-weigh-another-property-tax-hike-others-say-residents-have-had-enough/) (independent); [Amid strife, City Council members move to limit mayor's power to make bond appointments](https://www.yahoo.com/news/politics/articles/amid-strife-city-council-members-181510641.html) (independent); [City staff proposes $442 million bond to avoid property tax hike, but some council members eye $1 billion](https://www.yahoo.com/news/politics/articles/city-staff-proposes-442-million-172613670.html) (independent); [Spurs building parking garages at arena site, say state will help fund road improvements](https://news4sanantonio.com/news/investigations/spurs-building-parking-garages-at-arena-site-say-state-will-help-fund-road-improvements) (independent)
+- Sources: [Props A and B approved in Bexar County; Coliseum complex, downtown Spurs arena move forward](https://www.ksat.com/news/local/2025/11/04/results-props-a-and-b-for-coliseum-complex-downtown-spurs-arena-in-the-nov-4-2025-election/) (independent); [San Antonio City Council bats down second arena funding vote](https://www.ksat.com/news/local/2026/08/17/san-antonio-city-council-bats-down-2nd-arena-funding-vote/) (independent); [Council approves $60M in TIRZ debt to buy land for Spurs arena](https://www.ksat.com/news/local/2026/09/11/council-approves-dollar60m-in-tirz-debt-to-buy-land-for-spurs-arena/) (independent); [Midtown TIRZ commits $166M to buy land for Spurs arena and projects at Zoo, Brackenridge Park and Botanical Garden](https://www.tpr.org/economy-and-labor/2026-09-04/midtown-tirz-commits-166m-to-buy-land-for-spurs-arena-and-projects-at-zoo-brackenridge-park-and-botanical-garden) (independent); [City scraps plans for parking garage as part of Project Marvel improvements in 2027 bond](https://www.tpr.org/economy-and-labor/2026-10-05/city-scraps-plans-for-parking-garage-as-part-of-project-marvel-improvements-in-2027-bond) (independent); [Some on City Council weigh another property tax hike, others say residents have had enough](https://www.sacurrent.com/news/some-on-city-council-weigh-another-property-tax-hike-others-say-residents-have-had-enough/) (independent); [Amid strife, City Council members move to limit mayor's power to make bond appointments](https://www.yahoo.com/news/politics/articles/amid-strife-city-council-members-181510641.html) (independent); [City staff proposes $442 million bond to avoid property tax hike, but some council members eye $1 billion](https://www.yahoo.com/news/politics/articles/city-staff-proposes-442-million-172613670.html) (independent); [Spurs building parking garages at arena site, say state will help fund road improvements](https://news4sanantonio.com/news/investigations/spurs-building-parking-garages-at-arena-site-say-state-will-help-fund-road-improvements) (independent); [City council came together to shape 2027 bond valued at $442M, plus $208M for flood control (San Antonio Report via TPR)](https://www.tpr.org/government-politics/2026-10-30/city-council-came-together-to-shape-2027-bond-valued-at-442m-plus-208m-for-flood-control) (independent); [UT approves selling land to San Antonio for Spurs arena (San Antonio Express-News via Yahoo)](https://sports.yahoo.com/articles/ut-approves-selling-land-spurs-173159369.html) (independent)
 - Method: `select public_2026_m from items where item_id = 'SAS-project'`
 
 ### `sas_tirz`: Midtown tax-increment debt the San Antonio council approved on Sept. 10, 2026 to buy the arena site, inside the city's pending money
@@ -389,7 +389,7 @@ in the copy (years, names) with the sources of the paragraph it appears in.
 - Shown as: $60 million ($60M)
 - Value: 60 usd_m, face value
 - Label: (c)
-- Sources: [Props A and B approved in Bexar County; Coliseum complex, downtown Spurs arena move forward](https://www.ksat.com/news/local/2025/11/04/results-props-a-and-b-for-coliseum-complex-downtown-spurs-arena-in-the-nov-4-2025-election/) (independent); [San Antonio City Council bats down second arena funding vote](https://www.ksat.com/news/local/2026/08/17/san-antonio-city-council-bats-down-2nd-arena-funding-vote/) (independent); [Council approves $60M in TIRZ debt to buy land for Spurs arena](https://www.ksat.com/news/local/2026/09/11/council-approves-dollar60m-in-tirz-debt-to-buy-land-for-spurs-arena/) (independent); [Midtown TIRZ commits $166M to buy land for Spurs arena and projects at Zoo, Brackenridge Park and Botanical Garden](https://www.tpr.org/economy-and-labor/2026-09-04/midtown-tirz-commits-166m-to-buy-land-for-spurs-arena-and-projects-at-zoo-brackenridge-park-and-botanical-garden) (independent); [City scraps plans for parking garage as part of Project Marvel improvements in 2027 bond](https://www.tpr.org/economy-and-labor/2026-10-05/city-scraps-plans-for-parking-garage-as-part-of-project-marvel-improvements-in-2027-bond) (independent); [Some on City Council weigh another property tax hike, others say residents have had enough](https://www.sacurrent.com/news/some-on-city-council-weigh-another-property-tax-hike-others-say-residents-have-had-enough/) (independent); [Amid strife, City Council members move to limit mayor's power to make bond appointments](https://www.yahoo.com/news/politics/articles/amid-strife-city-council-members-181510641.html) (independent); [City staff proposes $442 million bond to avoid property tax hike, but some council members eye $1 billion](https://www.yahoo.com/news/politics/articles/city-staff-proposes-442-million-172613670.html) (independent); [Spurs building parking garages at arena site, say state will help fund road improvements](https://news4sanantonio.com/news/investigations/spurs-building-parking-garages-at-arena-site-say-state-will-help-fund-road-improvements) (independent)
+- Sources: [Props A and B approved in Bexar County; Coliseum complex, downtown Spurs arena move forward](https://www.ksat.com/news/local/2025/11/04/results-props-a-and-b-for-coliseum-complex-downtown-spurs-arena-in-the-nov-4-2025-election/) (independent); [San Antonio City Council bats down second arena funding vote](https://www.ksat.com/news/local/2026/08/17/san-antonio-city-council-bats-down-2nd-arena-funding-vote/) (independent); [Council approves $60M in TIRZ debt to buy land for Spurs arena](https://www.ksat.com/news/local/2026/09/11/council-approves-dollar60m-in-tirz-debt-to-buy-land-for-spurs-arena/) (independent); [Midtown TIRZ commits $166M to buy land for Spurs arena and projects at Zoo, Brackenridge Park and Botanical Garden](https://www.tpr.org/economy-and-labor/2026-09-04/midtown-tirz-commits-166m-to-buy-land-for-spurs-arena-and-projects-at-zoo-brackenridge-park-and-botanical-garden) (independent); [City scraps plans for parking garage as part of Project Marvel improvements in 2027 bond](https://www.tpr.org/economy-and-labor/2026-10-05/city-scraps-plans-for-parking-garage-as-part-of-project-marvel-improvements-in-2027-bond) (independent); [Some on City Council weigh another property tax hike, others say residents have had enough](https://www.sacurrent.com/news/some-on-city-council-weigh-another-property-tax-hike-others-say-residents-have-had-enough/) (independent); [Amid strife, City Council members move to limit mayor's power to make bond appointments](https://www.yahoo.com/news/politics/articles/amid-strife-city-council-members-181510641.html) (independent); [City staff proposes $442 million bond to avoid property tax hike, but some council members eye $1 billion](https://www.yahoo.com/news/politics/articles/city-staff-proposes-442-million-172613670.html) (independent); [Spurs building parking garages at arena site, say state will help fund road improvements](https://news4sanantonio.com/news/investigations/spurs-building-parking-garages-at-arena-site-say-state-will-help-fund-road-improvements) (independent); [City council came together to shape 2027 bond valued at $442M, plus $208M for flood control (San Antonio Report via TPR)](https://www.tpr.org/government-politics/2026-10-30/city-council-came-together-to-shape-2027-bond-valued-at-442m-plus-208m-for-flood-control) (independent); [UT approves selling land to San Antonio for Spurs arena (San Antonio Express-News via Yahoo)](https://sports.yahoo.com/articles/ut-approves-selling-land-spurs-173159369.html) (independent)
 - Note: Up to $60 million, more than $115 million with financing; the final financing plan returns to the council.
 - Method: `select public_nominal_m from buckets where item_id = 'SAS-project-pending' and bucket = 'tif'`
 
@@ -398,7 +398,7 @@ in the copy (years, names) with the sources of the paragraph it appears in.
 - Shown as: 25 percent (25%)
 - Value: 25 pct, whichever is lower
 - Label: (c)
-- Sources: [Props A and B approved in Bexar County; Coliseum complex, downtown Spurs arena move forward](https://www.ksat.com/news/local/2025/11/04/results-props-a-and-b-for-coliseum-complex-downtown-spurs-arena-in-the-nov-4-2025-election/) (independent); [San Antonio City Council bats down second arena funding vote](https://www.ksat.com/news/local/2026/08/17/san-antonio-city-council-bats-down-2nd-arena-funding-vote/) (independent); [Council approves $60M in TIRZ debt to buy land for Spurs arena](https://www.ksat.com/news/local/2026/09/11/council-approves-dollar60m-in-tirz-debt-to-buy-land-for-spurs-arena/) (independent); [Midtown TIRZ commits $166M to buy land for Spurs arena and projects at Zoo, Brackenridge Park and Botanical Garden](https://www.tpr.org/economy-and-labor/2026-09-04/midtown-tirz-commits-166m-to-buy-land-for-spurs-arena-and-projects-at-zoo-brackenridge-park-and-botanical-garden) (independent); [City scraps plans for parking garage as part of Project Marvel improvements in 2027 bond](https://www.tpr.org/economy-and-labor/2026-10-05/city-scraps-plans-for-parking-garage-as-part-of-project-marvel-improvements-in-2027-bond) (independent); [Some on City Council weigh another property tax hike, others say residents have had enough](https://www.sacurrent.com/news/some-on-city-council-weigh-another-property-tax-hike-others-say-residents-have-had-enough/) (independent); [Amid strife, City Council members move to limit mayor's power to make bond appointments](https://www.yahoo.com/news/politics/articles/amid-strife-city-council-members-181510641.html) (independent); [City staff proposes $442 million bond to avoid property tax hike, but some council members eye $1 billion](https://www.yahoo.com/news/politics/articles/city-staff-proposes-442-million-172613670.html) (independent); [Spurs building parking garages at arena site, say state will help fund road improvements](https://news4sanantonio.com/news/investigations/spurs-building-parking-garages-at-arena-site-say-state-will-help-fund-road-improvements) (independent)
+- Sources: [Props A and B approved in Bexar County; Coliseum complex, downtown Spurs arena move forward](https://www.ksat.com/news/local/2025/11/04/results-props-a-and-b-for-coliseum-complex-downtown-spurs-arena-in-the-nov-4-2025-election/) (independent); [San Antonio City Council bats down second arena funding vote](https://www.ksat.com/news/local/2026/08/17/san-antonio-city-council-bats-down-2nd-arena-funding-vote/) (independent); [Council approves $60M in TIRZ debt to buy land for Spurs arena](https://www.ksat.com/news/local/2026/09/11/council-approves-dollar60m-in-tirz-debt-to-buy-land-for-spurs-arena/) (independent); [Midtown TIRZ commits $166M to buy land for Spurs arena and projects at Zoo, Brackenridge Park and Botanical Garden](https://www.tpr.org/economy-and-labor/2026-09-04/midtown-tirz-commits-166m-to-buy-land-for-spurs-arena-and-projects-at-zoo-brackenridge-park-and-botanical-garden) (independent); [City scraps plans for parking garage as part of Project Marvel improvements in 2027 bond](https://www.tpr.org/economy-and-labor/2026-10-05/city-scraps-plans-for-parking-garage-as-part-of-project-marvel-improvements-in-2027-bond) (independent); [Some on City Council weigh another property tax hike, others say residents have had enough](https://www.sacurrent.com/news/some-on-city-council-weigh-another-property-tax-hike-others-say-residents-have-had-enough/) (independent); [Amid strife, City Council members move to limit mayor's power to make bond appointments](https://www.yahoo.com/news/politics/articles/amid-strife-city-council-members-181510641.html) (independent); [City staff proposes $442 million bond to avoid property tax hike, but some council members eye $1 billion](https://www.yahoo.com/news/politics/articles/city-staff-proposes-442-million-172613670.html) (independent); [Spurs building parking garages at arena site, say state will help fund road improvements](https://news4sanantonio.com/news/investigations/spurs-building-parking-garages-at-arena-site-say-state-will-help-fund-road-improvements) (independent); [City council came together to shape 2027 bond valued at $442M, plus $208M for flood control (San Antonio Report via TPR)](https://www.tpr.org/government-politics/2026-10-30/city-council-came-together-to-shape-2027-bond-valued-at-442m-plus-208m-for-flood-control) (independent); [UT approves selling land to San Antonio for Spurs arena (San Antonio Express-News via Yahoo)](https://sports.yahoo.com/articles/ut-approves-selling-land-spurs-173159369.html) (independent)
 - Method: `Entered by hand; confirmed against data/ledger/ledger_items.csv (item_id=SAS-project, column note: "or 25% of the cost, whichever is lower")`
 
 ### `sas_pending`: San Antonio city money for a new Spurs arena, pending
@@ -406,8 +406,89 @@ in the copy (years, names) with the sources of the paragraph it appears in.
 - Shown as: $549 million ($549M)
 - Value: 549 usd_m, face value
 - Label: (c)
-- Sources: [Props A and B approved in Bexar County; Coliseum complex, downtown Spurs arena move forward](https://www.ksat.com/news/local/2025/11/04/results-props-a-and-b-for-coliseum-complex-downtown-spurs-arena-in-the-nov-4-2025-election/) (independent); [San Antonio City Council bats down second arena funding vote](https://www.ksat.com/news/local/2026/08/17/san-antonio-city-council-bats-down-2nd-arena-funding-vote/) (independent); [Council approves $60M in TIRZ debt to buy land for Spurs arena](https://www.ksat.com/news/local/2026/09/11/council-approves-dollar60m-in-tirz-debt-to-buy-land-for-spurs-arena/) (independent); [Midtown TIRZ commits $166M to buy land for Spurs arena and projects at Zoo, Brackenridge Park and Botanical Garden](https://www.tpr.org/economy-and-labor/2026-09-04/midtown-tirz-commits-166m-to-buy-land-for-spurs-arena-and-projects-at-zoo-brackenridge-park-and-botanical-garden) (independent); [City scraps plans for parking garage as part of Project Marvel improvements in 2027 bond](https://www.tpr.org/economy-and-labor/2026-10-05/city-scraps-plans-for-parking-garage-as-part-of-project-marvel-improvements-in-2027-bond) (independent); [Some on City Council weigh another property tax hike, others say residents have had enough](https://www.sacurrent.com/news/some-on-city-council-weigh-another-property-tax-hike-others-say-residents-have-had-enough/) (independent); [Amid strife, City Council members move to limit mayor's power to make bond appointments](https://www.yahoo.com/news/politics/articles/amid-strife-city-council-members-181510641.html) (independent); [City staff proposes $442 million bond to avoid property tax hike, but some council members eye $1 billion](https://www.yahoo.com/news/politics/articles/city-staff-proposes-442-million-172613670.html) (independent); [Spurs building parking garages at arena site, say state will help fund road improvements](https://news4sanantonio.com/news/investigations/spurs-building-parking-garages-at-arena-site-say-state-will-help-fund-road-improvements) (independent)
+- Sources: [Props A and B approved in Bexar County; Coliseum complex, downtown Spurs arena move forward](https://www.ksat.com/news/local/2025/11/04/results-props-a-and-b-for-coliseum-complex-downtown-spurs-arena-in-the-nov-4-2025-election/) (independent); [San Antonio City Council bats down second arena funding vote](https://www.ksat.com/news/local/2026/08/17/san-antonio-city-council-bats-down-2nd-arena-funding-vote/) (independent); [Council approves $60M in TIRZ debt to buy land for Spurs arena](https://www.ksat.com/news/local/2026/09/11/council-approves-dollar60m-in-tirz-debt-to-buy-land-for-spurs-arena/) (independent); [Midtown TIRZ commits $166M to buy land for Spurs arena and projects at Zoo, Brackenridge Park and Botanical Garden](https://www.tpr.org/economy-and-labor/2026-09-04/midtown-tirz-commits-166m-to-buy-land-for-spurs-arena-and-projects-at-zoo-brackenridge-park-and-botanical-garden) (independent); [City scraps plans for parking garage as part of Project Marvel improvements in 2027 bond](https://www.tpr.org/economy-and-labor/2026-10-05/city-scraps-plans-for-parking-garage-as-part-of-project-marvel-improvements-in-2027-bond) (independent); [Some on City Council weigh another property tax hike, others say residents have had enough](https://www.sacurrent.com/news/some-on-city-council-weigh-another-property-tax-hike-others-say-residents-have-had-enough/) (independent); [Amid strife, City Council members move to limit mayor's power to make bond appointments](https://www.yahoo.com/news/politics/articles/amid-strife-city-council-members-181510641.html) (independent); [City staff proposes $442 million bond to avoid property tax hike, but some council members eye $1 billion](https://www.yahoo.com/news/politics/articles/city-staff-proposes-442-million-172613670.html) (independent); [Spurs building parking garages at arena site, say state will help fund road improvements](https://news4sanantonio.com/news/investigations/spurs-building-parking-garages-at-arena-site-say-state-will-help-fund-road-improvements) (independent); [City council came together to shape 2027 bond valued at $442M, plus $208M for flood control (San Antonio Report via TPR)](https://www.tpr.org/government-politics/2026-10-30/city-council-came-together-to-shape-2027-bond-valued-at-442m-plus-208m-for-flood-control) (independent); [UT approves selling land to San Antonio for Spurs arena (San Antonio Express-News via Yahoo)](https://sports.yahoo.com/articles/ut-approves-selling-land-spurs-173159369.html) (independent)
 - Method: `select public_2026_m from items where item_id = 'SAS-project-pending'`
+
+### `dal_pending`: Dallas city money for a new Mavericks arena, pending under a non-binding term sheet
+
+- Shown as: $885 million ($885M)
+- Value: 885 usd_m, face value
+- Label: (b)
+- Sources: [Non-binding term sheet: proposed multi-purpose arena and destination sports and entertainment district in Dallas, Texas](https://dallascityhall.com/city-of-dallas-and-dallas-mavs/DCH%20Documents/Entertainment_District_Termsheet.pdf) (government); [Entertainment District and Dallas Mavericks Arena: Frequently Asked Questions](https://dallascityhall.com/city-of-dallas-and-dallas-mavs/DCH%20Documents/Entertainment_District_FAQs.pdf) (government); [City Council special called meeting agenda, Dec. 1, 2026 (item 26-3648A: Chapter 380 economic development agreement with Dallas Basketball Limited)](https://cityofdallas.legistar1.com/cityofdallas/meetings/2026/12/4999_A_City_Council_26-12-01_COUNCIL_AGENDA.pdf) (government); [City Council special called meeting, Dec. 1, 2026: video transcript (voice-to-text, not the official minutes)](https://dallastx.new.swagit.com/videos/411234/transcript) (government); [Dallas Mavericks to move downtown, putting transit at the center of redevelopment (statement of DART board chair Randall Bryant)](https://www.dart.org/about/news-and-events/newsreleases/newsrelease-detail/dallas-mavericks-to-move-downtown--putting-transit-at-the-center-of-redevelopment) (government); [Dallas Mavericks have deal for arena site that would move club out of downtown for 1st time](https://wtop.com/news/2026/06/dallas-mavericks-have-deal-for-arena-site-that-would-move-club-out-of-downtown-for-1st-time/) (independent); [Dallas Mavericks begin zoning process for new Far North Dallas arena site](https://www.fox4news.com/sports/dallas-mavericks-begin-zoning-process-new-far-north-dallas-arena-site) (independent)
+- Note: Authorized by the council on Dec. 1, 2026; the agreements and the financing plan are due by July 1, 2027.
+- Method: `select public_2026_m from items where item_id = 'DAL-project-pending'`
+
+### `dal_infra`: Part of Dallas's money for infrastructure and parking, the rest going to the arena
+
+- Shown as: $300 million ($300M)
+- Value: 300 usd_m, approximate, nominal
+- Label: (b)
+- Sources: [Non-binding term sheet: proposed multi-purpose arena and destination sports and entertainment district in Dallas, Texas](https://dallascityhall.com/city-of-dallas-and-dallas-mavs/DCH%20Documents/Entertainment_District_Termsheet.pdf) (government); [Entertainment District and Dallas Mavericks Arena: Frequently Asked Questions](https://dallascityhall.com/city-of-dallas-and-dallas-mavs/DCH%20Documents/Entertainment_District_FAQs.pdf) (government)
+- Method: `Entered by hand; confirmed against data/ledger/ledger_items.csv (item_id=DAL-project-pending, column note: "Approximately $300 million of the Up-Front Funds will be used for Infrastructure")`
+
+### `dal_arena_cost`: Estimated cost of the Mavericks' new arena alone
+
+- Shown as: $2 billion ($2B)
+- Value: 2,048 usd_m, nominal estimate, "Preliminary Figures - Subject to Revision"
+- Label: (b)
+- Sources: [Non-binding term sheet: proposed multi-purpose arena and destination sports and entertainment district in Dallas, Texas](https://dallascityhall.com/city-of-dallas-and-dallas-mavs/DCH%20Documents/Entertainment_District_Termsheet.pdf) (government)
+- Method: `select construction_cost_nominal_m from ledger where row_type = 'project' and team = 'DAL'`
+
+### `dal_project_cost`: Estimated cost of the whole Dallas project (arena, parking, site work, plaza, shops, team headquarters and practice facility, hotel)
+
+- Shown as: $3.2 billion ($3.2B)
+- Value: 3,235 usd_m, nominal estimate
+- Label: (b)
+- Sources: [Non-binding term sheet: proposed multi-purpose arena and destination sports and entertainment district in Dallas, Texas](https://dallascityhall.com/city-of-dallas-and-dallas-mavs/DCH%20Documents/Entertainment_District_Termsheet.pdf) (government)
+- Method: `Entered by hand; confirmed against data/ledger/arena_ledger.csv (row_type=project, team=DAL, column construction_cost_other_reports: "Whole project $3.235B")`
+
+### `dal_city_share`: The city's share of the whole Dallas project, as the city states it
+
+- Shown as: 27 percent (27%)
+- Value: 27 pct, the city's rounding of $885 million over $3.235 billion
+- Label: (b)
+- Sources: [Entertainment District and Dallas Mavericks Arena: Frequently Asked Questions](https://dallascityhall.com/city-of-dallas-and-dallas-mavs/DCH%20Documents/Entertainment_District_FAQs.pdf) (government)
+- Method: `Entered by hand; confirmed against data/ledger/ledger_items.csv (item_id=DAL-project-pending, column note: "approximately 27%")`
+
+### `dal_phase1_share`: The city's money as a share of the first phase of the Dallas project (arena, parking, site work and City Hall plaza, $2.406 billion)
+
+- Shown as: 37 percent (37%)
+- Value: 36.8 pct, $885 million over $2.406 billion; all of the city's money goes to the first phase
+- Label: (a)
+- Sources: [Non-binding term sheet: proposed multi-purpose arena and destination sports and entertainment district in Dallas, Texas](https://dallascityhall.com/city-of-dallas-and-dallas-mavs/DCH%20Documents/Entertainment_District_Termsheet.pdf) (government)
+- Method: `Entered by hand; confirmed against data/ledger/ledger_items.csv (item_id=DAL-project-pending, column note: "it is 36.8% (a)")`
+
+### `dal_rent`: Yearly rent the Mavericks would pay for the new arena
+
+- Shown as: $100 ($100)
+- Value: 100 usd
+- Label: (b)
+- Sources: [Non-binding term sheet: proposed multi-purpose arena and destination sports and entertainment district in Dallas, Texas](https://dallascityhall.com/city-of-dallas-and-dallas-mavs/DCH%20Documents/Entertainment_District_Termsheet.pdf) (government)
+- Method: `Entered by hand; confirmed against data/ledger/arena_ledger.csv (row_type=project, team=DAL, column lease_terms: "Arena Lease at $100 a year")`
+
+### `dal_lease_seasons`: NBA seasons in the new Dallas arena lease's first term
+
+- Shown as: 30 (30)
+- Value: 30 count
+- Label: (b)
+- Sources: [Non-binding term sheet: proposed multi-purpose arena and destination sports and entertainment district in Dallas, Texas](https://dallascityhall.com/city-of-dallas-and-dallas-mavs/DCH%20Documents/Entertainment_District_Termsheet.pdf) (government)
+- Method: `Entered by hand; confirmed against data/ledger/arena_ledger.csv (row_type=project, team=DAL, column lease_terms: "the 30th complete NBA season")`
+
+### `dal_deed_price`: Price at which the Mavericks may deed the new arena to the city, which exempts it from property tax
+
+- Shown as: $100 ($100)
+- Value: 100 usd
+- Label: (b)
+- Sources: [Non-binding term sheet: proposed multi-purpose arena and destination sports and entertainment district in Dallas, Texas](https://dallascityhall.com/city-of-dallas-and-dallas-mavs/DCH%20Documents/Entertainment_District_Termsheet.pdf) (government)
+- Method: `Entered by hand; confirmed against data/ledger/ledger_items.csv (item_id=DAL-project-pending, column note: "the arena deeded to the city for $100")`
+
+### `dal_hq_practice`: Estimated cost of the Mavericks' planned headquarters and practice facility on city land in Dallas
+
+- Shown as: $309 million ($309M)
+- Value: 309 usd_m, nominal estimate
+- Label: (b)
+- Sources: [Non-binding term sheet: proposed multi-purpose arena and destination sports and entertainment district in Dallas, Texas](https://dallascityhall.com/city-of-dallas-and-dallas-mavs/DCH%20Documents/Entertainment_District_Termsheet.pdf) (government)
+- Method: `Entered by hand; confirmed against data/ledger/arena_ledger.csv (row_type=project, team=DAL, column construction_cost_other_reports: "a $309M team headquarters and practice facility on city land")`
 
 ### `uta_district`: Salt Lake City sales-tax money for the district around the Delta Center
 
@@ -590,8 +671,8 @@ in the copy (years, names) with the sources of the paragraph it appears in.
 
 ### `residents_share`: Share of public capital from taxes residents mostly pay
 
-- Shown as: 43.0 percent (43.0%)
-- Value: 43.0464 pct, share of 2026 dollars
+- Shown as: 42.9 percent (42.9%)
+- Value: 42.8964 pct, share of 2026 dollars
 - Label: (a)
 - Sources: [Arena funding ledger (arena_ledger.csv, ledger_items.csv, totals.txt), compiled for this site from the documents on the Sources page](https://github.com/realvivek/NBA-Arena-Funding/tree/main/data/ledger) (independent)
 - Note: General funds and general-obligation bonds, dedicated sales taxes, tax increment and other tax capture, lease-revenue bonds, and alcohol and tobacco taxes.
@@ -599,8 +680,8 @@ in the copy (years, names) with the sources of the paragraph it appears in.
 
 ### `visitors_share`: Share of public capital from hotel and car-rental taxes, which fall mostly on visitors
 
-- Shown as: 33.1 percent (33.1%)
-- Value: 33.1408 pct, share of 2026 dollars
+- Shown as: 33.4 percent (33.4%)
+- Value: 33.3739 pct, share of 2026 dollars
 - Label: (a)
 - Sources: [Arena funding ledger (arena_ledger.csv, ledger_items.csv, totals.txt), compiled for this site from the documents on the Sources page](https://github.com/realvivek/NBA-Arena-Funding/tree/main/data/ledger) (independent)
 - Note: Taxes on hotel rooms and car rentals. Restaurant-meal and ticket taxes, alone or pooled with hotel taxes, are counted apart (shared_share), because residents pay much of them. Part of a hotel tax may also fall on local hotel owners and workers; no incidence study for these arenas was found.
@@ -608,8 +689,8 @@ in the copy (years, names) with the sources of the paragraph it appears in.
 
 ### `shared_share`: Share of public capital from restaurant-meal and ticket taxes, alone or pooled with hotel taxes, which visitors and residents share
 
-- Shown as: 8.3 percent (8.3%)
-- Value: 8.26488 pct, share of 2026 dollars
+- Shown as: 8.2 percent (8.2%)
+- Value: 8.23607 pct, share of 2026 dollars
 - Label: (a)
 - Sources: [Arena funding ledger (arena_ledger.csv, ledger_items.csv, totals.txt), compiled for this site from the documents on the Sources page](https://github.com/realvivek/NBA-Arena-Funding/tree/main/data/ledger) (independent)
 - Note: Indianapolis's Capital Improvement Board taxes (hotel, food and beverage, and admissions taxes pooled), the Wisconsin Center District's room, food-and-beverage and car-rental taxes for Milwaukee's arena, and Washington's tax on arena tickets and merchandise. The records do not split these pooled streams by tax.
@@ -617,8 +698,8 @@ in the copy (years, names) with the sources of the paragraph it appears in.
 
 ### `visitors_shared_share`: Share of public capital from hotel, car-rental, restaurant-meal and ticket taxes together
 
-- Shown as: 41.4 percent (41.4%)
-- Value: 41.4057 pct, share of 2026 dollars
+- Shown as: 41.6 percent (41.6%)
+- Value: 41.61 pct, share of 2026 dollars
 - Label: (a)
 - Sources: [Arena funding ledger (arena_ledger.csv, ledger_items.csv, totals.txt), compiled for this site from the documents on the Sources page](https://github.com/realvivek/NBA-Arena-Funding/tree/main/data/ledger) (independent)
 - Note: The upper bound for the money visitors paid; the lower bound is visitors_share.
@@ -627,15 +708,15 @@ in the copy (years, names) with the sources of the paragraph it appears in.
 ### `other_share`: Share of public capital given as land, or with no documented funding stream
 
 - Shown as: 15.5 percent (15.5%)
-- Value: 15.5479 pct, share of 2026 dollars
+- Value: 15.4937 pct, share of 2026 dollars
 - Label: (a)
 - Sources: [Arena funding ledger (arena_ledger.csv, ledger_items.csv, totals.txt), compiled for this site from the documents on the Sources page](https://github.com/realvivek/NBA-Arena-Funding/tree/main/data/ledger) (independent)
 - Method: `select 100 * sum(b.public_2026_m) / (select sum(public_2026_m) from capital) from buckets b join capital c using (item_id) join bucket_groups g using (bucket) where g.payer = 'other'`
 
 ### `visitors_public`: Public capital from hotel and car-rental taxes
 
-- Shown as: $2.93 billion ($2.93B)
-- Value: 2,927.97 usd_m, 2026 dollars
+- Shown as: $2.96 billion ($2.96B)
+- Value: 2,958.87 usd_m, 2026 dollars
 - Label: (a)
 - Sources: [Arena funding ledger (arena_ledger.csv, ledger_items.csv, totals.txt), compiled for this site from the documents on the Sources page](https://github.com/realvivek/NBA-Arena-Funding/tree/main/data/ledger) (independent); [Consumer Price Index for All Urban Consumers, All Items in U.S. City Average, not seasonally adjusted (CPIAUCNS)](https://fred.stlouisfed.org/series/CPIAUCNS) (government)
 - Method: `select sum(b.public_2026_m) from buckets b join capital c using (item_id) join bucket_groups g using (bucket) where g.payer = 'visitors'`
@@ -668,8 +749,8 @@ in the copy (years, names) with the sources of the paragraph it appears in.
 
 ### `residents_share_since_2014`: Share of public capital dated 2014 or later that came from taxes residents mostly pay
 
-- Shown as: 61.4 percent (61.4%)
-- Value: 61.4192 pct, share of 2026 dollars
+- Shown as: 61.0 percent (61.0%)
+- Value: 60.9593 pct, share of 2026 dollars
 - Label: (a)
 - Sources: [Arena funding ledger (arena_ledger.csv, ledger_items.csv, totals.txt), compiled for this site from the documents on the Sources page](https://github.com/realvivek/NBA-Arena-Funding/tree/main/data/ledger) (independent)
 - Note: Led by Salt Lake City's arena sales tax and Washington's general fund. Work still under way is dated 2026. The check confirms that taxes residents mostly pay supplied more than half.
@@ -677,8 +758,8 @@ in the copy (years, names) with the sources of the paragraph it appears in.
 
 ### `visitors_share_since_2014`: Share of public capital dated 2014 or later that came from hotel and car-rental taxes
 
-- Shown as: 22.7 percent (22.7%)
-- Value: 22.678 pct, share of 2026 dollars
+- Shown as: 23.3 percent (23.3%)
+- Value: 23.257 pct, share of 2026 dollars
 - Label: (a)
 - Sources: [Arena funding ledger (arena_ledger.csv, ledger_items.csv, totals.txt), compiled for this site from the documents on the Sources page](https://github.com/realvivek/NBA-Arena-Funding/tree/main/data/ledger) (independent)
 - Method: `select 100 * sum(b.public_2026_m) filter (where g.payer = 'visitors') / sum(b.public_2026_m) from buckets b join capital c using (item_id) join bucket_groups g using (bucket) where c.year >= 2014`
@@ -693,16 +774,16 @@ in the copy (years, names) with the sources of the paragraph it appears in.
 
 ### `shared_share_since_2014`: Share of public capital dated 2014 or later that came from restaurant-meal and ticket taxes, alone or pooled with hotel taxes
 
-- Shown as: 12.0 percent (12.0%)
-- Value: 12.0339 pct, share of 2026 dollars
+- Shown as: 11.9 percent (11.9%)
+- Value: 11.9438 pct, share of 2026 dollars
 - Label: (a)
 - Sources: [Arena funding ledger (arena_ledger.csv, ledger_items.csv, totals.txt), compiled for this site from the documents on the Sources page](https://github.com/realvivek/NBA-Arena-Funding/tree/main/data/ledger) (independent)
 - Method: `select 100 * coalesce(sum(b.public_2026_m) filter (where g.payer = 'shared'), 0) / sum(b.public_2026_m) from buckets b join capital c using (item_id) join bucket_groups g using (bucket) where c.year >= 2014`
 
 ### `residents_share_since_2014_ex`: Share from taxes residents mostly pay since 2014, leaving out the Salt Lake City and Washington deals
 
-- Shown as: 47.8 percent (47.8%)
-- Value: 47.8172 pct, share of 2026 dollars
+- Shown as: 47.3 percent (47.3%)
+- Value: 47.3341 pct, share of 2026 dollars
 - Label: (a)
 - Sources: [Arena funding ledger (arena_ledger.csv, ledger_items.csv, totals.txt), compiled for this site from the documents on the Sources page](https://github.com/realvivek/NBA-Arena-Funding/tree/main/data/ledger) (independent)
 - Note: A test of how much the shift depends on the two largest deals since 2014. The check confirms the share is still higher than before 2014.
@@ -718,8 +799,8 @@ in the copy (years, names) with the sources of the paragraph it appears in.
 
 ### `capital_since_2014`: Public capital in the 30 arenas dated 2014 or later
 
-- Shown as: $4.10 billion ($4.10B)
-- Value: 4,096.16 usd_m, 2026 dollars
+- Shown as: $4.13 billion ($4.13B)
+- Value: 4,127.07 usd_m, 2026 dollars
 - Label: (a)
 - Sources: [Arena funding ledger (arena_ledger.csv, ledger_items.csv, totals.txt), compiled for this site from the documents on the Sources page](https://github.com/realvivek/NBA-Arena-Funding/tree/main/data/ledger) (independent); [Consumer Price Index for All Urban Consumers, All Items in U.S. City Average, not seasonally adjusted (CPIAUCNS)](https://fred.stlouisfed.org/series/CPIAUCNS) (government)
 - Method: `select sum(public_2026_m) from capital where year >= 2014`
@@ -736,7 +817,7 @@ in the copy (years, names) with the sources of the paragraph it appears in.
 ### `unvoted_since_2014_share`: Share of public capital dated 2014 or later approved with no public vote
 
 - Shown as: 96 percent (96%)
-- Value: 96.3789 pct, share of 2026 dollars
+- Value: 96.406 pct, share of 2026 dollars
 - Label: (c/a)
 - Sources: [Arena funding ledger (arena_ledger.csv, ledger_items.csv, totals.txt), compiled for this site from the documents on the Sources page](https://github.com/realvivek/NBA-Arena-Funding/tree/main/data/ledger) (independent); [Relocation threat ledger and comparison (threat_ledger.csv, comparison.txt), compiled for this site](https://github.com/realvivek/NBA-Arena-Funding/tree/main/data/threats) (independent); [MAPS History](https://www.okc.gov/Infrastructure-Development/Current-Infrastructure-Projects/MAPS-History) (government); [Media Report, Unofficial Results: May 10, 2008 Special Election (venue tax propositions)](https://www.bexar.org/DocumentCenter/View/8963/May-10-2008-Media-Report-Report) (government)
 - Method: `select 100 - 100 * sum(public_2026_m) filter (where item_id in ('OKC-renovation-2', 'SAS-renovation-1')) / sum(public_2026_m) from capital where year >= 2014`
@@ -1037,8 +1118,8 @@ in the copy (years, names) with the sources of the paragraph it appears in.
 
 ### `threats_counted`: Explicit or implied relocation threats by owners or the league
 
-- Shown as: 21 (21)
-- Value: 21 count
+- Shown as: 22 (22)
+- Value: 22 count
 - Label: (a)
 - Sources: [Relocation threat ledger and comparison (threat_ledger.csv, comparison.txt), compiled for this site](https://github.com/realvivek/NBA-Arena-Funding/tree/main/data/threats) (independent)
 - Method: `select v from comparison where k = 'episodes_explicit_or_implied'`
@@ -1176,7 +1257,7 @@ in the copy (years, names) with the sources of the paragraph it appears in.
 - Shown as: 11 (11)
 - Value: 11 count
 - Label: (a)
-- Sources: [Arena funding ledger (arena_ledger.csv, ledger_items.csv, totals.txt), compiled for this site from the documents on the Sources page](https://github.com/realvivek/NBA-Arena-Funding/tree/main/data/ledger) (independent); [Deal to keep Grizzlies in Memphis won’t be done this summer, mayor says](https://dailymemphian.com/article/53292) (independent); [Memphis & Shelby County Sports Authority, Inc. Board Meeting Agenda, October 8, 2026](https://memphistn.gov/wp-content/uploads/2026/10/0_Sports-Auth-Board-Agenda-10-8-2026-mtg.pdf) (government); [Daily Memphian: J&J discuss lease "soon" for FedExForum](https://www.audacy.com/929espn/sports/memphis-grizzlies/fedexforum) (independent); [Louisiana Stadium and Exposition District: Financial Statement Audit for the Year Ended June 30, 2023](https://lla.la.gov/publicreports.nsf/0/ae49cb44840fe57986258b0900722bdf/$file/0000454ba.pdf) (government); [FY26 Executive Budget: 01-124 Louisiana Stadium and Exposition District (Senate Finance Committee presentation)](https://www.senate.la.gov/FiscalServices/Presentations/2025/01%20-%20124%20LSED%20FY%2026%20FINAL.pdf) (government); [City of Portland, Oregon Annual Comprehensive Financial Report for the Fiscal Year Ended June 30, 2024](https://www.portland.gov/accounting/documents/2024-annual-comprehensive-financial-report/download) (government); [Portland Trailblazers, Moda Center: State Funding and Governance Comparable Summary](https://www.oregon.gov/das/Docs/moda-center-arena-comparable-structure-overview.pdf) (government); [Resolution 37750: Authorize a non-binding term sheet with Rip City Management LLC and Trail Blazers Holdings, LLC for Moda Center arena renovation](https://www.portland.gov/council/documents/resolution/adopted/37750) (government); [In Moda Center talks, Tom Dundon and city officials are 10 years, $1 billion and one jet ride apart](https://sports.yahoo.com/articles/moda-center-talks-tom-dundon-215452701.html) (independent); [City says Moda Center deal with Blazers appears unlikely by end of year deadline](https://sports.yahoo.com/articles/city-says-moda-center-deal-005331872.html) (independent); [Dallas Mavericks have deal for arena site that would move club out of downtown for 1st time](https://wtop.com/news/2026/06/dallas-mavericks-have-deal-for-arena-site-that-would-move-club-out-of-downtown-for-1st-time/) (independent); [Comcast’s $400M Wells Fargo Center Upgrades Near Completion](https://frontofficesports.com/article/comcasts-400-million-wells-fargo-center-upgrades-near-completion/) (independent); [76ers and Comcast unveil design for South Philly arena that will open in 2030](https://whyy.org/articles/south-philadelphia-new-arena-design-76ers-comcast/) (independent); [San Antonio Spurs consider a downtown move](https://www.ksat.com/news/local/2023/07/17/spurs-consider-a-downtown-move/) (independent); [Here's what's in the downtown arena term sheet the city just inked with the San Antonio Spurs](https://www.tpr.org/government-politics/2025-08-21/heres-whats-in-the-downtown-arena-term-sheet-the-city-just-inked-with-the-san-antonio-spurs) (independent); [Arena Lease, Sublease, License and Management Agreement between the Harris County-Houston Sports Authority and Rocket Ball, Ltd.](https://houstonsports.org/wp-content/uploads/Toyota_Center_-_Arena_Lease.pdf) (government); [Second Amendment to the Toyota Center Arena Lease, Sublease, License and Management Agreement](https://houstonsports.org/wp-content/uploads/2Clutch-City-HCHSA-Arena-Lease-Sublease-License-Mgmt-Agmt-2nd-Amend-20141201.pdf) (government); [HCHSA Special Meeting of the Board of Directors, April 8, 2026 (agenda)](https://houstonsports.org/wp-content/uploads/HCHSA-Special-BOD-Agenda-4.8.26.pdf) (government); [Toyota Center Gets Approval for $180 Million Renovation](https://www.stadiumjourney.com/stadiums/toyota-center-gets-approval-for-180-million-renovation) (independent); [Gateway Economic Development Corporation of Greater Cleveland, Regular Audit for the Year Ended December 31, 2022](https://ohioauditor.gov/auditsearch/Reports/2023/Gateway_Economic_Development_Corporation_of_Greater_Cleveland_22-Cuyahoga_FINAL.pdf) (government); [Gateway Board of Trustees Meeting Agenda (board packet), December 17, 2025](https://www.gwcomplex.org/mymedia/2026/01/Board_Packet_12-17-25.pdf) (government); [State bill would require vote on county tax hikes, complicating plan to fund Cavs, Guardians](https://www.ideastream.org/government-politics/2026-10-19/state-bill-would-require-vote-on-county-tax-hikes-complicating-plan-to-fund-cavs-guardians) (independent); [New T'Wolves Owner Would Face Penalty For Leaving Target Center](https://www.sportsbusinessdaily.com/Daily/Issues/2020/07/30/Facilities/TWolves.aspx) (independent); [What Happens To Minneapolis' Target Center If Wolves Move](https://hoodline.com/2026/07/if-wolves-skip-town-does-target-center-become-downtown-s-biggest-question-mark/) (independent); [Interlocal and Funding Agreement between Orange County, Florida and City of Orlando, Florida for Kia Center](https://occompt.legistar1.com/occompt/attachments/690dcf2e-1e33-4045-8ef4-598605dc8be4.pdf) (government); [Lease Summary: Orlando Magic, Amway Center](https://law.marquette.edu/assets/sports-law/pdf/Orlando%20Magic%20Lease%20Summary%208-14.pdf) (independent); [Orlando’s Kia Center and Camping World Stadium improvements approved](https://www.cfpublic.org/politics/2024-11-20/orlando-kia-center-camping-world-stadium-improvements-approved) (independent); [Celtics extend their lease at TD Garden through the 2035-36 season](https://www.bostonglobe.com/2021/01/21/sports/celtics-extend-their-lease-td-garden-through-2035-36-season) (independent)
+- Sources: [Arena funding ledger (arena_ledger.csv, ledger_items.csv, totals.txt), compiled for this site from the documents on the Sources page](https://github.com/realvivek/NBA-Arena-Funding/tree/main/data/ledger) (independent); [Deal to keep Grizzlies in Memphis won’t be done this summer, mayor says](https://dailymemphian.com/article/53292) (independent); [Memphis & Shelby County Sports Authority, Inc. Board Meeting Agenda, October 8, 2026](https://memphistn.gov/wp-content/uploads/2026/10/0_Sports-Auth-Board-Agenda-10-8-2026-mtg.pdf) (government); [Daily Memphian: J&J discuss lease "soon" for FedExForum](https://www.audacy.com/929espn/sports/memphis-grizzlies/fedexforum) (independent); [Memphis basketball has new lease with Grizzlies, FedExForum (The Commercial Appeal via Yahoo)](https://sports.yahoo.com/articles/memphis-basketball-lease-grizzlies-fedexforum-231256840.html) (independent); [Louisiana Stadium and Exposition District: Financial Statement Audit for the Year Ended June 30, 2023](https://lla.la.gov/publicreports.nsf/0/ae49cb44840fe57986258b0900722bdf/$file/0000454ba.pdf) (government); [FY26 Executive Budget: 01-124 Louisiana Stadium and Exposition District (Senate Finance Committee presentation)](https://www.senate.la.gov/FiscalServices/Presentations/2025/01%20-%20124%20LSED%20FY%2026%20FINAL.pdf) (government); [City of Portland, Oregon Annual Comprehensive Financial Report for the Fiscal Year Ended June 30, 2024](https://www.portland.gov/accounting/documents/2024-annual-comprehensive-financial-report/download) (government); [Portland Trailblazers, Moda Center: State Funding and Governance Comparable Summary](https://www.oregon.gov/das/Docs/moda-center-arena-comparable-structure-overview.pdf) (government); [Resolution 37750: Authorize a non-binding term sheet with Rip City Management LLC and Trail Blazers Holdings, LLC for Moda Center arena renovation](https://www.portland.gov/council/documents/resolution/adopted/37750) (government); [In Moda Center talks, Tom Dundon and city officials are 10 years, $1 billion and one jet ride apart](https://sports.yahoo.com/articles/moda-center-talks-tom-dundon-215452701.html) (independent); [City says Moda Center deal with Blazers appears unlikely by end of year deadline](https://sports.yahoo.com/articles/city-says-moda-center-deal-005331872.html) (independent); [Oregon, Portland and Multnomah County establish Moda Center Authority](https://katu.com/news/local/oregon-portland-and-multnomah-county-establish-moda-center-authority-tom-dundon-trail-blazers-nba-sports-local-business-community-fans-rip-city) (independent); [Portland councilors will hear update on Moda Center negotiations](https://www.opb.org/article/2026/11/30/portland-moda-center-negotiations-update/) (independent); [Dallas Mavericks have deal for arena site that would move club out of downtown for 1st time](https://wtop.com/news/2026/06/dallas-mavericks-have-deal-for-arena-site-that-would-move-club-out-of-downtown-for-1st-time/) (independent); [Non-binding term sheet: proposed multi-purpose arena and destination sports and entertainment district in Dallas, Texas](https://dallascityhall.com/city-of-dallas-and-dallas-mavs/DCH%20Documents/Entertainment_District_Termsheet.pdf) (government); [Entertainment District and Dallas Mavericks Arena: Frequently Asked Questions](https://dallascityhall.com/city-of-dallas-and-dallas-mavs/DCH%20Documents/Entertainment_District_FAQs.pdf) (government); [Comcast’s $400M Wells Fargo Center Upgrades Near Completion](https://frontofficesports.com/article/comcasts-400-million-wells-fargo-center-upgrades-near-completion/) (independent); [76ers and Comcast unveil design for South Philly arena that will open in 2030](https://whyy.org/articles/south-philadelphia-new-arena-design-76ers-comcast/) (independent); [San Antonio Spurs consider a downtown move](https://www.ksat.com/news/local/2023/07/17/spurs-consider-a-downtown-move/) (independent); [Here's what's in the downtown arena term sheet the city just inked with the San Antonio Spurs](https://www.tpr.org/government-politics/2025-08-21/heres-whats-in-the-downtown-arena-term-sheet-the-city-just-inked-with-the-san-antonio-spurs) (independent); [Arena Lease, Sublease, License and Management Agreement between the Harris County-Houston Sports Authority and Rocket Ball, Ltd.](https://houstonsports.org/wp-content/uploads/Toyota_Center_-_Arena_Lease.pdf) (government); [Second Amendment to the Toyota Center Arena Lease, Sublease, License and Management Agreement](https://houstonsports.org/wp-content/uploads/2Clutch-City-HCHSA-Arena-Lease-Sublease-License-Mgmt-Agmt-2nd-Amend-20141201.pdf) (government); [HCHSA Special Meeting of the Board of Directors, April 8, 2026 (agenda)](https://houstonsports.org/wp-content/uploads/HCHSA-Special-BOD-Agenda-4.8.26.pdf) (government); [Toyota Center Gets Approval for $180 Million Renovation](https://www.stadiumjourney.com/stadiums/toyota-center-gets-approval-for-180-million-renovation) (independent); [Gateway Economic Development Corporation of Greater Cleveland, Regular Audit for the Year Ended December 31, 2022](https://ohioauditor.gov/auditsearch/Reports/2023/Gateway_Economic_Development_Corporation_of_Greater_Cleveland_22-Cuyahoga_FINAL.pdf) (government); [Gateway Board of Trustees Meeting Agenda (board packet), December 17, 2025](https://www.gwcomplex.org/mymedia/2026/01/Board_Packet_12-17-25.pdf) (government); [State bill would require vote on county tax hikes, complicating plan to fund Cavs, Guardians](https://www.ideastream.org/government-politics/2026-10-19/state-bill-would-require-vote-on-county-tax-hikes-complicating-plan-to-fund-cavs-guardians) (independent); [New T'Wolves Owner Would Face Penalty For Leaving Target Center](https://www.sportsbusinessdaily.com/Daily/Issues/2020/07/30/Facilities/TWolves.aspx) (independent); [What Happens To Minneapolis' Target Center If Wolves Move](https://hoodline.com/2026/07/if-wolves-skip-town-does-target-center-become-downtown-s-biggest-question-mark/) (independent); [Interlocal and Funding Agreement between Orange County, Florida and City of Orlando, Florida for Kia Center](https://occompt.legistar1.com/occompt/attachments/690dcf2e-1e33-4045-8ef4-598605dc8be4.pdf) (government); [Lease Summary: Orlando Magic, Amway Center](https://law.marquette.edu/assets/sports-law/pdf/Orlando%20Magic%20Lease%20Summary%208-14.pdf) (independent); [Orlando’s Kia Center and Camping World Stadium improvements approved](https://www.cfpublic.org/politics/2024-11-20/orlando-kia-center-camping-world-stadium-improvements-approved) (independent); [Celtics extend their lease at TD Garden through the 2035-36 season](https://www.bostonglobe.com/2021/01/21/sports/celtics-extend-their-lease-td-garden-through-2035-36-season) (independent)
 - Method: `select count(*) from leases where term_end_year <= 2036`
 
 ### `leases_by_2031`: Leases that end by 2031
@@ -1272,8 +1353,8 @@ in the copy (years, names) with the sources of the paragraph it appears in.
 
 ### `non_construction_public`: Public money in the 30 arenas other than construction (purchases, renovations and yearly payments)
 
-- Shown as: $4.20 billion ($4.20B)
-- Value: 4,198.48 usd_m, 2026 dollars
+- Shown as: $4.23 billion ($4.23B)
+- Value: 4,229.38 usd_m, 2026 dollars
 - Label: (a)
 - Sources: [Arena funding ledger (arena_ledger.csv, ledger_items.csv, totals.txt), compiled for this site from the documents on the Sources page](https://github.com/realvivek/NBA-Arena-Funding/tree/main/data/ledger) (independent); [Consumer Price Index for All Urban Consumers, All Items in U.S. City Average, not seasonally adjusted (CPIAUCNS)](https://fred.stlouisfed.org/series/CPIAUCNS) (government)
 - Method: `select sum(public_2026_m) from items where core and kind <> 'construction'`
@@ -1396,24 +1477,24 @@ in the copy (years, names) with the sources of the paragraph it appears in.
 
 ### `items_n`: Money rows in the ledger
 
-- Shown as: 196 (196)
-- Value: 196 count
+- Shown as: 197 (197)
+- Value: 197 count
 - Label: (a)
 - Sources: [Arena funding ledger (arena_ledger.csv, ledger_items.csv, totals.txt), compiled for this site from the documents on the Sources page](https://github.com/realvivek/NBA-Arena-Funding/tree/main/data/ledger) (independent)
 - Method: `select count(*) from items`
 
 ### `sources_n`: Documents in the bibliography (not counting this site's own ledgers)
 
-- Shown as: 589 (589)
-- Value: 589 count
+- Shown as: 631 (631)
+- Value: 631 count
 - Label: (a)
 - Sources: [Arena funding ledger (arena_ledger.csv, ledger_items.csv, totals.txt), compiled for this site from the documents on the Sources page](https://github.com/realvivek/NBA-Arena-Funding/tree/main/data/ledger) (independent)
 - Method: `select count(*) from sources where publisher <> 'This site'`
 
 ### `sources_government`: Government sources
 
-- Shown as: 166 (166)
-- Value: 166 count
+- Shown as: 192 (192)
+- Value: 192 count
 - Label: (a)
 - Sources: [Arena funding ledger (arena_ledger.csv, ledger_items.csv, totals.txt), compiled for this site from the documents on the Sources page](https://github.com/realvivek/NBA-Arena-Funding/tree/main/data/ledger) (independent)
 - Method: `select count(*) from sources where origin = 'government' and publisher <> 'This site'`
@@ -1428,16 +1509,16 @@ in the copy (years, names) with the sources of the paragraph it appears in.
 
 ### `sources_team`: Team or league sources
 
-- Shown as: 32 (32)
-- Value: 32 count
+- Shown as: 34 (34)
+- Value: 34 count
 - Label: (a)
 - Sources: [Arena funding ledger (arena_ledger.csv, ledger_items.csv, totals.txt), compiled for this site from the documents on the Sources page](https://github.com/realvivek/NBA-Arena-Funding/tree/main/data/ledger) (independent)
 - Method: `select count(*) from sources where origin = 'team_or_league' and publisher <> 'This site'`
 
 ### `sources_independent`: Independent sources
 
-- Shown as: 389 (389)
-- Value: 389 count
+- Shown as: 403 (403)
+- Value: 403 count
 - Label: (a)
 - Sources: [Arena funding ledger (arena_ledger.csv, ledger_items.csv, totals.txt), compiled for this site from the documents on the Sources page](https://github.com/realvivek/NBA-Arena-Funding/tree/main/data/ledger) (independent)
 - Method: `select count(*) from sources where origin = 'independent' and publisher <> 'This site'`
@@ -1445,7 +1526,7 @@ in the copy (years, names) with the sources of the paragraph it appears in.
 ### `construction_share`: Building's share of public money, counting tax breaks and Barclays Center's PILOT bonds as building money
 
 - Shown as: 53 percent (53%)
-- Value: 52.9991 pct, share of 2026 dollars
+- Value: 52.8578 pct, share of 2026 dollars
 - Label: (a)
 - Sources: [Arena funding ledger (arena_ledger.csv, ledger_items.csv, totals.txt), compiled for this site from the documents on the Sources page](https://github.com/realvivek/NBA-Arena-Funding/tree/main/data/ledger) (independent)
 - Method: `select 100 * ((select sum(public_2026_m) from items where core and kind = 'construction') + (select sum(coalesce(pilot_2026_m, 0)) from arenas)) / ((select sum(public_2026_m) from items where core) + (select sum(coalesce(pilot_2026_m, 0)) from arenas) + (select sum(tax_break_cumulative_2026_m) from arenas where tax_break_in_expanded_total = 'Y'))`
@@ -1453,7 +1534,7 @@ in the copy (years, names) with the sources of the paragraph it appears in.
 ### `after_opening_share`: Share of public money that came after the arenas opened, counting tax breaks
 
 - Shown as: 47 percent (47%)
-- Value: 47.0009 pct, share of 2026 dollars
+- Value: 47.1422 pct, share of 2026 dollars
 - Label: (a)
 - Sources: [Arena funding ledger (arena_ledger.csv, ledger_items.csv, totals.txt), compiled for this site from the documents on the Sources page](https://github.com/realvivek/NBA-Arena-Funding/tree/main/data/ledger) (independent)
 - Note: Renovations, purchases, yearly payments and property-tax exemptions, as a share of the expanded total.
@@ -1581,8 +1662,8 @@ in the copy (years, names) with the sources of the paragraph it appears in.
 
 ### `after_public`: Public money that came after the arenas opened, counting property-tax breaks
 
-- Shown as: $5.43 billion ($5.43B)
-- Value: 5,433.94 usd_m, 2026 dollars
+- Shown as: $5.46 billion ($5.46B)
+- Value: 5,464.84 usd_m, 2026 dollars
 - Label: (a)
 - Sources: [Arena funding ledger (arena_ledger.csv, ledger_items.csv, totals.txt), compiled for this site from the documents on the Sources page](https://github.com/realvivek/NBA-Arena-Funding/tree/main/data/ledger) (independent); [An Examination of the Madison Square Garden Property Tax Exemption](https://www.ibo.nyc.gov/assets/ibo/downloads/pdf/taxes-and-other-revenues/2023/2023-july-an-examination-of-the-madison-square-garden-property-tax-exemption.pdf) (government); [Annual Report on Tax Expenditures, Fiscal Year 2026](https://www.nyc.gov/assets/finance/downloads/pdf/reports/reports-tax-expenditure/ter_2026_final.pdf) (government); [Consumer Price Index for All Urban Consumers, All Items in U.S. City Average, not seasonally adjusted (CPIAUCNS)](https://fred.stlouisfed.org/series/CPIAUCNS) (government)
 - Note: Renovations, purchases, yearly payments and property-tax breaks; the expanded total less the money to build. The check confirms that the tax breaks counted year by year add up to the ledger's totals.
@@ -1600,15 +1681,15 @@ in the copy (years, names) with the sources of the paragraph it appears in.
 ### `after_owed_share`: Share of the public money after opening that is owed under agreements and laws already in place
 
 - Shown as: 42 percent (42%)
-- Value: 41.8809 pct, share of 2026 dollars
+- Value: 41.644 pct, share of 2026 dollars
 - Label: (a)
 - Sources: [Arena funding ledger (arena_ledger.csv, ledger_items.csv, totals.txt), compiled for this site from the documents on the Sources page](https://github.com/realvivek/NBA-Arena-Funding/tree/main/data/ledger) (independent)
 - Method: `select 100 * sum(public_2026_m) filter (where timing = 'owed') / sum(public_2026_m) from after_items`
 
 ### `after_deals`: Public money after opening that came in new renovation and purchase deals
 
-- Shown as: $3.16 billion ($3.16B)
-- Value: 3,158.16 usd_m, 2026 dollars
+- Shown as: $3.19 billion ($3.19B)
+- Value: 3,189.06 usd_m, 2026 dollars
 - Label: (a)
 - Sources: [Arena funding ledger (arena_ledger.csv, ledger_items.csv, totals.txt), compiled for this site from the documents on the Sources page](https://github.com/realvivek/NBA-Arena-Funding/tree/main/data/ledger) (independent)
 - Method: `select sum(public_2026_m) from after_items where timing = 'deal'`
@@ -1616,7 +1697,7 @@ in the copy (years, names) with the sources of the paragraph it appears in.
 ### `after_voters_share`: Share of the public money after opening that voters approved
 
 - Shown as: 9 percent (9%)
-- Value: 9.40624 pct, share of 2026 dollars
+- Value: 9.35305 pct, share of 2026 dollars
 - Label: (c/a)
 - Sources: [Arena funding ledger (arena_ledger.csv, ledger_items.csv, totals.txt), compiled for this site from the documents on the Sources page](https://github.com/realvivek/NBA-Arena-Funding/tree/main/data/ledger) (independent); [Relocation threat ledger and comparison (threat_ledger.csv, comparison.txt), compiled for this site](https://github.com/realvivek/NBA-Arena-Funding/tree/main/data/threats) (independent); [MAPS History](https://www.okc.gov/Infrastructure-Development/Current-Infrastructure-Projects/MAPS-History) (government); [Media Report, Unofficial Results: May 10, 2008 Special Election (venue tax propositions)](https://www.bexar.org/DocumentCenter/View/8963/May-10-2008-Media-Report-Report) (government); [Micky Arison is a greedy corporate pig . . . and other observations about big boys and their expensive toys](https://www.miaminewtimes.com/?p=40379989) (independent)
 - Note: Oklahoma City's sales taxes approved on March 4, 2008 and Dec. 10, 2019, Bexar County's venue tax extended by voters on May 10, 2008, and Miami-Dade's yearly payments to the arena's operator, set by the arena deal voters approved on Nov. 5, 1996. Everything else was approved by city councils, county boards, legislatures or appointed boards (threat ledger, vote column).
@@ -1624,11 +1705,11 @@ in the copy (years, names) with the sources of the paragraph it appears in.
 
 ### `after_more_n`: Arenas where the public has paid more after opening than it did to build them
 
-- Shown as: 11 (11)
-- Value: 11 count
+- Shown as: 12 (12)
+- Value: 12 count
 - Label: (a)
 - Sources: [Arena funding ledger (arena_ledger.csv, ledger_items.csv, totals.txt), compiled for this site from the documents on the Sources page](https://github.com/realvivek/NBA-Arena-Funding/tree/main/data/ledger) (independent)
-- Note: New York, Indianapolis, Washington, Salt Lake City, Miami, Minneapolis, New Orleans, Phoenix, Atlanta, Oklahoma City and Chicago. In Oklahoma City and New Orleans the two amounts are within 3 percent of each other.
+- Note: New York, Indianapolis, Washington, Salt Lake City, Miami, Charlotte, Minneapolis, New Orleans, Phoenix, Atlanta, Oklahoma City and Chicago. In Oklahoma City and New Orleans the two amounts are within 3 percent of each other, and in Charlotte within 5 percent.
 - Method: `select count(*) from after_by_arena where more_after`
 
 ### `after_arenas_n`: Arenas with public money or tax breaks after opening
@@ -1765,7 +1846,7 @@ in the copy (years, names) with the sources of the paragraph it appears in.
 - Shown as: $1.2 million ($1.2M)
 - Value: 1.2 usd_m, a year
 - Label: (b)
-- Sources: [City of Portland, Oregon Annual Comprehensive Financial Report for the Fiscal Year Ended June 30, 2024](https://www.portland.gov/accounting/documents/2024-annual-comprehensive-financial-report/download) (government); [Portland Trailblazers, Moda Center: State Funding and Governance Comparable Summary](https://www.oregon.gov/das/Docs/moda-center-arena-comparable-structure-overview.pdf) (government); [Resolution 37750: Authorize a non-binding term sheet with Rip City Management LLC and Trail Blazers Holdings, LLC for Moda Center arena renovation](https://www.portland.gov/council/documents/resolution/adopted/37750) (government); [In Moda Center talks, Tom Dundon and city officials are 10 years, $1 billion and one jet ride apart](https://sports.yahoo.com/articles/moda-center-talks-tom-dundon-215452701.html) (independent); [City says Moda Center deal with Blazers appears unlikely by end of year deadline](https://sports.yahoo.com/articles/city-says-moda-center-deal-005331872.html) (independent)
+- Sources: [City of Portland, Oregon Annual Comprehensive Financial Report for the Fiscal Year Ended June 30, 2024](https://www.portland.gov/accounting/documents/2024-annual-comprehensive-financial-report/download) (government); [Portland Trailblazers, Moda Center: State Funding and Governance Comparable Summary](https://www.oregon.gov/das/Docs/moda-center-arena-comparable-structure-overview.pdf) (government); [Resolution 37750: Authorize a non-binding term sheet with Rip City Management LLC and Trail Blazers Holdings, LLC for Moda Center arena renovation](https://www.portland.gov/council/documents/resolution/adopted/37750) (government); [In Moda Center talks, Tom Dundon and city officials are 10 years, $1 billion and one jet ride apart](https://sports.yahoo.com/articles/moda-center-talks-tom-dundon-215452701.html) (independent); [City says Moda Center deal with Blazers appears unlikely by end of year deadline](https://sports.yahoo.com/articles/city-says-moda-center-deal-005331872.html) (independent); [Oregon, Portland and Multnomah County establish Moda Center Authority](https://katu.com/news/local/oregon-portland-and-multnomah-county-establish-moda-center-authority-tom-dundon-trail-blazers-nba-sports-local-business-community-fans-rip-city) (independent); [Portland councilors will hear update on Moda Center negotiations](https://www.opb.org/article/2026/11/30/portland-moda-center-negotiations-update/) (independent)
 - Method: `Entered by hand; confirmed against data/authorities/lease_clock.csv (team=POR, column outs_penalties_notes: "an estimated $1.2M a year")`
 
 ### `bkn_pilot_2023`: Barclays Center's payments in lieu of property tax in 2023, which service the arena bonds
@@ -2093,8 +2174,8 @@ in the copy (years, names) with the sources of the paragraph it appears in.
 
 ### `value_bottom10_public`: Public money in the arenas of the 10 least valuable teams
 
-- Shown as: $4.77 billion ($4.77B)
-- Value: 4,767.02 usd_m, 2026 dollars
+- Shown as: $4.80 billion ($4.80B)
+- Value: 4,797.93 usd_m, 2026 dollars
 - Label: (a)
 - Sources: [Arena funding ledger (arena_ledger.csv, ledger_items.csv, totals.txt), compiled for this site from the documents on the Sources page](https://github.com/realvivek/NBA-Arena-Funding/tree/main/data/ledger) (independent); [Team ledger (team_values.csv, value_history.csv, public_return.csv), compiled for this site from the documents on the Sources page](https://github.com/realvivek/NBA-Arena-Funding/tree/main/data/teams) (independent); [Consumer Price Index for All Urban Consumers, All Items in U.S. City Average, not seasonally adjusted (CPIAUCNS)](https://fred.stlouisfed.org/series/CPIAUCNS) (government)
 - Note: Values are Forbes's estimates of October 2026. Public money is the ledger's, without tax breaks. The check confirms that no two teams tie at the edges of the groups.
@@ -2111,8 +2192,8 @@ in the copy (years, names) with the sources of the paragraph it appears in.
 
 ### `value_bottom10_share`: Share of all public money in the arenas of the 10 least valuable teams
 
-- Shown as: 49.7 percent (49.7%)
-- Value: 49.72 pct, share of 2026 dollars
+- Shown as: 49.9 percent (49.9%)
+- Value: 49.8816 pct, share of 2026 dollars
 - Label: (a)
 - Sources: [Arena funding ledger (arena_ledger.csv, ledger_items.csv, totals.txt), compiled for this site from the documents on the Sources page](https://github.com/realvivek/NBA-Arena-Funding/tree/main/data/ledger) (independent); [Team ledger (team_values.csv, value_history.csv, public_return.csv), compiled for this site from the documents on the Sources page](https://github.com/realvivek/NBA-Arena-Funding/tree/main/data/teams) (independent)
 - Method: `with r as (select team, row_number() over (order by forbes_2026_b, team) as k from team_values) select 100 * sum(i.public_2026_m) filter (where r.k <= 10) / sum(i.public_2026_m) from items i join r using (team) where i.core`
@@ -2161,7 +2242,7 @@ in the copy (years, names) with the sources of the paragraph it appears in.
 ### `value_bottom10_spend_share`: Public share of everything spent on the arenas of the 10 least valuable teams
 
 - Shown as: 63 percent (63%)
-- Value: 62.5739 pct, share of 2026 dollars
+- Value: 62.7251 pct, share of 2026 dollars
 - Label: (a)
 - Sources: [Arena funding ledger (arena_ledger.csv, ledger_items.csv, totals.txt), compiled for this site from the documents on the Sources page](https://github.com/realvivek/NBA-Arena-Funding/tree/main/data/ledger) (independent); [Team ledger (team_values.csv, value_history.csv, public_return.csv), compiled for this site from the documents on the Sources page](https://github.com/realvivek/NBA-Arena-Funding/tree/main/data/teams) (independent)
 - Note: Construction, renovations and yearly payments, public and private, without tax breaks, as in the chart.
@@ -2279,8 +2360,8 @@ in the copy (years, names) with the sources of the paragraph it appears in.
 
 ### `finance_teams_public`: Public money, with tax breaks, in the arenas of teams with a controlling owner from finance or a current fund stake
 
-- Shown as: $4.92 billion ($4.92B)
-- Value: 4,921.48 usd_m, 2026 dollars
+- Shown as: $4.95 billion ($4.95B)
+- Value: 4,952.38 usd_m, 2026 dollars
 - Label: (a)
 - Sources: [Team ledger (team_values.csv, value_history.csv, public_return.csv), compiled for this site from the documents on the Sources page](https://github.com/realvivek/NBA-Arena-Funding/tree/main/data/teams) (independent); [Arena funding ledger (arena_ledger.csv, ledger_items.csv, totals.txt), compiled for this site from the documents on the Sources page](https://github.com/realvivek/NBA-Arena-Funding/tree/main/data/ledger) (independent)
 - Method: `with t as (select v.team from team_values v where v.owner_class <> 'other' or exists (select 1 from investors i where i.team = v.team and i.status = 'current')) select (select sum(public_2026_m) from items where core and team in (select team from t)) + (select sum(coalesce(pilot_2026_m, 0) + case when tax_break_in_expanded_total = 'Y' then tax_break_cumulative_2026_m else 0 end) from arenas where team in (select team from t))`
@@ -2288,7 +2369,7 @@ in the copy (years, names) with the sources of the paragraph it appears in.
 ### `finance_teams_share`: Share of all core public money held by the arenas of teams with a controlling owner from finance or a current fund stake
 
 - Shown as: 51 percent (51%)
-- Value: 51.331 pct, share of 2026 dollars
+- Value: 51.4874 pct, share of 2026 dollars
 - Label: (a)
 - Sources: [Team ledger (team_values.csv, value_history.csv, public_return.csv), compiled for this site from the documents on the Sources page](https://github.com/realvivek/NBA-Arena-Funding/tree/main/data/teams) (independent); [Arena funding ledger (arena_ledger.csv, ledger_items.csv, totals.txt), compiled for this site from the documents on the Sources page](https://github.com/realvivek/NBA-Arena-Funding/tree/main/data/ledger) (independent)
 - Note: The check confirms these arenas carry no tax breaks in the expanded total, so finance_teams_public equals their core public money. Their share of the league's teams is 53 percent. About half of the money ($2.44 billion by the ledger's year rule) was counted after the current finance owner or fund arrived, mostly the Salt Lake City, Washington, Detroit and Milwaukee deals.
@@ -2296,8 +2377,8 @@ in the copy (years, names) with the sources of the paragraph it appears in.
 
 ### `finance_teams_after`: Of the public money in the arenas of finance-owned or fund-held teams, the part counted after the current finance owner or fund arrived
 
-- Shown as: $2.44 billion ($2.44B)
-- Value: 2,439.28 usd_m, 2026 dollars
+- Shown as: $2.47 billion ($2.47B)
+- Value: 2,470.18 usd_m, 2026 dollars
 - Label: (a)
 - Sources: [Team ledger (team_values.csv, value_history.csv, public_return.csv), compiled for this site from the documents on the Sources page](https://github.com/realvivek/NBA-Arena-Funding/tree/main/data/teams) (independent); [Arena funding ledger (arena_ledger.csv, ledger_items.csv, totals.txt), compiled for this site from the documents on the Sources page](https://github.com/realvivek/NBA-Arena-Funding/tree/main/data/ledger) (independent)
 - Note: Items dated by the ledger's year rule (construction at opening, renovations at the middle year of the work, work under way at 2026). Entry is the year the current controlling owner from finance took control, or the first year a fund now holding a stake bought in, whichever came first; the Timberwolves' fund stake has no date and is left out. Mostly the Salt Lake City, Washington, Detroit and Milwaukee deals. The check confirms that it is about half.
@@ -2306,7 +2387,7 @@ in the copy (years, names) with the sources of the paragraph it appears in.
 ### `finance_teams_after_share`: The same money as a share of all the public money in those arenas
 
 - Shown as: 50 percent (50%)
-- Value: 49.5639 pct, share of 2026 dollars
+- Value: 49.8787 pct, share of 2026 dollars
 - Label: (a)
 - Sources: [Team ledger (team_values.csv, value_history.csv, public_return.csv), compiled for this site from the documents on the Sources page](https://github.com/realvivek/NBA-Arena-Funding/tree/main/data/teams) (independent); [Arena funding ledger (arena_ledger.csv, ledger_items.csv, totals.txt), compiled for this site from the documents on the Sources page](https://github.com/realvivek/NBA-Arena-Funding/tree/main/data/ledger) (independent)
 - Method: `with ent as ( select v.team, least(case when v.owner_class <> 'other' then v.control_year end, (select min(cast(substr(i.entered, 1, 4) as integer)) from investors i where i.team = v.team and i.status = 'current')) as entry from team_values v where v.owner_class <> 'other' or exists (select 1 from investors i where i.team = v.team and i.status = 'current')) select 100 * sum(i.public_2026_m) filter (where i.year >= e.entry) / sum(i.public_2026_m) from items i join ent e using (team) where i.core`
@@ -2728,32 +2809,242 @@ in the copy (years, names) with the sources of the paragraph it appears in.
 - Sources: [Arena funding ledger (arena_ledger.csv, ledger_items.csv, totals.txt), compiled for this site from the documents on the Sources page](https://github.com/realvivek/NBA-Arena-Funding/tree/main/data/ledger) (independent); [Tax-Exempt Municipal Bonds and the Financing of Professional Sports Stadiums](https://www.brookings.edu/wp-content/uploads/2016/09/gayerdrukkergold_stadiumsubsidies_090816.pdf) (independent); [American Community Survey 2024 1-year estimates, table B11001: Household Type](https://censusreporter.org/tables/B11001/) (government)
 - Method: `select (select sum(fed_tax_expenditure_pv_2026_m) from arenas) * 1e6 / households from us_households`
 
+### `beyond_practice_total`: Public money for NBA teams' practice facilities outside the arenas, where an amount is documented
+
+- Shown as: $253 million ($253M)
+- Value: 252.672 usd_m, 2026 dollars; building money at the opening year, money paid over time and planned buildings at face value
+- Label: (a)
+- Sources: [Consumer Price Index for All Urban Consumers, All Items in U.S. City Average, not seasonally adjusted (CPIAUCNS)](https://fred.stlouisfed.org/series/CPIAUCNS) (government); [Incentive deal for Atlanta Hawks' Brookhaven facility called 'kickback'](https://www.ajc.com/news/local-govt--politics/incentive-deal-for-atlanta-hawks-brookhaven-facility-called-kickback/KakfZxw33T7rUkip1Vg1YN) (independent); [Thunder will report to new practice facility (Associated Press)](https://amp.foxsports.com/stories/nba/thunder-will-report-to-new-practice-facility) (independent); [Brookhaven Development Authority, minutes of June 22, 2016 (Hawks practice facility bond and abatement)](http://brookhavencityga.iqm2.com/Citizens/FileOpen.aspx?Type=12&ID=1474) (government); [Spectrum Center Agreement Update (staff presentation, Feb. 26, 2024; council item 15-22457, approved March 25, 2024)](https://charlottenc.legistar1.com/charlottenc/attachments/a8ed1120-689d-4f82-8a50-b597309e2fc3.pdf) (government); [Budget ordinance: $30 million for the Spectrum Arena practice facility (council item 15-22457, March 25, 2024)](https://charlottenc.legistar1.com/charlottenc/attachments/eed0b7cf-15f9-45f9-a7db-947983650ec0.pdf) (government); [Resolution authorizing options to lease and purchase city land for the Hornets practice facility (Oct. 28, 2024)](https://charlottenc.legistar1.com/charlottenc/attachments/027270ee-2095-4fd8-9860-de8c82bcf4da.pdf) (government); [Detroit Brownfield Redevelopment Authority, special meeting minutes, March 15, 2017 (Pistons headquarters and practice facility brownfield plan)](https://www.degc.org/_files/ugd/a7a51b_7bf489a8d1a74818b38086a3ed07f01f.pdf) (government); [Detroit Brownfield Redevelopment Authority, minutes, March 22, 2017](https://www.degc.org/_files/ugd/a7a51b_b7745c9ea6cd4730890a4624bbcc0f2e.pdf) (government); [New Entertainment and Sports Arena](https://dmped.dc.gov/page/new-entertainment-and-sports-arena) (government); [Entertainment & Sports Arena, St. Elizabeths East: project budget tracking (updated Aug. 30, 2018)](https://eventsdc.com/sites/default/files/2021-02/Public-ESA-Budget-Report_20180830v1.pdf) (government); [Companies that got huge tax breaks in NJ's poorest city barely employ its residents](https://gothamist.com/news/companies-that-got-huge-tax-breaks-in-njs-poorest-city-employ-barely-its-residents) (independent); [Governor's Task Force on EDA's Tax Incentives: second published report (InsiderNJ copy)](https://www.insidernj.com/wp-content/uploads/2020/01/New-Jersey-Task-Force-on-EDAs-Tax-Incentives-Second-Report.pdf) (government); [Louisiana Stadium and Exposition District, Financial Statement Audit for the Year Ended June 30, 2014](https://app.lla.state.la.us/publicreports.nsf/0/4275b8bafc2cfd6786257da9007484de/$file/000040e2.pdf) (government); [Pelicans provide tour of practice facility](https://www.nba.com/pelicans/news/pelicans-provide-tour-practice-facility) (team or league); [Voters approve sales tax extension](https://news9.com/story/5e350abde0c96e774b37105a/voters-approve-sales-tax-extension) (independent); [New Jersey Economic Development Authority board book, Oct. 14, 2016](https://www.njeda.gov/wp-content/uploads/pdfs/agendas/10142016_agenda.pdf) (government); [Review and analysis of the Grow New Jersey and ERG programs (NJEDA with the Rutgers Bloustein School), letter to the Governor](https://www.njeda.gov/wp-content/uploads/pdfs/NJEDA-Final-Incentives-Report_Governor.pdf) (government)
+- Note: Not in the 30-arena totals.
+- Method: `select sum(public_2026_m) from beyond_arenas where kind = 'practice'`
+
+### `beyond_practice_n`: NBA practice facilities with a documented public amount
+
+- Shown as: seven (7)
+- Value: 7 count
+- Label: (a)
+- Sources: [Incentive deal for Atlanta Hawks' Brookhaven facility called 'kickback'](https://www.ajc.com/news/local-govt--politics/incentive-deal-for-atlanta-hawks-brookhaven-facility-called-kickback/KakfZxw33T7rUkip1Vg1YN) (independent); [Thunder will report to new practice facility (Associated Press)](https://amp.foxsports.com/stories/nba/thunder-will-report-to-new-practice-facility) (independent); [Brookhaven Development Authority, minutes of June 22, 2016 (Hawks practice facility bond and abatement)](http://brookhavencityga.iqm2.com/Citizens/FileOpen.aspx?Type=12&ID=1474) (government); [Spectrum Center Agreement Update (staff presentation, Feb. 26, 2024; council item 15-22457, approved March 25, 2024)](https://charlottenc.legistar1.com/charlottenc/attachments/a8ed1120-689d-4f82-8a50-b597309e2fc3.pdf) (government); [Budget ordinance: $30 million for the Spectrum Arena practice facility (council item 15-22457, March 25, 2024)](https://charlottenc.legistar1.com/charlottenc/attachments/eed0b7cf-15f9-45f9-a7db-947983650ec0.pdf) (government); [Resolution authorizing options to lease and purchase city land for the Hornets practice facility (Oct. 28, 2024)](https://charlottenc.legistar1.com/charlottenc/attachments/027270ee-2095-4fd8-9860-de8c82bcf4da.pdf) (government); [Detroit Brownfield Redevelopment Authority, special meeting minutes, March 15, 2017 (Pistons headquarters and practice facility brownfield plan)](https://www.degc.org/_files/ugd/a7a51b_7bf489a8d1a74818b38086a3ed07f01f.pdf) (government); [Detroit Brownfield Redevelopment Authority, minutes, March 22, 2017](https://www.degc.org/_files/ugd/a7a51b_b7745c9ea6cd4730890a4624bbcc0f2e.pdf) (government); [New Entertainment and Sports Arena](https://dmped.dc.gov/page/new-entertainment-and-sports-arena) (government); [Entertainment & Sports Arena, St. Elizabeths East: project budget tracking (updated Aug. 30, 2018)](https://eventsdc.com/sites/default/files/2021-02/Public-ESA-Budget-Report_20180830v1.pdf) (government); [Companies that got huge tax breaks in NJ's poorest city barely employ its residents](https://gothamist.com/news/companies-that-got-huge-tax-breaks-in-njs-poorest-city-employ-barely-its-residents) (independent); [Governor's Task Force on EDA's Tax Incentives: second published report (InsiderNJ copy)](https://www.insidernj.com/wp-content/uploads/2020/01/New-Jersey-Task-Force-on-EDAs-Tax-Incentives-Second-Report.pdf) (government); [Louisiana Stadium and Exposition District, Financial Statement Audit for the Year Ended June 30, 2014](https://app.lla.state.la.us/publicreports.nsf/0/4275b8bafc2cfd6786257da9007484de/$file/000040e2.pdf) (government); [Pelicans provide tour of practice facility](https://www.nba.com/pelicans/news/pelicans-provide-tour-practice-facility) (team or league); [Voters approve sales tax extension](https://news9.com/story/5e350abde0c96e774b37105a/voters-approve-sales-tax-extension) (independent); [New Jersey Economic Development Authority board book, Oct. 14, 2016](https://www.njeda.gov/wp-content/uploads/pdfs/agendas/10142016_agenda.pdf) (government); [Review and analysis of the Grow New Jersey and ERG programs (NJEDA with the Rutgers Bloustein School), letter to the Governor](https://www.njeda.gov/wp-content/uploads/pdfs/NJEDA-Final-Incentives-Report_Governor.pdf) (government)
+- Method: `select count(*) from beyond_arenas where kind = 'practice' and public_m is not null`
+
+### `beyond_gl_total`: Public money for G League arenas built, improved or subsidized for NBA teams' affiliates, where documented
+
+- Shown as: $218 million ($218M)
+- Value: 217.773 usd_m, 2026 dollars; building money at the opening year, money paid over time at face value
+- Label: (a)
+- Sources: [Consumer Price Index for All Urban Consumers, All Items in U.S. City Average, not seasonally adjusted (CPIAUCNS)](https://fred.stlouisfed.org/series/CPIAUCNS) (government); [City of Edinburg, Texas: annual comprehensive financial report, fiscal year ended Sept. 30, 2024](https://cms7files.revize.com/edinburgtx/Finance/Annual%20Reports/Fiscal%20Year%202024.pdf) (government); [City of College Park, Georgia: comprehensive annual financial report, fiscal year ended June 30, 2018 (Federal Audit Clearinghouse copy)](https://app.fac.gov/dissemination/report/pdf/2018-06-CENSUS-0000201444) (government); [Noblesville woos Mad Ants from Fort Wayne, planning $37M arena](https://www.ibj.com/articles/noblesville-woos-mad-ants-from-fort-wayne-planning-37m-arena) (independent); [City of Kenner council agenda packet, Feb. 5, 2026 (resolution in support of relocating the Birmingham Squadron to the Pontchartrain Center)](https://www.kenner.la.us/AgendaCenter/ViewFile/Agenda/_02052026-486) (government); [City of Kenner council agenda packet, March 5, 2026 (use agreement with GMB Basketball, LLC for the Pontchartrain Center)](https://www.kenner.la.us/AgendaCenter/ViewFile/Agenda/_03052026-495) (government); [New Orleans Pelicans purchase NBA G League team, will play in renovated Legacy Arena in Birmingham, Alabama](https://www.nba.com/pelicans/news/new-orleans-pelicans-purchase-nba-g-league-team-play-renovated-legacy-arena-birmingham-alabama) (team or league); [Tax Incremental District No. 31 (Buckstaff Redevelopment) project plan](https://www.oshkoshwi.gov/WebLink/ElectronicFile.aspx?docid=1234805&dbid=0) (government); [Edinburg Tax Increment Reinvestment Zone No. 4: project plan and interlocal agreement (Hidalgo County Commissioners Court packet, July 22, 2025)](https://public.destinyhosted.com/hidaldocs/2025/CC/20250722_5217/100127_Edinburg_TIRZ_%234.pdf) (government); [City of Noblesville, Indiana: annual comprehensive financial report 2024 (State Board of Accounts report 84633A)](https://audit.sboa.in.gov/WebReports/84633A.pdf) (government)
+- Method: `select sum(public_2026_m) from beyond_arenas where kind = 'gleague'`
+
+### `beyond_gl_n`: G League arenas in that count
+
+- Shown as: five (5)
+- Value: 5 count
+- Label: (a)
+- Sources: [City of Edinburg, Texas: annual comprehensive financial report, fiscal year ended Sept. 30, 2024](https://cms7files.revize.com/edinburgtx/Finance/Annual%20Reports/Fiscal%20Year%202024.pdf) (government); [City of College Park, Georgia: comprehensive annual financial report, fiscal year ended June 30, 2018 (Federal Audit Clearinghouse copy)](https://app.fac.gov/dissemination/report/pdf/2018-06-CENSUS-0000201444) (government); [Noblesville woos Mad Ants from Fort Wayne, planning $37M arena](https://www.ibj.com/articles/noblesville-woos-mad-ants-from-fort-wayne-planning-37m-arena) (independent); [City of Kenner council agenda packet, Feb. 5, 2026 (resolution in support of relocating the Birmingham Squadron to the Pontchartrain Center)](https://www.kenner.la.us/AgendaCenter/ViewFile/Agenda/_02052026-486) (government); [City of Kenner council agenda packet, March 5, 2026 (use agreement with GMB Basketball, LLC for the Pontchartrain Center)](https://www.kenner.la.us/AgendaCenter/ViewFile/Agenda/_03052026-495) (government); [New Orleans Pelicans purchase NBA G League team, will play in renovated Legacy Arena in Birmingham, Alabama](https://www.nba.com/pelicans/news/new-orleans-pelicans-purchase-nba-g-league-team-play-renovated-legacy-arena-birmingham-alabama) (team or league); [Tax Incremental District No. 31 (Buckstaff Redevelopment) project plan](https://www.oshkoshwi.gov/WebLink/ElectronicFile.aspx?docid=1234805&dbid=0) (government); [Edinburg Tax Increment Reinvestment Zone No. 4: project plan and interlocal agreement (Hidalgo County Commissioners Court packet, July 22, 2025)](https://public.destinyhosted.com/hidaldocs/2025/CC/20250722_5217/100127_Edinburg_TIRZ_%234.pdf) (government); [City of Noblesville, Indiana: annual comprehensive financial report 2024 (State Board of Accounts report 84633A)](https://audit.sboa.in.gov/WebReports/84633A.pdf) (government)
+- Method: `select count(*) from beyond_arenas where kind = 'gleague' and public_m is not null`
+
+### `beyond_total`: Public money for practice facilities and G League arenas together, outside the arena totals
+
+- Shown as: $470 million ($470M)
+- Value: 470.445 usd_m, 2026 dollars
+- Label: (a)
+- Sources: [Consumer Price Index for All Urban Consumers, All Items in U.S. City Average, not seasonally adjusted (CPIAUCNS)](https://fred.stlouisfed.org/series/CPIAUCNS) (government); [Incentive deal for Atlanta Hawks' Brookhaven facility called 'kickback'](https://www.ajc.com/news/local-govt--politics/incentive-deal-for-atlanta-hawks-brookhaven-facility-called-kickback/KakfZxw33T7rUkip1Vg1YN) (independent); [Thunder will report to new practice facility (Associated Press)](https://amp.foxsports.com/stories/nba/thunder-will-report-to-new-practice-facility) (independent); [Brookhaven Development Authority, minutes of June 22, 2016 (Hawks practice facility bond and abatement)](http://brookhavencityga.iqm2.com/Citizens/FileOpen.aspx?Type=12&ID=1474) (government); [Spectrum Center Agreement Update (staff presentation, Feb. 26, 2024; council item 15-22457, approved March 25, 2024)](https://charlottenc.legistar1.com/charlottenc/attachments/a8ed1120-689d-4f82-8a50-b597309e2fc3.pdf) (government); [Budget ordinance: $30 million for the Spectrum Arena practice facility (council item 15-22457, March 25, 2024)](https://charlottenc.legistar1.com/charlottenc/attachments/eed0b7cf-15f9-45f9-a7db-947983650ec0.pdf) (government); [Resolution authorizing options to lease and purchase city land for the Hornets practice facility (Oct. 28, 2024)](https://charlottenc.legistar1.com/charlottenc/attachments/027270ee-2095-4fd8-9860-de8c82bcf4da.pdf) (government); [City of Edinburg, Texas: annual comprehensive financial report, fiscal year ended Sept. 30, 2024](https://cms7files.revize.com/edinburgtx/Finance/Annual%20Reports/Fiscal%20Year%202024.pdf) (government); [Detroit Brownfield Redevelopment Authority, special meeting minutes, March 15, 2017 (Pistons headquarters and practice facility brownfield plan)](https://www.degc.org/_files/ugd/a7a51b_7bf489a8d1a74818b38086a3ed07f01f.pdf) (government); [Detroit Brownfield Redevelopment Authority, minutes, March 22, 2017](https://www.degc.org/_files/ugd/a7a51b_b7745c9ea6cd4730890a4624bbcc0f2e.pdf) (government); [New Entertainment and Sports Arena](https://dmped.dc.gov/page/new-entertainment-and-sports-arena) (government); [Entertainment & Sports Arena, St. Elizabeths East: project budget tracking (updated Aug. 30, 2018)](https://eventsdc.com/sites/default/files/2021-02/Public-ESA-Budget-Report_20180830v1.pdf) (government); [City of College Park, Georgia: comprehensive annual financial report, fiscal year ended June 30, 2018 (Federal Audit Clearinghouse copy)](https://app.fac.gov/dissemination/report/pdf/2018-06-CENSUS-0000201444) (government); [Companies that got huge tax breaks in NJ's poorest city barely employ its residents](https://gothamist.com/news/companies-that-got-huge-tax-breaks-in-njs-poorest-city-employ-barely-its-residents) (independent); [Noblesville woos Mad Ants from Fort Wayne, planning $37M arena](https://www.ibj.com/articles/noblesville-woos-mad-ants-from-fort-wayne-planning-37m-arena) (independent); [Governor's Task Force on EDA's Tax Incentives: second published report (InsiderNJ copy)](https://www.insidernj.com/wp-content/uploads/2020/01/New-Jersey-Task-Force-on-EDAs-Tax-Incentives-Second-Report.pdf) (government); [City of Kenner council agenda packet, Feb. 5, 2026 (resolution in support of relocating the Birmingham Squadron to the Pontchartrain Center)](https://www.kenner.la.us/AgendaCenter/ViewFile/Agenda/_02052026-486) (government); [City of Kenner council agenda packet, March 5, 2026 (use agreement with GMB Basketball, LLC for the Pontchartrain Center)](https://www.kenner.la.us/AgendaCenter/ViewFile/Agenda/_03052026-495) (government); [Louisiana Stadium and Exposition District, Financial Statement Audit for the Year Ended June 30, 2014](https://app.lla.state.la.us/publicreports.nsf/0/4275b8bafc2cfd6786257da9007484de/$file/000040e2.pdf) (government); [New Orleans Pelicans purchase NBA G League team, will play in renovated Legacy Arena in Birmingham, Alabama](https://www.nba.com/pelicans/news/new-orleans-pelicans-purchase-nba-g-league-team-play-renovated-legacy-arena-birmingham-alabama) (team or league); [Pelicans provide tour of practice facility](https://www.nba.com/pelicans/news/pelicans-provide-tour-practice-facility) (team or league); [Voters approve sales tax extension](https://news9.com/story/5e350abde0c96e774b37105a/voters-approve-sales-tax-extension) (independent); [New Jersey Economic Development Authority board book, Oct. 14, 2016](https://www.njeda.gov/wp-content/uploads/pdfs/agendas/10142016_agenda.pdf) (government); [Review and analysis of the Grow New Jersey and ERG programs (NJEDA with the Rutgers Bloustein School), letter to the Governor](https://www.njeda.gov/wp-content/uploads/pdfs/NJEDA-Final-Incentives-Report_Governor.pdf) (government); [Tax Incremental District No. 31 (Buckstaff Redevelopment) project plan](https://www.oshkoshwi.gov/WebLink/ElectronicFile.aspx?docid=1234805&dbid=0) (government); [Edinburg Tax Increment Reinvestment Zone No. 4: project plan and interlocal agreement (Hidalgo County Commissioners Court packet, July 22, 2025)](https://public.destinyhosted.com/hidaldocs/2025/CC/20250722_5217/100127_Edinburg_TIRZ_%234.pdf) (government); [City of Noblesville, Indiana: annual comprehensive financial report 2024 (State Board of Accounts report 84633A)](https://audit.sboa.in.gov/WebReports/84633A.pdf) (government)
+- Method: `select sum(public_2026_m) from beyond_arenas`
+
+### `pf_phi`: New Jersey tax credits for the 76ers' Camden training complex, as certified (equal to its certified cost)
+
+- Shown as: $79.6 million ($79.6M)
+- Value: 79.5618 usd_m, nominal; approved at $82.04 million
+- Label: (b)
+- Sources: [Governor's Task Force on EDA's Tax Incentives: second published report (InsiderNJ copy)](https://www.insidernj.com/wp-content/uploads/2020/01/New-Jersey-Task-Force-on-EDAs-Tax-Incentives-Second-Report.pdf) (government); [Review and analysis of the Grow New Jersey and ERG programs (NJEDA with the Rutgers Bloustein School), letter to the Governor](https://www.njeda.gov/wp-content/uploads/pdfs/NJEDA-Final-Incentives-Report_Governor.pdf) (government); [New Jersey Economic Development Authority board book, Oct. 14, 2016](https://www.njeda.gov/wp-content/uploads/pdfs/agendas/10142016_agenda.pdf) (government); [Companies that got huge tax breaks in NJ's poorest city barely employ its residents](https://gothamist.com/news/companies-that-got-huge-tax-breaks-in-njs-poorest-city-employ-barely-its-residents) (independent)
+- Method: `select public_m from beyond_arenas where id = 'phi_camden'`
+
+### `pf_phi_jobs`: Jobs the 76ers were to bring to Camden from Philadelphia
+
+- Shown as: 250 (250)
+- Value: 250 count
+- Label: (b)
+- Sources: [Governor's Task Force on EDA's Tax Incentives: second published report (InsiderNJ copy)](https://www.insidernj.com/wp-content/uploads/2020/01/New-Jersey-Task-Force-on-EDAs-Tax-Incentives-Second-Report.pdf) (government)
+- Method: `Entered by hand; confirmed against data/authorities/beyond_arenas.csv (id=phi_camden, column how: "to bring 250 jobs to Camden from Philadelphia")`
+
+### `pf_phi_gap`: Cost gap between Camden and the Philadelphia site that the credits were meant to close, per the state's 2018 review
+
+- Shown as: $42.5 million ($42.5M)
+- Value: 42.5 usd_m, over the 15-year commitment
+- Label: (b)
+- Sources: [Review and analysis of the Grow New Jersey and ERG programs (NJEDA with the Rutgers Bloustein School), letter to the Governor](https://www.njeda.gov/wp-content/uploads/pdfs/NJEDA-Final-Incentives-Report_Governor.pdf) (government)
+- Method: `Entered by hand; confirmed against data/authorities/beyond_arenas.csv (id=phi_camden, column how: "about $42.5M over 15 years")`
+
+### `pf_phi_residents`: Camden residents among the 76ers' employees there, 2023
+
+- Shown as: 11 (11)
+- Value: 11 count
+- Label: (c)
+- Sources: [Companies that got huge tax breaks in NJ's poorest city barely employ its residents](https://gothamist.com/news/companies-that-got-huge-tax-breaks-in-njs-poorest-city-employ-barely-its-residents) (independent)
+- Method: `Entered by hand; confirmed against data/authorities/beyond_arenas.csv (id=phi_camden, column how: "employed 11 Camden residents of 275")`
+
+### `pf_phi_employees`: 76ers employees in Camden, 2023
+
+- Shown as: 275 (275)
+- Value: 275 count
+- Label: (c)
+- Sources: [Companies that got huge tax breaks in NJ's poorest city barely employ its residents](https://gothamist.com/news/companies-that-got-huge-tax-breaks-in-njs-poorest-city-employ-barely-its-residents) (independent)
+- Method: `Entered by hand; confirmed against data/authorities/beyond_arenas.csv (id=phi_camden, column how: "of 275 employees")`
+
+### `pf_was`: Public money for Washington's practice arena for the Wizards (final cost less Monumental's $5 million)
+
+- Shown as: $63.9 million ($63.9M)
+- Value: 63.8879 usd_m, nominal
+- Label: (a)
+- Sources: [Entertainment & Sports Arena, St. Elizabeths East: project budget tracking (updated Aug. 30, 2018)](https://eventsdc.com/sites/default/files/2021-02/Public-ESA-Budget-Report_20180830v1.pdf) (government); [New Entertainment and Sports Arena](https://dmped.dc.gov/page/new-entertainment-and-sports-arena) (government)
+- Method: `select public_m from beyond_arenas where id = 'was_esa'`
+
+### `pf_was_share`: Public share of the cost of Washington's practice arena for the Wizards
+
+- Shown as: 93 percent (93%)
+- Value: 92.7418 pct
+- Label: (a)
+- Sources: [Entertainment & Sports Arena, St. Elizabeths East: project budget tracking (updated Aug. 30, 2018)](https://eventsdc.com/sites/default/files/2021-02/Public-ESA-Budget-Report_20180830v1.pdf) (government); [New Entertainment and Sports Arena](https://dmped.dc.gov/page/new-entertainment-and-sports-arena) (government)
+- Method: `select 100 * public_m / cost_m from beyond_arenas where id = 'was_esa'`
+
+### `pf_cha`: Charlotte money left for the Hornets' practice facility after the 2024 revision
+
+- Shown as: $30 million ($30M)
+- Value: 30 usd_m, nominal
+- Label: (b)
+- Sources: [Budget ordinance: $30 million for the Spectrum Arena practice facility (council item 15-22457, March 25, 2024)](https://charlottenc.legistar1.com/charlottenc/attachments/eed0b7cf-15f9-45f9-a7db-947983650ec0.pdf) (government); [Spectrum Center Agreement Update (staff presentation, Feb. 26, 2024; council item 15-22457, approved March 25, 2024)](https://charlottenc.legistar1.com/charlottenc/attachments/a8ed1120-689d-4f82-8a50-b597309e2fc3.pdf) (government); [Resolution authorizing options to lease and purchase city land for the Hornets practice facility (Oct. 28, 2024)](https://charlottenc.legistar1.com/charlottenc/attachments/027270ee-2095-4fd8-9860-de8c82bcf4da.pdf) (government)
+- Method: `select public_m from beyond_arenas where id = 'cha_pec'`
+
+### `pf_cha_moved`: Practice-facility money Charlotte moved to the arena in 2024
+
+- Shown as: $30 million ($30M)
+- Value: 30 usd_m, nominal
+- Label: (b)
+- Sources: [Spectrum Center Agreement Update (staff presentation, Feb. 26, 2024; council item 15-22457, approved March 25, 2024)](https://charlottenc.legistar1.com/charlottenc/attachments/a8ed1120-689d-4f82-8a50-b597309e2fc3.pdf) (government); [Budget ordinance: $30 million for additional Spectrum Arena improvements and repairs (council item 15-22457, March 25, 2024)](https://charlottenc.legistar1.com/charlottenc/attachments/030c82be-32e1-4560-8e63-9ce1e525780f.pdf) (government)
+- Method: `Entered by hand; confirmed against data/ledger/ledger_items.csv (item_id=CHA-renovation-2, column note: "moving $30M of the practice-facility money to new work in the arena")`
+
+### `pf_cha_rent`: Yearly rent on the city land for the Hornets' practice facility
+
+- Shown as: $10 ($10)
+- Value: 10 usd
+- Label: (b)
+- Sources: [Resolution authorizing options to lease and purchase city land for the Hornets practice facility (Oct. 28, 2024)](https://charlottenc.legistar1.com/charlottenc/attachments/027270ee-2095-4fd8-9860-de8c82bcf4da.pdf) (government)
+- Method: `Entered by hand; confirmed against data/authorities/beyond_arenas.csv (id=cha_pec, column how: "leased for $10 a year for 99 years")`
+
+### `pf_det`: Tax-increment repayments Detroit's brownfield authority approved for the Pistons' headquarters and practice facility
+
+- Shown as: $19.3 million ($19.3M)
+- Value: 19.3486 usd_m, nominal, approved in 2017; amount repaid so far not published
+- Label: (b)
+- Sources: [Detroit Brownfield Redevelopment Authority, special meeting minutes, March 15, 2017 (Pistons headquarters and practice facility brownfield plan)](https://www.degc.org/_files/ugd/a7a51b_7bf489a8d1a74818b38086a3ed07f01f.pdf) (government); [Detroit Brownfield Redevelopment Authority, minutes, March 22, 2017](https://www.degc.org/_files/ugd/a7a51b_b7745c9ea6cd4730890a4624bbcc0f2e.pdf) (government)
+- Method: `select public_m from beyond_arenas where id = 'det_pistons'`
+
+### `pf_mil_price`: Price Milwaukee County took for the land under the Bucks' training center and three other blocks
+
+- Shown as: $1 ($1)
+- Value: 1 usd
+- Label: (b)
+- Sources: [Milwaukee County: Park East blocks and the Bucks arena project (memo, June 12, 2015)](https://legistar.granicus.com/MilwaukeeCounty/attachments/63373c93-79bb-4348-873c-355ec2fd35b1.pdf) (government)
+- Method: `Entered by hand; confirmed against data/authorities/beyond_arenas.csv (id=mil_bucks, column how: "County land sold for $1")`
+
+### `pf_atl_pct`: Share of the property tax the Hawks pay Brookhaven's development authority as rent; the rest is abated for them
+
+- Shown as: 50 percent (50%)
+- Value: 50 pct
+- Label: (b)
+- Sources: [Brookhaven Development Authority, minutes of June 22, 2016 (Hawks practice facility bond and abatement)](http://brookhavencityga.iqm2.com/Citizens/FileOpen.aspx?Type=12&ID=1474) (government)
+- Method: `Entered by hand; confirmed against data/authorities/beyond_arenas.csv (id=atl_brookhaven, column how: "A 15-year abatement of half the property tax")`
+
+### `pf_atl_years`: Years of the Hawks' practice-facility tax abatement
+
+- Shown as: 15 (15)
+- Value: 15 count
+- Label: (b)
+- Sources: [Brookhaven Development Authority, minutes of June 22, 2016 (Hawks practice facility bond and abatement)](http://brookhavencityga.iqm2.com/Citizens/FileOpen.aspx?Type=12&ID=1474) (government)
+- Method: `Entered by hand; confirmed against data/authorities/beyond_arenas.csv (id=atl_brookhaven, column how: "A 15-year abatement")`
+
+### `gl_cp`: College Park's money for the arena it built for the Hawks' G League team
+
+- Shown as: $44.8 million ($44.8M)
+- Value: 44.785 usd_m, nominal
+- Label: (b)
+- Sources: [City of College Park, Georgia: comprehensive annual financial report, fiscal year ended June 30, 2018 (Federal Audit Clearinghouse copy)](https://app.fac.gov/dissemination/report/pdf/2018-06-CENSUS-0000201444) (government)
+- Method: `select public_m from beyond_arenas where id = 'gl_college_park'`
+
+### `gl_cp_gf`: Part of College Park's arena money taken from its general fund
+
+- Shown as: $9 million ($9M)
+- Value: 9 usd_m, nominal
+- Label: (b)
+- Sources: [City of College Park, Georgia: comprehensive annual financial report, fiscal year ended June 30, 2018 (Federal Audit Clearinghouse copy)](https://app.fac.gov/dissemination/report/pdf/2018-06-CENSUS-0000201444) (government)
+- Method: `Entered by hand; confirmed against data/authorities/beyond_arenas.csv (id=gl_college_park, column how: "plus $9M from the general fund")`
+
+### `gl_nob`: Noblesville's bonds for the arena that drew the Pacers' G League team
+
+- Shown as: $93.7 million ($93.7M)
+- Value: 93.71 usd_m, nominal; a garage, roads and site work took another $63.69 million
+- Label: (b)
+- Sources: [City of Noblesville, Indiana: annual comprehensive financial report 2024 (State Board of Accounts report 84633A)](https://audit.sboa.in.gov/WebReports/84633A.pdf) (government); [Noblesville woos Mad Ants from Fort Wayne, planning $37M arena](https://www.ibj.com/articles/noblesville-woos-mad-ants-from-fort-wayne-planning-37m-arena) (independent)
+- Method: `select public_m from beyond_arenas where id = 'gl_noblesville'`
+
+### `gl_nob_plan`: Noblesville's arena cost as planned in 2023
+
+- Shown as: $36.5 million ($36.5M)
+- Value: 36.5 usd_m, nominal
+- Label: (c)
+- Sources: [Noblesville woos Mad Ants from Fort Wayne, planning $37M arena](https://www.ibj.com/articles/noblesville-woos-mad-ants-from-fort-wayne-planning-37m-arena) (independent)
+- Method: `Entered by hand; confirmed against data/authorities/beyond_arenas.csv (id=gl_noblesville, column how: "The 2023 plan put the arena at $36.5M")`
+
+### `gl_edi`: Edinburg's bonds for the arena built for the Rockets' G League team
+
+- Shown as: $40.7 million ($40.7M)
+- Value: 40.725 usd_m, nominal
+- Label: (b)
+- Sources: [City of Edinburg, Texas: annual comprehensive financial report, fiscal year ended Sept. 30, 2024](https://cms7files.revize.com/edinburgtx/Finance/Annual%20Reports/Fiscal%20Year%202024.pdf) (government); [Edinburg Tax Increment Reinvestment Zone No. 4: project plan and interlocal agreement (Hidalgo County Commissioners Court packet, July 22, 2025)](https://public.destinyhosted.com/hidaldocs/2025/CC/20250722_5217/100127_Edinburg_TIRZ_%234.pdf) (government)
+- Method: `select public_m from beyond_arenas where id = 'gl_edinburg'`
+
+### `gl_kenner`: Improvements Kenner will repay to the Pelicans' G League team by waiving rent and sharing a ticket fee
+
+- Shown as: $5 million ($5M)
+- Value: 5 usd_m, nominal, about; plus 2 percent interest
+- Label: (b)
+- Sources: [City of Kenner council agenda packet, March 5, 2026 (use agreement with GMB Basketball, LLC for the Pontchartrain Center)](https://www.kenner.la.us/AgendaCenter/ViewFile/Agenda/_03052026-495) (government); [City of Kenner council agenda packet, Feb. 5, 2026 (resolution in support of relocating the Birmingham Squadron to the Pontchartrain Center)](https://www.kenner.la.us/AgendaCenter/ViewFile/Agenda/_02052026-486) (government); [New Orleans Pelicans purchase NBA G League team, will play in renovated Legacy Arena in Birmingham, Alabama](https://www.nba.com/pelicans/news/new-orleans-pelicans-purchase-nba-g-league-team-play-renovated-legacy-arena-birmingham-alabama) (team or league)
+- Method: `select public_m from beyond_arenas where id = 'gl_kenner'`
+
+### `agha_markets`: Metropolitan and micropolitan areas in Agha and Rascher's study of major- and development-league teams and stadiums
+
+- Shown as: 871 (871)
+- Value: 871 count
+- Label: (b)
+- Sources: [Economic Development Effects of Major and Minor League Teams and Stadiums (Nola Agha and Daniel Rascher, Journal of Sports Economics 22(3): 274-294)](https://doi.org/10.1177/1527002520975847) (independent)
+- Method: `Entered by hand; confirmed against data/inputs/research_claims.csv (key=agha_markets, column quote: "across 871 Metropolitan and Micropolitan Statistical Areas")`
+
 ## Datasets behind the charts and tables
 
-- `items`: Every public-money item in the ledger. 196 rows; 178 sources.
-- `item-buckets`: Public money in each item by funding stream. 83 rows; 1 sources.
+- `items`: Every public-money item in the ledger. 197 rows; 189 sources.
+- `item-buckets`: Public money in each item by funding stream. 85 rows; 1 sources.
 - `public-layers`: Public money in the 30 current arenas, by kind. 5 rows; 2 sources. The five parts of the expanded total, and on the first row what the arenas cost to build, public and private money together (cost_2026_m). Building includes Barclays Center's PILOT bonds, which paid for its construction and are repaid with the property tax the arena would otherwise owe. Tax breaks are property-tax exemptions (Madison Square Garden, the United Center's valuation formula); the federal cost of tax-exempt bonds is not included.
-- `rebuild-by-year`: Public money by year, for new arenas and for existing ones. 64 rows; 125 sources. Construction money at the opening year, renovations at the mid-construction year (work still under way at face value, shown in 2026), purchases at the purchase year. binding marks commitments that are signed, such as Oklahoma City's arena under construction.
+- `rebuild-by-year`: Public money by year, for new arenas and for existing ones. 65 rows; 136 sources. Construction money at the opening year, renovations at the mid-construction year (work still under way at face value, shown in 2026), purchases at the purchase year. binding marks commitments that are signed, such as Oklahoma City's arena under construction.
 - `arenas`: The 30 current arenas, public and private money. 30 rows; 91 sources. Private money is construction and renovation spending not paid by the public. Tax breaks are the Barclays Center PILOT bonds and the exemptions counted in the expanded total. The PILOT bonds paid for part of Barclays Center's construction, so its private money is net of them.
 - `arena-map`: Where the public money went, arena by arena. 30 rows; 31 sources. Locations from each arena's Wikipedia article; money from the ledger.
-- `arena-fields`: Notes and sources for each arena's construction, renovations, tax status and lease. 30 rows; 86 sources.
+- `arena-fields`: Notes and sources for each arena's construction, renovations, tax status and lease. 30 rows; 91 sources.
 - `takeovers`: Arenas built mainly with private money that were later bought or rebuilt with public money. 21 rows; 38 sources.
 - `who-pays`: Public capital money by funding stream. 10 rows; 2 sources.
 - `payer-periods`: Public capital money by who mostly pays, before and since 2014. 8 rows; 2 sources. Items are dated as the ledger dates them, construction in the year the arena opened, renovations in the middle year of the work, purchases in the year of the sale and work still under way in 2026. Yearly payments are not included.
-- `households`: Public money in the largest deals, per household in the jurisdictions that pay. 31 rows; 132 sources.
-- `households-local`: Arena money per household where each arena is, adding the share of every government that pays. 24 rows; 132 sources. For a deal paid by several governments, a household in the most local one (city or county) also pays its share of the larger ones, so the amounts add. Assumes each smaller jurisdiction lies inside the larger ones. visitors_share, shared_share and sales_share are the shares of the deal's capital money from hotel and car-rental taxes, from meal and ticket taxes, and from dedicated sales taxes; pending_2026_m is pending money included in the deal (Portland).
+- `households`: Public money in the largest deals, per household in the jurisdictions that pay. 31 rows; 143 sources.
+- `households-local`: Arena money per household where each arena is, adding the share of every government that pays. 24 rows; 143 sources. For a deal paid by several governments, a household in the most local one (city or county) also pays its share of the larger ones, so the amounts add. Assumes each smaller jurisdiction lies inside the larger ones. visitors_share, shared_share and sales_share are the shares of the deal's capital money from hotel and car-rental taxes, from meal and ticket taxes, and from dedicated sales taxes; pending_2026_m is pending money included in the deal (Portland).
 - `uc-bills`: United Center property-tax bills, with and without the 1989 valuation formula. 23 rows; 6 sources. Nominal dollars. 2002-2005 bills computed from the Board of Review value, equalization factor and tax rate; the statute's $1 million minimum applied in 2005-2008.
 - `ongoing`: Yearly public payments to teams or arena operators. 117 rows; 25 sources.
 - `after-kinds`: Public money after the arenas opened, by what it paid for, when it comes due and who approved it. 8 rows; 6 sources. What it paid for (renovation, purchase, ongoing yearly payments, property-tax break), when it comes due (owed under agreements and laws already in place, or a new deal) and who approved it (voters or officials), from the view after_items; largest lists the three arenas with the most in each part.
-- `after-by-arena`: Each arena's public money after it opened, by kind, against the public money that built it. 17 rows; 69 sources. After opening means renovations, purchases, yearly payments and property-tax breaks; building money includes Barclays Center's PILOT bonds, as in the bill. more_after marks arenas where the public has paid more since opening than it did to build them.
+- `after-by-arena`: Each arena's public money after it opened, by kind, against the public money that built it. 17 rows; 71 sources. After opening means renovations, purchases, yearly payments and property-tax breaks; building money includes Barclays Center's PILOT bonds, as in the bill. more_after marks arenas where the public has paid more since opening than it did to build them.
 - `recurring-by-year`: Yearly payments to teams and arena operators and property-tax breaks, by year. 170 rows; 5 sources. Through 2025, the last full year in the records. Madison Square Garden's exemption for fiscal 1984-2023 is read from the bars of the Independent Budget Office's chart and scaled to its stated total; fiscal 2024 and 2025 are the Department of Finance's values. The United Center's formula is counted in the year each tax bill was paid. Repairs and renovation money are counted by project, not by year, and are not included.
 - `payment-terms`: Public payments under deals and laws in force, and the years they run. 9 rows; 19 sources. Entered by hand from each agreement, audit, budget or report named in its sources (data/authorities/payment_terms.csv); amounts as the documents state them, in the dollars of their day. A blank end year means the payment has no end date.
 - `las-vegas-venues`: Stadiums and arenas in Las Vegas, what they cost and what the public put in. 4 rows; 13 sources. Entered by hand from the documents named in each row (data/authorities/las_vegas_venues.csv). Allegiant Stadium's cost and public money convert to 2026 dollars at its opening year (2020) and T-Mobile Arena's at 2016; the ballpark under construction and the proposed NBA arena stay at face value. The ballpark's public figure is the cap in the 2023 law, not money paid out; the NBA arena's cost is a press report of what the winning group would spend, and no public money has been asked for.
-- `threats`: Relocation threats and what followed. 51 rows; 133 sources.
+- `beyond-arenas`: Public money for team practice facilities and G League arenas, outside the arena totals. 14 rows; 31 sources. Entered by hand from the documents named in each row (data/authorities/beyond_arenas.csv). Building money converts to 2026 dollars at the opening year; tax credits, tax abatements and tax-increment repayments paid over many years, and money for buildings still planned, stay at face value. Rows without a public amount (land sold or leased for a nominal price) are listed but not added up. None of this money is in the 30-arena totals.
+- `threats`: Relocation threats and what followed. 51 rows; 141 sources.
 - `threat-deals`: Deals compared, with and without a prior threat. 22 rows; 2 sources. Public money at the deal year in 2025 dollars from compare.py, converted to 2026 dollars.
 - `left-behind`: Cities that kept paying after a team left. 9 rows; 19 sources.
-- `leases`: When each arena lease ends, and what leaving costs. 30 rows; 63 sources.
-- `projects`: New arenas, districts and pending deals. 10 rows; 45 sources.
+- `leases`: When each arena lease ends, and what leaving costs. 30 rows; 68 sources.
+- `projects`: New arenas, districts and pending deals. 10 rows; 51 sources.
 - `slc-monthly`: Salt Lake City's arena sales tax, monthly distributions. 21 rows; 1 sources. Final distributions from the Utah State Tax Commission's monthly reports (Salt Lake City, code 18122).
 - `wcd-annual`: Wisconsin Center District taxes by source. 5 rows; 2 sources.
 - `fed-bonds`: Federal cost of tax-exempt arena bonds, by issue. 17 rows; 3 sources. New money for the arena only; refundings, taxable issues and the district's share of Salt Lake City's 2025 issue are left out. Present value at issue of the federal income tax lost on the bonds' interest at a 28 percent marginal rate, in the dollars the par is stated in (2014 for the issues from Gayer, Drukker and Gold's Table 3), then in 2026 dollars. For the seven issues in their data, their published values, computed from each issue's redemption schedule; for later issues, an approximation that charges interest on the full par for 30 years and so probably overstates the cost (it ran 13.8 percent above their values on their seven issues).

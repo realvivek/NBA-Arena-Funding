@@ -3,8 +3,12 @@
  "title": "New arenas, districts and pending deals",
  "sources": [
   "ledger",
+  "dallascityhall-entertainment-district-termsheet",
+  "dallascityhall-entertainment-district-faqs",
+  "cityofdallas-4999-a-city-council-26-12-01-council-agenda",
+  "dallastx-transcript",
+  "dart-dallas-mavericks-to-move-downtown-putting-transi",
   "wtop-dallas-mavericks-have-deal-for-arena-site-that-w",
-  "dmagazine-the-one-post-you-need-to-read-about-the-mavs-goi",
   "fox4-mavericks-begin-zoning-valley-view",
   "click2houston-harris-county-approves-180m-toyota-center",
   "stadiumjourney-toyota-center-gets-approval-for-180-million-r",
@@ -43,6 +47,8 @@
   "expressnews-bond-appointments-2026-10-19",
   "expressnews-442m-bond-2026-09-30",
   "news4sa-spurs-garages-state-road-money",
+  "tpr-city-council-came-together-to-shape-2027-bond-va",
+  "sports-ut-approves-selling-land-spurs-173159369",
   "utah-pmn",
   "bondbuyer-new-issuer-will-sell-bonds-for-salt-lake-city-ar",
   "dccouncil-4-2-24-arena-funding-memo",
@@ -71,22 +77,26 @@
  "rows": [
   {
    "team": "DAL",
-   "arena": "Mavericks planned arena (Valley View site)",
+   "arena": "Mavericks downtown arena (Dec. 2026 term sheet)",
    "city": "Dallas, TX",
-   "opened": "2031-32 season (target)",
-   "owner": "TBD",
+   "opened": "August 2032 (target; first phase due Aug 1 2032)",
+   "owner": "City of Dallas or a city local government corporation (planned: the team may convey the arena for $100)",
    "row_type": "project",
-   "construction_cost_nominal_m": null,
-   "construction_cost_label": null,
-   "public_construction_nominal_m": 0.0,
-   "public_renovation_pending_nominal_m": null,
+   "construction_cost_nominal_m": 2048.0,
+   "construction_cost_label": "b",
+   "public_construction_nominal_m": null,
+   "public_renovation_pending_nominal_m": 885.0,
    "private_construction_nominal_m": null,
-   "public_construction_notes": "Preliminary agreement on 104 acres of the former Valley View Mall site, about 10 miles north of downtown, for an arena to open by 2031, when the American Airlines Center lease expires (AP via WTOP, June 1 2026); no public financing deal reported. A D Magazine post read earlier reported that Legends was hired as owner's representative and that the site lies in the Mall Area Redevelopment TIF district; it could not be re-read on Oct. 17 2026 (403). The team began the rezoning process in September 2026 (FOX 4, Sept 9 2026); no public financing request reported as of Oct 22 2026.",
-   "lease_terms": "AAC lease ends 2031",
-   "notes_and_gaps": "Status: planned (no financing deal)",
+   "public_construction_notes": "No binding public money yet: the council authorized agreements under a non-binding term sheet (Dec 1 2026). Pending: City $885M \"in Up-Front Funds\" under a non-binding term sheet: \"Approximately $300 million of the Up-Front Funds will be used for Infrastructure and the balance will be invested in the Arena\" (p.6); from the Sports Arena and Downtown Connection TIF districts and \"other\" sources the city will identify, of which $85M is DART General Mobility Program money (DART, b) -> tif 800 + sales 85 (DART money is transit sales tax returned to the city); the term sheet says none of the sources affects the general fund, raises taxes or needs voter approval. On Dec 1 2026 the council voted 15-0 (special called meeting, item 26-3648A) to let the city manager negotiate and execute the agreements, with the term sheet attached and material changes returning to council (transcript, unofficial; final resolution not yet posted). The financing plan needs separate council approval; agreements and financing plans are due by July 1 2027 and the money by Oct 1 2027 (term sheet pp.4-5; FAQ). No split between the two TIFs, no bonds or pay-as-you-go structure and no Dallas County role published. Also unpriced: city land conveyed \"for nominal consideration\", the site delivered cleared \"at its own cost\" (convention center Halls A-C, Memorial Auditorium), a sales-tax exemption on construction materials, up to 30% of eligible water infrastructure, and the arena deeded to the city for $100 so that it is \"exempt from ad valorem taxes\". The city calls its share \"approximately 27%\" of the $3.235B project; of the first phase ($2.406B: arena, parking, site work, plaza) it is 36.8% (a). The Mavericks pay the rest and all overruns. Before this, the team held options on 104 acres of the former Valley View Mall site (AP via WTOP, June 1 2026) and began rezoning there (FOX 4, Sept 9 2026); the city says the team chose downtown \"instead of at the mall site\" (press release); no document ends the Valley View options",
+   "lease_terms": "Arena Lease at $100 a year until 30 days after the 30th complete NBA season after completion, with four five-season extensions (term sheet); non-relocation for the lease term; the team may buy the arena at the end for $150M less its operating and capital spending, not less than $1; AAC lease ends 2031 (the city expects the team there through 2031-32)",
+   "notes_and_gaps": "Status: pending",
    "sources": [
+    "dallascityhall-entertainment-district-termsheet",
+    "dallascityhall-entertainment-district-faqs",
+    "cityofdallas-4999-a-city-council-26-12-01-council-agenda",
+    "dallastx-transcript",
+    "dart-dallas-mavericks-to-move-downtown-putting-transi",
     "wtop-dallas-mavericks-have-deal-for-arena-site-that-w",
-    "dmagazine-the-one-post-you-need-to-read-about-the-mavs-goi",
     "fox4-mavericks-begin-zoning-valley-view"
    ]
   },
@@ -122,7 +132,7 @@
    "public_construction_nominal_m": 80.0,
    "public_renovation_pending_nominal_m": 470.0,
    "private_construction_nominal_m": 0.0,
-   "public_construction_notes": "Included in MEM row. Pending: held until a long-term lease is signed; the Oct. 8, 2026 Sports Authority agenda lists a construction manager agreement and a funding-agreement amendment, and press reports their approval; lease unsigned as of Oct. 22, 2026",
+   "public_construction_notes": "Included in MEM row. Pending: held until a long-term lease is signed; the Oct. 8, 2026 Sports Authority agenda lists a construction manager agreement and a funding-agreement amendment, and press reports their approval; lease unsigned as of Nov. 16, 2026 (the Grizzlies \"continue to negotiate a long-term lease\", \"But that has yet to happen\": Commercial Appeal via Yahoo, Nov 16 2026, https://sports.yahoo.com/articles/memphis-basketball-lease-grizzlies-fedexforum-231256840.html)",
    "lease_terms": "current lease to 2029",
    "notes_and_gaps": "Status: partly binding",
    "sources": [
@@ -236,7 +246,7 @@
    "public_construction_nominal_m": 311.0,
    "public_renovation_pending_nominal_m": 549.0,
    "private_construction_nominal_m": 500.0,
-   "public_construction_notes": "Bexar County Prop B (Nov 2025, 52.1%): venue tax (hotel 1.75%->2% + 5% car rental) up to $311M or 25% of the cost, whichever is lower (KSAT). Pending: City up to $489M under a non-binding term sheet (Aug 2025, 7-4): the lesser of 38% of the arena cost or $489M (s.2c), expected to be funded in 2028 and conditional on voter passage of a city bond program for the first phase of transportation and pedestrian infrastructure (Financing Addendum, Attachment III); the city's share of district roads and sidewalks for its 2027 bond is now estimated at $35M, about 20% of $175M of projects with the state transportation department assumed to pay 80%, down from $250M a year earlier (San Antonio Report via TPR, Oct 5 2026; not counted); council declined on Aug 17 2026 (5-6) to put the $489M to voters in Nov 2026; separately, council approved Sept 10 2026 up to $60M of Midtown TIRZ debt to buy the 13-acre arena site (more than $115M with financing; final financing plan to return to council; KSAT, TPR); city staff recommended Oct 14 2026 a $442M 2027 general-obligation bond, for a May 2027 vote, that includes the $35M (San Antonio Current, Oct 15 2026); the mayor's alternative leaves out bond money for arena infrastructure (Express-News, Oct 19 2026), and the city manager said a failed bond would force the city to \"reexamine the deal\" (Express-News, Sept 30 2026); the Spurs say they will build 1,500 parking spaces in garages on the site and that the state transportation department would pay $80M of road work if the bond passes (News 4 San Antonio, Oct 20 2026; the Express-News reported a request to match $21M of city money); definitive agreements targeted by the end of December 2026 (a city official, TPR June 17 2026; the term sheet sets no deadline), not signed as of Oct 22 2026",
+   "public_construction_notes": "Bexar County Prop B (Nov 2025, 52.1%): venue tax (hotel 1.75%->2% + 5% car rental) up to $311M or 25% of the cost, whichever is lower (KSAT). Pending: City up to $489M under a non-binding term sheet (Aug 2025, 7-4): the lesser of 38% of the arena cost or $489M (s.2c), expected to be funded in 2028 and conditional on voter passage of a city bond program for the first phase of transportation and pedestrian infrastructure (Financing Addendum, Attachment III); the city's share of district roads and sidewalks for its 2027 bond is now estimated at $35M, about 20% of $175M of projects with the state transportation department assumed to pay 80%, down from $250M a year earlier (San Antonio Report via TPR, Oct 5 2026; not counted); council declined on Aug 17 2026 (5-6) to put the $489M to voters in Nov 2026; separately, council approved Sept 10 2026 up to $60M of Midtown TIRZ debt to buy the 13-acre arena site (more than $115M with financing; final financing plan to return to council; KSAT, TPR); city staff recommended Oct 14 2026 a $442M 2027 general-obligation bond, for a May 2027 vote, that includes the $35M (San Antonio Current, Oct 15 2026); the mayor's alternative left out bond money for arena infrastructure (Express-News, Oct 19 2026), but on Oct 29 2026 the council voted down his proposal to split the $35M into a separate bond (TPR, Oct 30 2026), and the city manager said a failed bond would force the city to \"reexamine the deal\" (Express-News, Sept 30 2026); the UT Board of Regents cleared the sale of the 13.59-acre site to the city on Nov 19 2026, which the city plans to pay for with nearly $116M from the Midtown TIRZ, up to $60M for the land and $55.7M of financing costs (Express-News via Yahoo, Nov 19 2026); the Spurs say they will build 1,500 parking spaces in garages on the site and that the state transportation department would pay $80M of road work if the bond passes (News 4 San Antonio, Oct 20 2026; the Express-News reported a request to match $21M of city money); definitive agreements targeted by the end of December 2026 (a city official, TPR June 17 2026; the term sheet sets no deadline), not signed as of Dec 3 2026; they require council approval (Express-News, Nov 19 2026)",
    "lease_terms": "30-yr non-relocation in non-binding term sheet",
    "notes_and_gaps": "Status: voter-approved (county) / pending (city)",
    "sources": [
@@ -250,7 +260,9 @@
     "sacurrent-council-weighs-property-tax-bond-2026",
     "expressnews-bond-appointments-2026-10-19",
     "expressnews-442m-bond-2026-09-30",
-    "news4sa-spurs-garages-state-road-money"
+    "news4sa-spurs-garages-state-road-money",
+    "tpr-city-council-came-together-to-shape-2027-bond-va",
+    "sports-ut-approves-selling-land-spurs-173159369"
    ]
   },
   {

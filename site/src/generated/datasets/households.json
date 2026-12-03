@@ -39,6 +39,14 @@
   "wfyi-city-officials-indiana-pacers-sign-deal-to-keep",
   "cityofsacramento-2015-lease-revenue-bonds-series-2015-g1c",
   "sacramento-acfr-fy2021",
+  "carolinajournal-on-world-class-chumps",
+  "espn-nba",
+  "lgreports-charlotte",
+  "wfae-charlotte-spend-33-5-million-on-arena-for-hornet",
+  "charlottenc-charlottenc",
+  "charlottenc-charlottenc-2",
+  "wbtv-charlotte-city-council-approves-275-million-spec",
+  "hochtief-turner-completes-spectrum-center-renovation",
   "occompt-occompt",
   "occompt-occompt-2",
   "oppaga-15-01",
@@ -46,12 +54,6 @@
   "leg-other",
   "leg-031209-agenda",
   "lrl-target",
-  "carolinajournal-on-world-class-chumps",
-  "espn-nba",
-  "lgreports-charlotte",
-  "wfae-charlotte-spend-33-5-million-on-arena-for-hornet",
-  "wbtv-charlotte-city-council-approves-275-million-spec",
-  "hochtief-turner-completes-spectrum-center-renovation",
   "degc-ugd-3",
   "law-sfr-v13-nba",
   "bondbuyer-bond-financed-philips-arena-set-to-lose-nhls-atl",
@@ -81,6 +83,8 @@
   "expressnews-bond-appointments-2026-10-19",
   "expressnews-442m-bond-2026-09-30",
   "news4sa-spurs-garages-state-road-money",
+  "tpr-city-council-came-together-to-shape-2027-bond-va",
+  "sports-ut-approves-selling-land-spurs-173159369",
   "bexar-adid-1520",
   "ohioauditor-gateway-economic-development-corporation-of-grea",
   "ohioauditor-auditsearch",
@@ -103,6 +107,13 @@
   "si-phoenix-city-council-approves-suns-arena-rennova",
   "hillwood-at-the-center-of-something-on-the-rise-5-years-o",
   "bondbuyer-dallas-to-retire-final-piece-of-arena-debt-16-ye",
+  "dallascityhall-entertainment-district-termsheet",
+  "dallascityhall-entertainment-district-faqs",
+  "cityofdallas-4999-a-city-council-26-12-01-council-agenda",
+  "dallastx-transcript",
+  "dart-dallas-mavericks-to-move-downtown-putting-transi",
+  "wtop-dallas-mavericks-have-deal-for-arena-site-that-w",
+  "fox4-mavericks-begin-zoning-valley-view",
   "miamidadeig-ig11-34finalbasketball",
   "miaminewtimes-the-heats-hot-air-6356397",
   "wiki-smoothie-king-center",
@@ -253,6 +264,27 @@
    ]
   },
   {
+   "team": "CHA",
+   "deal": "Spectrum Center (2005, 2014, 2024-25)",
+   "amount_2026_m": 590.396293,
+   "geo_id": "16000US3712000",
+   "jurisdiction": "Charlotte, NC",
+   "households": 381274,
+   "share": 1.0,
+   "per_household_2026": 1548.48,
+   "note": "City of Charlotte hotel/car-rental taxes",
+   "sources": [
+    "carolinajournal-on-world-class-chumps",
+    "espn-nba",
+    "lgreports-charlotte",
+    "wfae-charlotte-spend-33-5-million-on-arena-for-hornet",
+    "charlottenc-charlottenc",
+    "charlottenc-charlottenc-2",
+    "wbtv-charlotte-city-council-approves-275-million-spec",
+    "hochtief-turner-completes-spectrum-center-renovation"
+   ]
+  },
+  {
    "team": "ORL",
    "deal": "Kia Center (2010 build + 2025 renovation)",
    "amount_2026_m": 861.764504,
@@ -285,25 +317,6 @@
     "leg-031209-agenda",
     "lrl-target",
     "oregon-moda-center-arena-comparable-structure-overview"
-   ]
-  },
-  {
-   "team": "CHA",
-   "deal": "Spectrum Center (2005, 2014, 2024-25)",
-   "amount_2026_m": 559.491253,
-   "geo_id": "16000US3712000",
-   "jurisdiction": "Charlotte, NC",
-   "households": 381274,
-   "share": 1.0,
-   "per_household_2026": 1467.43,
-   "note": "City of Charlotte hotel/car-rental taxes",
-   "sources": [
-    "carolinajournal-on-world-class-chumps",
-    "espn-nba",
-    "lgreports-charlotte",
-    "wfae-charlotte-spend-33-5-million-on-arena-for-hornet",
-    "wbtv-charlotte-city-council-approves-275-million-spec",
-    "hochtief-turner-completes-spectrum-center-renovation"
    ]
   },
   {
@@ -385,6 +398,8 @@
     "expressnews-bond-appointments-2026-10-19",
     "expressnews-442m-bond-2026-09-30",
     "news4sa-spurs-garages-state-road-money",
+    "tpr-city-council-came-together-to-shape-2027-bond-va",
+    "sports-ut-approves-selling-land-spurs-173159369",
     "bexar-adid-1520"
    ]
   },
@@ -472,7 +487,14 @@
    "note": "City of Dallas hotel and car-rental taxes, paid mostly by visitors",
    "sources": [
     "hillwood-at-the-center-of-something-on-the-rise-5-years-o",
-    "bondbuyer-dallas-to-retire-final-piece-of-arena-debt-16-ye"
+    "bondbuyer-dallas-to-retire-final-piece-of-arena-debt-16-ye",
+    "dallascityhall-entertainment-district-termsheet",
+    "dallascityhall-entertainment-district-faqs",
+    "cityofdallas-4999-a-city-council-26-12-01-council-agenda",
+    "dallastx-transcript",
+    "dart-dallas-mavericks-to-move-downtown-putting-transi",
+    "wtop-dallas-mavericks-have-deal-for-arena-site-that-w",
+    "fox4-mavericks-begin-zoning-valley-view"
    ]
   },
   {

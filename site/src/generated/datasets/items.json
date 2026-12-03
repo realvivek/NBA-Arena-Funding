@@ -22,6 +22,8 @@
   "espn-nba",
   "lgreports-charlotte",
   "wfae-charlotte-spend-33-5-million-on-arena-for-hornet",
+  "charlottenc-charlottenc",
+  "charlottenc-charlottenc-2",
   "wbtv-charlotte-city-council-approves-275-million-spec",
   "hochtief-turner-completes-spectrum-center-renovation",
   "charlottenc-adopted-fy-2027-budget-print",
@@ -34,6 +36,13 @@
   "hillwood-at-the-center-of-something-on-the-rise-5-years-o",
   "bondbuyer-dallas-to-retire-final-piece-of-arena-debt-16-ye",
   "upi-report-dallas-building-costiest-sports-arena",
+  "dallascityhall-entertainment-district-termsheet",
+  "dallascityhall-entertainment-district-faqs",
+  "cityofdallas-4999-a-city-council-26-12-01-council-agenda",
+  "dallastx-transcript",
+  "dart-dallas-mavericks-to-move-downtown-putting-transi",
+  "wtop-dallas-mavericks-have-deal-for-arena-site-that-w",
+  "fox4-mavericks-begin-zoning-valley-view",
   "renewdenver-pepsi-center",
   "sec-0001047469-98-001379",
   "sec-0000927356-99-000502",
@@ -163,6 +172,8 @@
   "expressnews-bond-appointments-2026-10-19",
   "expressnews-442m-bond-2026-09-30",
   "news4sa-spurs-garages-state-road-money",
+  "tpr-city-council-came-together-to-shape-2027-bond-va",
+  "sports-ut-approves-selling-land-spurs-173159369",
   "scotiabankarena-history",
   "nsnews-a-look-at-torontos-scotiabank-arena-as-it-underg",
   "ksl-salt-lake-city-approves-new-delta-center-lease-t",
@@ -379,19 +390,21 @@
    "team": "CHA",
    "item_id": "CHA-renovation-2",
    "kind": "renovation",
-   "description": "2024-25 renovation (arena portion, approved 2022)",
+   "description": "2024-25 renovation (arena portion, approved 2022, revised 2024)",
    "year": 2025,
    "status": "completed",
    "core": true,
-   "spending_nominal_m": 215.0,
-   "public_nominal_m": 215.0,
+   "spending_nominal_m": 245.0,
+   "public_nominal_m": 245.0,
    "cpi_factor": 1.030168,
-   "spending_2026_m": 221.486119,
-   "public_2026_m": 221.486119,
-   "cost_label": "c",
-   "public_label": "c",
-   "note": "City $215M arena + $60M practice facility (excluded: not the arena); hotel/rental-car tax-backed COPs ($110M 2023 per press). Council vote 10-1, June 13 2022 (WBTV June 14 2022). Work done in two off-seasons, May-Sept 2024 and May-Sept 2025, finished Oct 2025 (Turner release)",
+   "spending_2026_m": 252.391159,
+   "public_2026_m": 252.391159,
+   "cost_label": "b/c",
+   "public_label": "b/c",
+   "note": "City $215M arena + $60M practice facility approved June 13 2022, 10-1 (WBTV June 14 2022, c); on Mar 25 2024 the council approved a revision moving $30M of the practice-facility money to new work in the arena: arena $245M, practice facility $30M, total still $275M (b, staff presentation Feb 26 2024 and budget ordinance, item 15-22457); the practice facility is excluded (not the arena). Tourism-tax-backed certificates of participation ($110M in 2023 per press). The Hornets pay overruns (amount not reported). Work done in two off-seasons, May-Sept 2024 and May-Sept 2025, finished Oct 2025 (Turner release). Until Dec 3 2026 the ledger counted the 2022 split, $215M",
    "sources": [
+    "charlottenc-charlottenc",
+    "charlottenc-charlottenc-2",
     "wbtv-charlotte-city-council-approves-275-million-spec",
     "hochtief-turner-completes-spectrum-center-renovation"
    ]
@@ -600,6 +613,32 @@
     "hillwood-at-the-center-of-something-on-the-rise-5-years-o",
     "bondbuyer-dallas-to-retire-final-piece-of-arena-debt-16-ye",
     "upi-report-dallas-building-costiest-sports-arena"
+   ]
+  },
+  {
+   "team": "DAL",
+   "item_id": "DAL-project-pending",
+   "kind": "project",
+   "description": "Mavericks downtown arena (Dec. 2026 term sheet)",
+   "year": 2026,
+   "status": "pending",
+   "core": false,
+   "spending_nominal_m": 885.0,
+   "public_nominal_m": 885.0,
+   "cpi_factor": 1.0,
+   "spending_2026_m": 885.0,
+   "public_2026_m": 885.0,
+   "cost_label": "b",
+   "public_label": "b",
+   "note": "City $885M \"in Up-Front Funds\" under a non-binding term sheet: \"Approximately $300 million of the Up-Front Funds will be used for Infrastructure and the balance will be invested in the Arena\" (p.6); from the Sports Arena and Downtown Connection TIF districts and \"other\" sources the city will identify, of which $85M is DART General Mobility Program money (DART, b) -> tif 800 + sales 85 (DART money is transit sales tax returned to the city); the term sheet says none of the sources affects the general fund, raises taxes or needs voter approval. On Dec 1 2026 the council voted 15-0 (special called meeting, item 26-3648A) to let the city manager negotiate and execute the agreements, with the term sheet attached and material changes returning to council (transcript, unofficial; final resolution not yet posted). The financing plan needs separate council approval; agreements and financing plans are due by July 1 2027 and the money by Oct 1 2027 (term sheet pp.4-5; FAQ). No split between the two TIFs, no bonds or pay-as-you-go structure and no Dallas County role published. Also unpriced: city land conveyed \"for nominal consideration\", the site delivered cleared \"at its own cost\" (convention center Halls A-C, Memorial Auditorium), a sales-tax exemption on construction materials, up to 30% of eligible water infrastructure, and the arena deeded to the city for $100 so that it is \"exempt from ad valorem taxes\". The city calls its share \"approximately 27%\" of the $3.235B project; of the first phase ($2.406B: arena, parking, site work, plaza) it is 36.8% (a). The Mavericks pay the rest and all overruns. Before this, the team held options on 104 acres of the former Valley View Mall site (AP via WTOP, June 1 2026) and began rezoning there (FOX 4, Sept 9 2026); the city says the team chose downtown \"instead of at the mall site\" (press release); no document ends the Valley View options",
+   "sources": [
+    "dallascityhall-entertainment-district-termsheet",
+    "dallascityhall-entertainment-district-faqs",
+    "cityofdallas-4999-a-city-council-26-12-01-council-agenda",
+    "dallastx-transcript",
+    "dart-dallas-mavericks-to-move-downtown-putting-transi",
+    "wtop-dallas-mavericks-have-deal-for-arena-site-that-w",
+    "fox4-mavericks-begin-zoning-valley-view"
    ]
   },
   {
@@ -4266,7 +4305,9 @@
     "sacurrent-council-weighs-property-tax-bond-2026",
     "expressnews-bond-appointments-2026-10-19",
     "expressnews-442m-bond-2026-09-30",
-    "news4sa-spurs-garages-state-road-money"
+    "news4sa-spurs-garages-state-road-money",
+    "tpr-city-council-came-together-to-shape-2027-bond-va",
+    "sports-ut-approves-selling-land-spurs-173159369"
    ]
   },
   {
@@ -4284,7 +4325,7 @@
    "public_2026_m": 549.0,
    "cost_label": "c",
    "public_label": "c",
-   "note": "City up to $489M under a non-binding term sheet (Aug 2025, 7-4): the lesser of 38% of the arena cost or $489M (s.2c), expected to be funded in 2028 and conditional on voter passage of a city bond program for the first phase of transportation and pedestrian infrastructure (Financing Addendum, Attachment III); the city's share of district roads and sidewalks for its 2027 bond is now estimated at $35M, about 20% of $175M of projects with the state transportation department assumed to pay 80%, down from $250M a year earlier (San Antonio Report via TPR, Oct 5 2026; not counted); council declined on Aug 17 2026 (5-6) to put the $489M to voters in Nov 2026; separately, council approved Sept 10 2026 up to $60M of Midtown TIRZ debt to buy the 13-acre arena site (more than $115M with financing; final financing plan to return to council; KSAT, TPR); city staff recommended Oct 14 2026 a $442M 2027 general-obligation bond, for a May 2027 vote, that includes the $35M (San Antonio Current, Oct 15 2026); the mayor's alternative leaves out bond money for arena infrastructure (Express-News, Oct 19 2026), and the city manager said a failed bond would force the city to \"reexamine the deal\" (Express-News, Sept 30 2026); the Spurs say they will build 1,500 parking spaces in garages on the site and that the state transportation department would pay $80M of road work if the bond passes (News 4 San Antonio, Oct 20 2026; the Express-News reported a request to match $21M of city money); definitive agreements targeted by the end of December 2026 (a city official, TPR June 17 2026; the term sheet sets no deadline), not signed as of Oct 22 2026",
+   "note": "City up to $489M under a non-binding term sheet (Aug 2025, 7-4): the lesser of 38% of the arena cost or $489M (s.2c), expected to be funded in 2028 and conditional on voter passage of a city bond program for the first phase of transportation and pedestrian infrastructure (Financing Addendum, Attachment III); the city's share of district roads and sidewalks for its 2027 bond is now estimated at $35M, about 20% of $175M of projects with the state transportation department assumed to pay 80%, down from $250M a year earlier (San Antonio Report via TPR, Oct 5 2026; not counted); council declined on Aug 17 2026 (5-6) to put the $489M to voters in Nov 2026; separately, council approved Sept 10 2026 up to $60M of Midtown TIRZ debt to buy the 13-acre arena site (more than $115M with financing; final financing plan to return to council; KSAT, TPR); city staff recommended Oct 14 2026 a $442M 2027 general-obligation bond, for a May 2027 vote, that includes the $35M (San Antonio Current, Oct 15 2026); the mayor's alternative left out bond money for arena infrastructure (Express-News, Oct 19 2026), but on Oct 29 2026 the council voted down his proposal to split the $35M into a separate bond (TPR, Oct 30 2026), and the city manager said a failed bond would force the city to \"reexamine the deal\" (Express-News, Sept 30 2026); the UT Board of Regents cleared the sale of the 13.59-acre site to the city on Nov 19 2026, which the city plans to pay for with nearly $116M from the Midtown TIRZ, up to $60M for the land and $55.7M of financing costs (Express-News via Yahoo, Nov 19 2026); the Spurs say they will build 1,500 parking spaces in garages on the site and that the state transportation department would pay $80M of road work if the bond passes (News 4 San Antonio, Oct 20 2026; the Express-News reported a request to match $21M of city money); definitive agreements targeted by the end of December 2026 (a city official, TPR June 17 2026; the term sheet sets no deadline), not signed as of Dec 3 2026; they require council approval (Express-News, Nov 19 2026)",
    "sources": [
     "ksat-results-props-a-and-b-for-coliseum-complex-downt",
     "ksat-san-antonio-city-council-bats-down-2nd-arena-fun",
@@ -4294,7 +4335,9 @@
     "sacurrent-council-weighs-property-tax-bond-2026",
     "expressnews-bond-appointments-2026-10-19",
     "expressnews-442m-bond-2026-09-30",
-    "news4sa-spurs-garages-state-road-money"
+    "news4sa-spurs-garages-state-road-money",
+    "tpr-city-council-came-together-to-shape-2027-bond-va",
+    "sports-ut-approves-selling-land-spurs-173159369"
    ]
   },
   {

@@ -87,6 +87,8 @@
   "portland-2024-annual-comprehensive-financial-report",
   "wweek-proposed-city-purchase-of-moda-center-would-trig",
   "kutakrock-kutak-rock-lead-counsel-for-capital-one-arena",
+  "charlottenc-charlottenc",
+  "charlottenc-charlottenc-2",
   "wbtv-charlotte-city-council-approves-275-million-spec",
   "hochtief-turner-completes-spectrum-center-renovation",
   "utah-pmn",
@@ -110,6 +112,13 @@
   "slc-slc-acfr-06-30-2025",
   "dccouncil-4-2-24-arena-funding-memo",
   "wtop-take-a-look-at-the-newest-renderings-of-the-capi",
+  "dallascityhall-entertainment-district-termsheet",
+  "dallascityhall-entertainment-district-faqs",
+  "cityofdallas-4999-a-city-council-26-12-01-council-agenda",
+  "dallastx-transcript",
+  "dart-dallas-mavericks-to-move-downtown-putting-transi",
+  "wtop-dallas-mavericks-have-deal-for-arena-site-that-w",
+  "fox4-mavericks-begin-zoning-valley-view",
   "okc-city-council-approves-letter-of-intent-with-the",
   "bondbuyer-financing-team-in-place-for-oklahoma-city-arena",
   "kutakrock-kutak-rock-tax-counsel-disclosure-counsel",
@@ -126,7 +135,9 @@
   "sacurrent-council-weighs-property-tax-bond-2026",
   "expressnews-bond-appointments-2026-10-19",
   "expressnews-442m-bond-2026-09-30",
-  "news4sa-spurs-garages-state-road-money"
+  "news4sa-spurs-garages-state-road-money",
+  "tpr-city-council-came-together-to-shape-2027-bond-va",
+  "sports-ut-approves-selling-land-spurs-173159369"
  ],
  "base_sources": [
   "ledger",
@@ -837,13 +848,15 @@
    "year": 2025,
    "team": "CHA",
    "item_id": "CHA-renovation-2",
-   "description": "2024-25 renovation (arena portion, approved 2022)",
+   "description": "2024-25 renovation (arena portion, approved 2022, revised 2024)",
    "kind": "renovation",
    "category": "existing",
    "status": "counted",
    "binding": false,
-   "public_2026_m": 221.486119,
+   "public_2026_m": 252.391159,
    "sources": [
+    "charlottenc-charlottenc",
+    "charlottenc-charlottenc-2",
     "wbtv-charlotte-city-council-approves-275-million-spec",
     "hochtief-turner-completes-spectrum-center-renovation"
    ]
@@ -1077,6 +1090,26 @@
   },
   {
    "year": 2026,
+   "team": "DAL",
+   "item_id": "DAL-project-pending",
+   "description": "Mavericks downtown arena (Dec. 2026 term sheet)",
+   "kind": "project",
+   "category": "new_unopened",
+   "status": "pending",
+   "binding": false,
+   "public_2026_m": 885.0,
+   "sources": [
+    "dallascityhall-entertainment-district-termsheet",
+    "dallascityhall-entertainment-district-faqs",
+    "cityofdallas-4999-a-city-council-26-12-01-council-agenda",
+    "dallastx-transcript",
+    "dart-dallas-mavericks-to-move-downtown-putting-transi",
+    "wtop-dallas-mavericks-have-deal-for-arena-site-that-w",
+    "fox4-mavericks-begin-zoning-valley-view"
+   ]
+  },
+  {
+   "year": 2026,
    "team": "OKC",
    "item_id": "OKC-project",
    "description": "New Oklahoma City arena (Continental Coliseum, Paycom Center replacement)",
@@ -1115,7 +1148,9 @@
     "sacurrent-council-weighs-property-tax-bond-2026",
     "expressnews-bond-appointments-2026-10-19",
     "expressnews-442m-bond-2026-09-30",
-    "news4sa-spurs-garages-state-road-money"
+    "news4sa-spurs-garages-state-road-money",
+    "tpr-city-council-came-together-to-shape-2027-bond-va",
+    "sports-ut-approves-selling-land-spurs-173159369"
    ]
   },
   {
@@ -1137,7 +1172,9 @@
     "sacurrent-council-weighs-property-tax-bond-2026",
     "expressnews-bond-appointments-2026-10-19",
     "expressnews-442m-bond-2026-09-30",
-    "news4sa-spurs-garages-state-road-money"
+    "news4sa-spurs-garages-state-road-money",
+    "tpr-city-council-came-together-to-shape-2027-bond-va",
+    "sports-ut-approves-selling-land-spurs-173159369"
    ]
   }
  ],

@@ -26,6 +26,7 @@ import AfterOpen from './charts/AfterOpen.svelte';
 import Recurring from './charts/Recurring.svelte';
 import Commitments from './charts/Commitments.svelte';
 import LasVegas from './charts/LasVegas.svelte';
+import Beyond from './charts/Beyond.svelte';
 import { dataset } from '../lib/data';
 import * as T from '../lib/tables';
 import { plain } from '../lib/copy';
@@ -66,6 +67,7 @@ const REG: Record<string, { C: any; data: string; table: (rows: any[]) => any; p
   recurring: { C: Recurring, data: 'recurring-by-year', table: T.recurringTable },
   commitments: { C: Commitments, data: 'payment-terms', table: T.commitmentsTable },
   lasvegas: { C: LasVegas, data: 'las-vegas-venues', table: T.lasVegasTable },
+  beyond: { C: Beyond, data: 'beyond-arenas', table: T.beyondTable },
   propb: { C: PropB, data: 'propb-fifths', table: T.propbTable, props: { precincts: dataset('propb-precincts').rows, map: dataset('bexar-map').rows } },
 };
 const spec = REG[id];

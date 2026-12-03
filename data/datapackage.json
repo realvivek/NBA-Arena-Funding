@@ -4,6 +4,142 @@
  "description": "Every CSV in data/. Field types are inferred; constraints for the files the site reads come from pipeline/schemas.yaml.",
  "resources": [
   {
+   "name": "authorities-beyond-arenas",
+   "type": "table",
+   "path": "authorities/beyond_arenas.csv",
+   "scheme": "file",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "schema": {
+    "fields": [
+     {
+      "name": "id",
+      "type": "string",
+      "constraints": {
+       "required": true,
+       "unique": true,
+       "pattern": "^[a-z_]+$"
+      }
+     },
+     {
+      "name": "kind",
+      "type": "string",
+      "constraints": {
+       "required": true,
+       "enum": [
+        "practice",
+        "gleague"
+       ]
+      }
+     },
+     {
+      "name": "team",
+      "type": "string",
+      "constraints": {
+       "required": true,
+       "pattern": "^[A-Z]{3}$"
+      }
+     },
+     {
+      "name": "facility",
+      "type": "string",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "short",
+      "type": "string",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "place",
+      "type": "string",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "opened",
+      "type": "string",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "status",
+      "type": "string",
+      "constraints": {
+       "required": true,
+       "enum": [
+        "open",
+        "planned"
+       ]
+      }
+     },
+     {
+      "name": "dollars_year",
+      "type": "integer",
+      "constraints": {
+       "required": true,
+       "minimum": 1990,
+       "maximum": 2026
+      }
+     },
+     {
+      "name": "cost_m",
+      "type": "number",
+      "constraints": {
+       "minimum": 0
+      }
+     },
+     {
+      "name": "public_m",
+      "type": "number",
+      "constraints": {
+       "minimum": 0
+      }
+     },
+     {
+      "name": "payer",
+      "type": "string",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "how",
+      "type": "string",
+      "constraints": {
+       "required": true
+      }
+     },
+     {
+      "name": "label",
+      "type": "string",
+      "constraints": {
+       "required": true,
+       "pattern": "^[abc](/[abc])*$"
+      }
+     },
+     {
+      "name": "source",
+      "type": "string",
+      "constraints": {
+       "required": true,
+       "pattern": ".*https?://.*"
+      }
+     }
+    ],
+    "primaryKey": [
+     "id"
+    ]
+   }
+  },
+  {
    "name": "authorities-evidence-quotes",
    "type": "table",
    "path": "authorities/evidence_quotes.csv",

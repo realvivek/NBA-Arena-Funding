@@ -49,29 +49,29 @@
    "period": "since",
    "period_name": "2014 and later",
    "payer": "visitors",
-   "public_2026_m": 928.929403,
-   "share_pct": 22.67803
+   "public_2026_m": 959.834443,
+   "share_pct": 23.257045
   },
   {
    "period": "since",
    "period_name": "2014 and later",
    "payer": "shared",
    "public_2026_m": 492.927482,
-   "share_pct": 12.033879
+   "share_pct": 11.943765
   },
   {
    "period": "since",
    "period_name": "2014 and later",
    "payer": "residents",
    "public_2026_m": 2515.832634,
-   "share_pct": 61.419228
+   "share_pct": 60.959298
   },
   {
    "period": "since",
    "period_name": "2014 and later",
    "payer": "other",
    "public_2026_m": 158.474996,
-   "share_pct": 3.868863
+   "share_pct": 3.839892
   }
  ],
  "note": "Items are dated as the ledger dates them, construction in the year the arena opened, renovations in the middle year of the work, purchases in the year of the sale and work still under way in 2026. Yearly payments are not included.",
